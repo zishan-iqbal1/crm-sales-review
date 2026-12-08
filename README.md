@@ -62,8 +62,7 @@ Monthly data shows that performance peaks in the final month of each quarter, de
 
 
 
-!\[Monthly Sales Trend](outputs/charts/q1\_monthly.png)
-
+![Monthly Sales Trend](outputs/charts/q1_monthly.png)
 **Monthly Sales Performance Chart**
 
 
@@ -96,8 +95,7 @@ The teams of Marxen, Sewald, and Neubert are the best-performing by total sales 
 
 
 
-!\[Performance by Team](outputs/charts/q2\_teams.png)
-
+![Performance by Team](outputs/charts/q2_teams.png)
 **Performance by Team Chart**
 
 
@@ -112,8 +110,7 @@ Product data shows that three products dominate sales value: GTX Pro, GTX Plus P
 
 
 
-!\[Performance by Product](outputs/charts/q3\_product.png)
-
+![Performance by Product](outputs/charts/q3_product.png)
 **Performance by Product Chart**
 
 
@@ -148,8 +145,7 @@ Retail, Technology, and Medical are the strongest-performing sectors by total sa
 
 
 
-!\[Performance by Market Sector](outputs/charts/q4\_sector.png)
-
+![Performance by Market Sector](outputs/charts/q4_sector.png)
 **Performance by Market Sector Chart**
 
 
@@ -158,8 +154,7 @@ Of the 70 corporate groups, the top 5 account for 20% of total won value and the
 
 
 
-!\[Corporate Group Concentration](outputs/charts/q4\_concentration.png)
-
+![Corporate Group Concentration](outputs/charts/q4_concentration.png)
 **Corporate Group Concentration Chart**
 
 
@@ -219,8 +214,7 @@ There were 2089 open opportunities at the December 31st 2017 cut-off; 1589 were 
 
 
 
-!\[Engaging Opportunities Distribution](outputs/charts/q6\_distribution.png)
-
+![Engaging Opportunities Distribution](outputs/charts/q6_distribution.png)
 **Engaging Opportunities Distribution Chart**
 
 
@@ -268,11 +262,11 @@ The teams of Sewald and Rouche held the greatest share of engaging opportunities
 #### How to Run
 
 1. Create a PostgreSQL database.
-2. Run \[00\_create\_tables.sql](sql/00\_create\_tables.sql) to create the four tables.
-3. Using pgAdmin, import `accounts.csv`, `products.csv`, `sales\\\\\\\_pipeline.csv` and `sales\\\\\\\_teams.csv` from `data/` into their matching tables. Enable the header option.
-4. Run \[01\_data\_checks.sql](sql/01\_data\_checks.sql) to validate the imported data.
-5. Run \[02\_data\_cleaning.sql](sql/02\_data\_cleaning.sql) to create the cleaned sales pipeline view.
-6. Run the `03\\\\\\\_q1` to `03\\\\\\\_q6` analysis files in \[sql/](sql/) to reproduce the results.
+2. Run [00_create_tables.sql](sql/00_create_tables.sql) to create the four tables.
+3. Using pgAdmin, import `accounts.csv`, `products.csv`, `sales_pipeline.csv` and `sales_teams.csv` from `data/` into their matching tables. Enable the header option.
+4. Run [01_data_checks.sql](sql/01_data_checks.sql) to validate the imported data.
+5. Run [02_data_cleaning.sql](sql/02_data_cleaning.sql) to create the cleaned sales pipeline view.
+6. Run the `03_q1` to `03_q6` analysis files in [sql/](sql/) to reproduce the results.
 
 
 
