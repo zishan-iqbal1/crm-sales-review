@@ -262,7 +262,7 @@ The teams of Sewald and Rouche held the greatest share of engaging opportunities
 * `outputs/charts/` — Charts created in Excel.
 * `outputs/Charts.xlsx` — Excel visualisation workbook.
 * `README.md` — Findings, recommendations and methodology.
-* `project\\\\\\\_brief.md` — Business scenario.
+* `project_brief.md` — Business scenario.
 
 
 
