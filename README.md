@@ -45,7 +45,7 @@ Despite sales value peaking in Q2 and subsequently declining slightly over Q3 an
 
 
 
-**Quarterly Sales Performance**
+###### Quarterly Sales Performance
 
 |**Quarter**|**Won Deals**|**Won Value ($)**|**Avg. Deal ($)**|
 |-|-|-|-|
@@ -63,8 +63,7 @@ Monthly data shows that performance peaks in the final month of each quarter, de
 
 
 ![Monthly Sales Trend](outputs/charts/q1_monthly.png)
-**Figure 1 - Monthly Sales Performance**
-
+<h6 align="center">Figure 1 - Monthly Sales Performance</h6>
 
 
 
@@ -79,7 +78,7 @@ Regional data shows a broadly balanced distribution of won value, with a gap of 
 
 
 
-**Performance by Regional Office**
+###### Performance by Regional Office
 
 |**Office**|**Won Deals**|**Won Value ($)**|**Avg. Deal ($)**|**% of Won Value**|
 |-|-|-|-|-|
@@ -96,8 +95,7 @@ The teams of Marxen, Sewald, and Neubert are the best-performing by total sales 
 
 
 ![Performance by Team](outputs/charts/q2_teams.png)
-**Figure 2 - Performance by Team**
-
+<h6 align="center">Figure 2 - Performance by Team</h6>
 
 
 ### 3. Product Performance
@@ -111,15 +109,14 @@ Product data shows that three products dominate sales value: GTX Pro, GTX Plus P
 
 
 ![Performance by Product](outputs/charts/q3_product.png)
-**Figure 3 - Performance by Product**
-
+<h6 align="center">Figure 3 - Performance by Product</h6>
 
 
 Notably, conversion rate remains relatively consistent across all products, despite differences in total sales value and average won deal value. In terms of series performance, GTX contributed 73% of won sales value, followed by MG at 23% and GTK at 4%.
 
 
 
-**Product Metrics**
+###### Product Metrics
 
 |**Product**|**Won Deals**|**Avg. Deal ($)**|**Conversion Rate (%)**|**% of Won Value**|
 |-|-|-|-|-|
@@ -146,8 +143,7 @@ Retail, Technology, and Medical are the strongest-performing sectors by total sa
 
 
 ![Performance by Market Sector](outputs/charts/q4_sector.png)
-**Figure 4 - Performance by Market Sector**
-
+<h6 align="center">Figure 4 - Performance by Market Sector</h6>
 
 
 Of the 70 corporate groups, the top 5 account for 20% of total won value and the top 10 account for 33%. Subsidiaries were grouped with their parent company for this analysis to give a more accurate reflection of concentration risk. Of the top 10, 7 corporate groups contained at least 2 total accounts. The two leading groups by total won value, Acme Corporation and Sonron, have 5 and 4 respectively. The three largest individual accounts by won value (Kan-code, Konex, and Condax) ranked 3rd, 8th, and 10th among corporate clients.
@@ -155,8 +151,7 @@ Of the 70 corporate groups, the top 5 account for 20% of total won value and the
 
 
 ![Corporate Group Concentration](outputs/charts/q4_concentration.png)
-**Figure 5 - Corporate Group Concentration**
-
+<h6 align="center">Figure 5 - Corporate Group Concentration</h6>
 
 
 
@@ -171,7 +166,7 @@ Won deals took longer on average than lost deals for every product. Time to clos
 
 
 
-**Time-to-Close by Product**
+###### Time-to-Close by Product
 
 |**Product**|**Deals Closed**|**Avg. Days to Win**|**Avg. Days to Loss**|**Win/Loss Time (%)**|
 |-|-|-|-|-|
@@ -189,7 +184,7 @@ Team data shows a similar pattern to products: won deals took longer on average 
 
 
 
-**Time-to-Close by Team**
+###### Time-to-Close by Team
 
 |**Team**|**Deals Closed**|**Avg. Days to Win**|**Avg. Days to Loss**|**Win/Loss Time (%)**|
 |-|-|-|-|-|
@@ -215,15 +210,14 @@ There were 2089 open opportunities at the December 31st 2017 cut-off; 1589 were 
 
 
 ![Engaging Opportunities Distribution](outputs/charts/q6_distribution.png)
-**Figure 6 - Engaging Opportunities Distribution**
-
+<h6 align="center">Figure 6 - Engaging Opportunities Distribution</h6>
 
 
 The teams of Sewald and Rouche held the greatest share of engaging opportunities, at a combined 47% for the West office. The central office (Marxen, Brinkmann) represents all prospecting opportunities. For products, the GTX Basic and MG Special account for approximately 41% of engaging opportunities.
 
 
 
-**Open Pipeline by Teams**
+###### Open Pipeline by Teams
 
 |**Team**|**Total Open**|**Engaging**|**Prospecting**|**Share of Engaging (%)**|
 |-|-|-|-|-|
