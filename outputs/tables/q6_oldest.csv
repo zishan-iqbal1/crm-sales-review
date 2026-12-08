@@ -1,0 +1,1590 @@
+"opportunity_id","sales_agent","product","account","deal_stage","engage_date","close_date","close_value","cleaned_product","manager","days_engaging"
+"HAXMC4IX","James Ascencio","MG Advanced",NULL,"Engaging","2016-11-03",NULL,NULL,"MG Advanced","Summer Sewald",423
+"UP409DSB","Maureen Marcano","MG Advanced","Ganjaflex","Engaging","2016-11-10",NULL,NULL,"MG Advanced","Summer Sewald",416
+"EG7OFLFR","Kami Bicknell","GTX Basic",NULL,"Engaging","2016-11-14",NULL,NULL,"GTX Basic","Summer Sewald",412
+"OLVI7L8M","Cassey Cress","GTXPro",NULL,"Engaging","2016-11-16",NULL,NULL,"GTX Pro","Rocco Neubert",410
+"F5U1ACDD","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2016-11-19",NULL,NULL,"GTX Plus Basic","Summer Sewald",407
+"0DRC1U9Q","Maureen Marcano","GTX Basic","Green-Plus","Engaging","2016-11-20",NULL,NULL,"GTX Basic","Summer Sewald",406
+"ZZY4516R","Hayden Neloms","MG Advanced",NULL,"Engaging","2016-11-20",NULL,NULL,"MG Advanced","Celia Rouche",406
+"GYB4W2AU","Elease Gluck","MG Advanced",NULL,"Engaging","2016-11-23",NULL,NULL,"MG Advanced","Celia Rouche",403
+"M7I5O9YU","Corliss Cosme","GTX Basic","Cheers","Engaging","2016-11-23",NULL,NULL,"GTX Basic","Cara Losch",403
+"VDIU10RV","Markita Hansen","MG Special","Lexiqvolax","Engaging","2016-11-23",NULL,NULL,"MG Special","Celia Rouche",403
+"579LZ3F9","Daniell Hammack","GTX Plus Basic","J-Texon","Engaging","2016-11-24",NULL,NULL,"GTX Plus Basic","Rocco Neubert",402
+"SU8JNMP4","Kami Bicknell","GTX Plus Basic","Bubba Gump","Engaging","2016-11-24",NULL,NULL,"GTX Plus Basic","Summer Sewald",402
+"PFFHM7HR","Markita Hansen","MG Advanced","Opentech","Engaging","2016-11-27",NULL,NULL,"MG Advanced","Celia Rouche",399
+"CNM0H9FR","Zane Levy","GTX Basic",NULL,"Engaging","2016-12-02",NULL,NULL,"GTX Basic","Summer Sewald",394
+"JUCNIG4H","James Ascencio","GTX Basic",NULL,"Engaging","2016-12-05",NULL,NULL,"GTX Basic","Summer Sewald",391
+"UAE5ZC7O","Daniell Hammack","GTX Plus Pro",NULL,"Engaging","2016-12-05",NULL,NULL,"GTX Plus Pro","Rocco Neubert",391
+"IBEUTCSW","James Ascencio","MG Advanced",NULL,"Engaging","2016-12-08",NULL,NULL,"MG Advanced","Summer Sewald",388
+"ICMXZOVL","Daniell Hammack","GTXPro","Stanredtax","Engaging","2016-12-08",NULL,NULL,"GTX Pro","Rocco Neubert",388
+"O3KC8QI8","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2016-12-08",NULL,NULL,"GTX Plus Basic","Summer Sewald",388
+"WALNFJ70","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2016-12-08",NULL,NULL,"GTX Plus Pro","Summer Sewald",388
+"MNVMY83P","Cassey Cress","GTXPro","Plussunin","Engaging","2016-12-10",NULL,NULL,"GTX Pro","Rocco Neubert",386
+"KD6MB4AP","Elease Gluck","MG Special",NULL,"Engaging","2016-12-11",NULL,NULL,"MG Special","Celia Rouche",385
+"ZOBJHMAF","Cassey Cress","MG Advanced",NULL,"Engaging","2016-12-11",NULL,NULL,"MG Advanced","Rocco Neubert",385
+"A194RP0I","Rosalina Dieter","MG Advanced",NULL,"Engaging","2016-12-12",NULL,NULL,"MG Advanced","Celia Rouche",384
+"KV2OFRJT","Kami Bicknell","GTXPro",NULL,"Engaging","2016-12-13",NULL,NULL,"GTX Pro","Summer Sewald",383
+"ERFRHR3Z","Hayden Neloms","MG Advanced",NULL,"Engaging","2016-12-14",NULL,NULL,"MG Advanced","Celia Rouche",382
+"J32XDDAW","Markita Hansen","GTX Basic",NULL,"Engaging","2016-12-14",NULL,NULL,"GTX Basic","Celia Rouche",382
+"J53D8EOL","Kary Hendrixson","GTX Plus Basic","Hottechi","Engaging","2016-12-14",NULL,NULL,"GTX Plus Basic","Summer Sewald",382
+"1ZDDZD8B","Markita Hansen","MG Special",NULL,"Engaging","2016-12-15",NULL,NULL,"MG Special","Celia Rouche",381
+"EZVKSQ9C","Boris Faz","GTX Plus Pro","Genco Pura Olive Oil Company","Engaging","2016-12-16",NULL,NULL,"GTX Plus Pro","Rocco Neubert",380
+"RJYG004O","Daniell Hammack","GTX Basic","Domzoom","Engaging","2016-12-16",NULL,NULL,"GTX Basic","Rocco Neubert",380
+"6SN2RQJX","Vicki Laflamme","MG Special",NULL,"Engaging","2016-12-17",NULL,NULL,"MG Special","Celia Rouche",379
+"DWUXMAGZ","Corliss Cosme","GTX Plus Pro",NULL,"Engaging","2016-12-17",NULL,NULL,"GTX Plus Pro","Cara Losch",379
+"PYOFK7ZD","Cassey Cress","GTX Basic",NULL,"Engaging","2016-12-17",NULL,NULL,"GTX Basic","Rocco Neubert",379
+"N07K7DR7","Rosie Papadopoulos","MG Special","Plexzap","Engaging","2016-12-18",NULL,NULL,"MG Special","Cara Losch",378
+"NKPH3EFG","Cassey Cress","MG Advanced",NULL,"Engaging","2016-12-18",NULL,NULL,"MG Advanced","Rocco Neubert",378
+"125VIRMX","Elease Gluck","GTK 500","Warephase","Engaging","2016-12-19",NULL,NULL,"GTK 500","Celia Rouche",377
+"3ECHUPQY","Daniell Hammack","GTX Plus Basic",NULL,"Engaging","2016-12-20",NULL,NULL,"GTX Plus Basic","Rocco Neubert",376
+"4H2QMS78","Vicki Laflamme","GTX Basic",NULL,"Engaging","2016-12-21",NULL,NULL,"GTX Basic","Celia Rouche",375
+"K5CWSFCW","Elease Gluck","GTXPro","Blackzim","Engaging","2016-12-21",NULL,NULL,"GTX Pro","Celia Rouche",375
+"SQLYCFGV","Zane Levy","GTXPro","Opentech","Engaging","2016-12-22",NULL,NULL,"GTX Pro","Summer Sewald",374
+"EUG019AS","Corliss Cosme","GTX Basic",NULL,"Engaging","2016-12-23",NULL,NULL,"GTX Basic","Cara Losch",373
+"IE7VQ5BA","Daniell Hammack","GTX Plus Basic","Finhigh","Engaging","2016-12-23",NULL,NULL,"GTX Plus Basic","Rocco Neubert",373
+"AI76U58A","Maureen Marcano","GTX Basic","Treequote","Engaging","2016-12-25",NULL,NULL,"GTX Basic","Summer Sewald",371
+"KFPM2LJW","Rosalina Dieter","GTX Basic",NULL,"Engaging","2016-12-25",NULL,NULL,"GTX Basic","Celia Rouche",371
+"B00UMAV4","Kami Bicknell","MG Advanced","Gogozoom","Engaging","2016-12-26",NULL,NULL,"MG Advanced","Summer Sewald",370
+"C8TV7R8A","Kary Hendrixson","GTXPro",NULL,"Engaging","2016-12-26",NULL,NULL,"GTX Pro","Summer Sewald",370
+"2VCDVCIZ","Kary Hendrixson","GTX Basic",NULL,"Engaging","2016-12-27",NULL,NULL,"GTX Basic","Summer Sewald",369
+"0U3WVJO0","Corliss Cosme","GTXPro",NULL,"Engaging","2016-12-28",NULL,NULL,"GTX Pro","Cara Losch",368
+"PMMW9JX3","Kary Hendrixson","GTX Basic",NULL,"Engaging","2016-12-28",NULL,NULL,"GTX Basic","Summer Sewald",368
+"13GM5I6M","Kami Bicknell","GTXPro",NULL,"Engaging","2016-12-29",NULL,NULL,"GTX Pro","Summer Sewald",367
+"2HT2R2GY","Cassey Cress","GTX Plus Pro",NULL,"Engaging","2016-12-29",NULL,NULL,"GTX Plus Pro","Rocco Neubert",367
+"9IA34L8S","Vicki Laflamme","GTX Basic",NULL,"Engaging","2016-12-29",NULL,NULL,"GTX Basic","Celia Rouche",367
+"5T8Q2YID","Elease Gluck","MG Special",NULL,"Engaging","2017-01-01",NULL,NULL,"MG Special","Celia Rouche",364
+"BTT6YAVZ","Zane Levy","GTX Plus Basic","Green-Plus","Engaging","2017-01-01",NULL,NULL,"GTX Plus Basic","Summer Sewald",364
+"O7UUAK3Y","Corliss Cosme","GTX Plus Basic","dambase","Engaging","2017-01-02",NULL,NULL,"GTX Plus Basic","Cara Losch",363
+"TLOHEQ18","Corliss Cosme","GTX Plus Basic",NULL,"Engaging","2017-01-02",NULL,NULL,"GTX Plus Basic","Cara Losch",363
+"EWDOBEM6","Hayden Neloms","MG Special",NULL,"Engaging","2017-01-03",NULL,NULL,"MG Special","Celia Rouche",362
+"CGWJ1WHI","Wilburn Farren","MG Special",NULL,"Engaging","2017-01-04",NULL,NULL,"MG Special","Cara Losch",361
+"QM6VR1H5","Daniell Hammack","GTX Plus Pro",NULL,"Engaging","2017-01-04",NULL,NULL,"GTX Plus Pro","Rocco Neubert",361
+"QR2BDRAI","James Ascencio","MG Advanced",NULL,"Engaging","2017-01-04",NULL,NULL,"MG Advanced","Summer Sewald",361
+"Z75ND4JF","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-01-04",NULL,NULL,"GTX Basic","Summer Sewald",361
+"M16D8PYH","Daniell Hammack","GTX Plus Pro",NULL,"Engaging","2017-01-05",NULL,NULL,"GTX Plus Pro","Rocco Neubert",360
+"VPXW8RJS","Kami Bicknell","MG Advanced",NULL,"Engaging","2017-01-05",NULL,NULL,"MG Advanced","Summer Sewald",360
+"T7T1YIM7","Boris Faz","GTX Plus Pro",NULL,"Engaging","2017-01-06",NULL,NULL,"GTX Plus Pro","Rocco Neubert",359
+"4JHY98UG","Cassey Cress","GTX Basic",NULL,"Engaging","2017-01-07",NULL,NULL,"GTX Basic","Rocco Neubert",358
+"G39V1X3G","Corliss Cosme","MG Special",NULL,"Engaging","2017-01-07",NULL,NULL,"MG Special","Cara Losch",358
+"EQCD7G7Q","Rosalina Dieter","GTX Basic","Initech","Engaging","2017-01-08",NULL,NULL,"GTX Basic","Celia Rouche",357
+"XYNTWPN1","Violet Mclelland","MG Special","Rundofase","Engaging","2017-01-08",NULL,NULL,"MG Special","Cara Losch",357
+"6Q67ZUJ1","Maureen Marcano","MG Special",NULL,"Engaging","2017-01-09",NULL,NULL,"MG Special","Summer Sewald",356
+"Y6UBZM6P","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-01-09",NULL,NULL,"GTX Plus Pro","Celia Rouche",356
+"8LW65NDL","Violet Mclelland","GTX Plus Pro",NULL,"Engaging","2017-01-10",NULL,NULL,"GTX Plus Pro","Cara Losch",355
+"DWUD4S0P","Markita Hansen","GTX Basic",NULL,"Engaging","2017-01-10",NULL,NULL,"GTX Basic","Celia Rouche",355
+"MCE5DKD1","Markita Hansen","MG Special","Bioholding","Engaging","2017-01-10",NULL,NULL,"MG Special","Celia Rouche",355
+"RIW4VWBW","Hayden Neloms","GTX Plus Pro",NULL,"Engaging","2017-01-10",NULL,NULL,"GTX Plus Pro","Celia Rouche",355
+"RW39Y63V","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-01-10",NULL,NULL,"GTX Pro","Celia Rouche",355
+"4I8X7EMW","Corliss Cosme","GTXPro",NULL,"Engaging","2017-01-11",NULL,NULL,"GTX Pro","Cara Losch",354
+"CJ2ON1LV","Corliss Cosme","GTXPro","Nam-zim","Engaging","2017-01-11",NULL,NULL,"GTX Pro","Cara Losch",354
+"LMOAYCUK","Kami Bicknell","GTX Plus Basic","Plusstrip","Engaging","2017-01-11",NULL,NULL,"GTX Plus Basic","Summer Sewald",354
+"0I6U3MQ6","Violet Mclelland","GTX Basic","Funholding","Engaging","2017-01-12",NULL,NULL,"GTX Basic","Cara Losch",353
+"VCSHYIU8","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-01-12",NULL,NULL,"GTX Plus Basic","Summer Sewald",353
+"UQQE9ILV","James Ascencio","GTXPro","Iselectrics","Engaging","2017-01-13",NULL,NULL,"GTX Pro","Summer Sewald",352
+"W8CXDBQN","Vicki Laflamme","MG Special",NULL,"Engaging","2017-01-13",NULL,NULL,"MG Special","Celia Rouche",352
+"WRUG19FZ","Hayden Neloms","MG Advanced","Vehement Capital Partners","Engaging","2017-01-13",NULL,NULL,"MG Advanced","Celia Rouche",352
+"JIACLB24","Vicki Laflamme","GTX Basic","Scottech","Engaging","2017-01-14",NULL,NULL,"GTX Basic","Celia Rouche",351
+"VKT0UN11","James Ascencio","MG Advanced","Codehow","Engaging","2017-01-14",NULL,NULL,"MG Advanced","Summer Sewald",351
+"5VYJCJAE","Corliss Cosme","GTX Plus Pro","Zoomit","Engaging","2017-01-15",NULL,NULL,"GTX Plus Pro","Cara Losch",350
+"BTUG5VDL","Corliss Cosme","GTXPro","Inity","Engaging","2017-01-15",NULL,NULL,"GTX Pro","Cara Losch",350
+"CT3HBBI2","Elease Gluck","MG Special","Mathtouch","Engaging","2017-01-15",NULL,NULL,"MG Special","Celia Rouche",350
+"GR2X90DZ","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-01-15",NULL,NULL,"GTX Basic","Celia Rouche",350
+"K64TY8LU","Maureen Marcano","MG Special",NULL,"Engaging","2017-01-16",NULL,NULL,"MG Special","Summer Sewald",349
+"S3W6Q07M","Kami Bicknell","GTX Plus Pro","Acme Corporation","Engaging","2017-01-16",NULL,NULL,"GTX Plus Pro","Summer Sewald",349
+"0OESOJNN","James Ascencio","GTX Plus Basic","Warephase","Engaging","2017-01-17",NULL,NULL,"GTX Plus Basic","Summer Sewald",348
+"DZ57QIQN","Daniell Hammack","GTX Plus Pro",NULL,"Engaging","2017-01-18",NULL,NULL,"GTX Plus Pro","Rocco Neubert",347
+"OZ5S8NCK","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-01-18",NULL,NULL,"GTX Pro","Summer Sewald",347
+"A4JROIDO","Vicki Laflamme","MG Special",NULL,"Engaging","2017-01-19",NULL,NULL,"MG Special","Celia Rouche",346
+"ETZKANFZ","Markita Hansen","GTX Basic",NULL,"Engaging","2017-01-21",NULL,NULL,"GTX Basic","Celia Rouche",344
+"PMEENWD5","Corliss Cosme","GTXPro","Globex Corporation","Engaging","2017-01-21",NULL,NULL,"GTX Pro","Cara Losch",344
+"Z1WLLL1H","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-01-21",NULL,NULL,"GTX Basic","Summer Sewald",344
+"PK1PS0KR","Rosie Papadopoulos","MG Advanced",NULL,"Engaging","2017-01-22",NULL,NULL,"MG Advanced","Cara Losch",343
+"RPONINLM","Vicki Laflamme","GTX Plus Basic",NULL,"Engaging","2017-01-23",NULL,NULL,"GTX Plus Basic","Celia Rouche",342
+"F569KUVC","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-01-24",NULL,NULL,"GTX Basic","Summer Sewald",341
+"PKDJTR06","Kami Bicknell","GTX Plus Basic","Hatfan","Engaging","2017-01-24",NULL,NULL,"GTX Plus Basic","Summer Sewald",341
+"VYPYVO8V","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-01-24",NULL,NULL,"GTX Basic","Celia Rouche",341
+"1D54L027","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-01-25",NULL,NULL,"MG Advanced","Cara Losch",340
+"4NGSQODD","James Ascencio","GTXPro","Blackzim","Engaging","2017-01-28",NULL,NULL,"GTX Pro","Summer Sewald",337
+"5BE27MLY","Maureen Marcano","GTXPro",NULL,"Engaging","2017-01-28",NULL,NULL,"GTX Pro","Summer Sewald",337
+"CENVLTFH","Corliss Cosme","GTX Plus Basic","Toughzap","Engaging","2017-01-28",NULL,NULL,"GTX Plus Basic","Cara Losch",337
+"N5UIZYIV","Zane Levy","MG Special","Konmatfix","Engaging","2017-01-28",NULL,NULL,"MG Special","Summer Sewald",337
+"379DUF2N","Markita Hansen","GTX Basic",NULL,"Engaging","2017-01-29",NULL,NULL,"GTX Basic","Celia Rouche",336
+"67IKZGGJ","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-01-29",NULL,NULL,"GTX Plus Basic","Summer Sewald",336
+"8YIANRVX","Zane Levy","GTXPro",NULL,"Engaging","2017-01-29",NULL,NULL,"GTX Pro","Summer Sewald",336
+"KBR253C0","Kami Bicknell","MG Advanced",NULL,"Engaging","2017-01-29",NULL,NULL,"MG Advanced","Summer Sewald",336
+"A7SA2L21","Elease Gluck","GTK 500",NULL,"Engaging","2017-01-30",NULL,NULL,"GTK 500","Celia Rouche",335
+"9W7PFSNX","Corliss Cosme","GTX Basic",NULL,"Engaging","2017-01-31",NULL,NULL,"GTX Basic","Cara Losch",334
+"GVBWTDI3","Daniell Hammack","GTX Plus Basic",NULL,"Engaging","2017-01-31",NULL,NULL,"GTX Plus Basic","Rocco Neubert",334
+"VFEV5XBS","Violet Mclelland","GTX Plus Basic",NULL,"Engaging","2017-01-31",NULL,NULL,"GTX Plus Basic","Cara Losch",334
+"XYLNH45V","Daniell Hammack","GTX Plus Basic","Zathunicon","Engaging","2017-01-31",NULL,NULL,"GTX Plus Basic","Rocco Neubert",334
+"H2MC2E7K","Vicki Laflamme","GTX Plus Basic","Condax","Engaging","2017-02-02",NULL,NULL,"GTX Plus Basic","Celia Rouche",332
+"VN8LKQN3","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-02-02",NULL,NULL,"GTX Plus Basic","Rocco Neubert",332
+"ZHY9C8OO","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2017-02-02",NULL,NULL,"GTX Plus Basic","Summer Sewald",332
+"OCGXWE8H","Vicki Laflamme","MG Special",NULL,"Engaging","2017-02-03",NULL,NULL,"MG Special","Celia Rouche",331
+"HZIU2NOT","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2017-02-04",NULL,NULL,"GTX Plus Pro","Summer Sewald",330
+"JCPQZ2SN","Hayden Neloms","GTX Plus Basic","Cheers","Engaging","2017-02-04",NULL,NULL,"GTX Plus Basic","Celia Rouche",330
+"USVLKDF4","Corliss Cosme","GTX Basic","Dontechi","Engaging","2017-02-04",NULL,NULL,"GTX Basic","Cara Losch",330
+"E4THD359","Wilburn Farren","GTX Basic",NULL,"Engaging","2017-02-05",NULL,NULL,"GTX Basic","Cara Losch",329
+"P9PFSLS6","Maureen Marcano","MG Special",NULL,"Engaging","2017-02-05",NULL,NULL,"MG Special","Summer Sewald",329
+"RP7KA6HS","Elease Gluck","MG Special","Mathtouch","Engaging","2017-02-05",NULL,NULL,"MG Special","Celia Rouche",329
+"YM8DBAFV","Cassey Cress","GTX Basic","Sumace","Engaging","2017-02-05",NULL,NULL,"GTX Basic","Rocco Neubert",329
+"30R81VZX","Kami Bicknell","GTXPro","Zoomit","Engaging","2017-02-06",NULL,NULL,"GTX Pro","Summer Sewald",328
+"6VIK2VX8","Hayden Neloms","MG Special","Isdom","Engaging","2017-02-06",NULL,NULL,"MG Special","Celia Rouche",328
+"TH9RV79M","Maureen Marcano","MG Special",NULL,"Engaging","2017-02-06",NULL,NULL,"MG Special","Summer Sewald",328
+"2J5E145N","Daniell Hammack","GTXPro",NULL,"Engaging","2017-02-07",NULL,NULL,"GTX Pro","Rocco Neubert",327
+"7VOW7BUJ","Cassey Cress","GTXPro",NULL,"Engaging","2017-02-07",NULL,NULL,"GTX Pro","Rocco Neubert",327
+"B5A1BERF","Kami Bicknell","GTXPro","Umbrella Corporation","Engaging","2017-02-07",NULL,NULL,"GTX Pro","Summer Sewald",327
+"IEAPJ5X1","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-02-07",NULL,NULL,"GTX Plus Basic","Summer Sewald",327
+"S6645YWA","Kami Bicknell","GTX Basic","Y-corporation","Engaging","2017-02-07",NULL,NULL,"GTX Basic","Summer Sewald",327
+"YFB7Y92U","Elease Gluck","GTK 500",NULL,"Engaging","2017-02-07",NULL,NULL,"GTK 500","Celia Rouche",327
+"9A9E1KPG","Elease Gluck","GTX Basic","Genco Pura Olive Oil Company","Engaging","2017-02-08",NULL,NULL,"GTX Basic","Celia Rouche",326
+"AF8NG5JC","Cassey Cress","MG Special","Betatech","Engaging","2017-02-08",NULL,NULL,"MG Special","Rocco Neubert",326
+"IVJP36UT","Cassey Cress","MG Advanced",NULL,"Engaging","2017-02-08",NULL,NULL,"MG Advanced","Rocco Neubert",326
+"L2S4T3VA","Cassey Cress","GTX Plus Pro",NULL,"Engaging","2017-02-08",NULL,NULL,"GTX Plus Pro","Rocco Neubert",326
+"TF19VML9","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2017-02-08",NULL,NULL,"GTX Plus Basic","Summer Sewald",326
+"ZHXIDZNI","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-02-08",NULL,NULL,"GTX Pro","Summer Sewald",326
+"5P3NH791","Boris Faz","MG Advanced","Golddex","Engaging","2017-02-10",NULL,NULL,"MG Advanced","Rocco Neubert",324
+"X3ZSQCH8","Kami Bicknell","GTX Basic","Scotfind","Engaging","2017-02-10",NULL,NULL,"GTX Basic","Summer Sewald",324
+"5BXUKFPR","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-02-11",NULL,NULL,"GTX Plus Pro","Summer Sewald",323
+"5RNWV17L","Rosalina Dieter","MG Advanced","Golddex","Engaging","2017-02-11",NULL,NULL,"MG Advanced","Celia Rouche",323
+"8AJG1YLJ","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-02-11",NULL,NULL,"GTX Basic","Summer Sewald",323
+"CGJ7NRZH","Violet Mclelland","MG Special",NULL,"Engaging","2017-02-12",NULL,NULL,"MG Special","Cara Losch",322
+"E887HZT1","Rosalina Dieter","MG Advanced","Cheers","Engaging","2017-02-12",NULL,NULL,"MG Advanced","Celia Rouche",322
+"LXM6CTMS","Hayden Neloms","GTX Plus Basic",NULL,"Engaging","2017-02-12",NULL,NULL,"GTX Plus Basic","Celia Rouche",322
+"VXMFL425","James Ascencio","GTX Basic","Faxquote","Engaging","2017-02-12",NULL,NULL,"GTX Basic","Summer Sewald",322
+"B06D1F9M","Vicki Laflamme","GTXPro","Faxquote","Engaging","2017-02-13",NULL,NULL,"GTX Pro","Celia Rouche",321
+"OZ761BUJ","Violet Mclelland","GTX Basic",NULL,"Engaging","2017-02-13",NULL,NULL,"GTX Basic","Cara Losch",321
+"SWJ9OOZU","Hayden Neloms","MG Advanced","Opentech","Engaging","2017-02-13",NULL,NULL,"MG Advanced","Celia Rouche",321
+"81MXE1H7","Markita Hansen","MG Advanced","Bioholding","Engaging","2017-02-14",NULL,NULL,"MG Advanced","Celia Rouche",320
+"SCS5H8V1","Markita Hansen","GTK 500","Vehement Capital Partners","Engaging","2017-02-14",NULL,NULL,"GTK 500","Celia Rouche",320
+"92G1TO7L","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-02-15",NULL,NULL,"GTX Basic","Summer Sewald",319
+"FW2XJG9S","Markita Hansen","GTX Plus Basic",NULL,"Engaging","2017-02-15",NULL,NULL,"GTX Plus Basic","Celia Rouche",319
+"JQA8H6M5","Kami Bicknell","GTX Plus Pro",NULL,"Engaging","2017-02-15",NULL,NULL,"GTX Plus Pro","Summer Sewald",319
+"R2W96FGX","Zane Levy","GTX Basic",NULL,"Engaging","2017-02-15",NULL,NULL,"GTX Basic","Summer Sewald",319
+"SVCKI631","Maureen Marcano","GTX Basic",NULL,"Engaging","2017-02-15",NULL,NULL,"GTX Basic","Summer Sewald",319
+"VJ5QGP8Z","Maureen Marcano","MG Advanced",NULL,"Engaging","2017-02-15",NULL,NULL,"MG Advanced","Summer Sewald",319
+"W24IDMVV","Corliss Cosme","GTX Plus Pro",NULL,"Engaging","2017-02-15",NULL,NULL,"GTX Plus Pro","Cara Losch",319
+"5KK2SSSB","Rosie Papadopoulos","GTX Basic",NULL,"Engaging","2017-02-16",NULL,NULL,"GTX Basic","Cara Losch",318
+"BNY8MJ6L","Kary Hendrixson","GTX Basic","Labdrill","Engaging","2017-02-16",NULL,NULL,"GTX Basic","Summer Sewald",318
+"INBGKE14","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-02-16",NULL,NULL,"GTX Pro","Summer Sewald",318
+"KM1D04JS","James Ascencio","GTX Plus Basic",NULL,"Engaging","2017-02-16",NULL,NULL,"GTX Plus Basic","Summer Sewald",318
+"V3HVIJLL","Zane Levy","GTX Basic",NULL,"Engaging","2017-02-16",NULL,NULL,"GTX Basic","Summer Sewald",318
+"84LN84VM","Vicki Laflamme","MG Advanced",NULL,"Engaging","2017-02-17",NULL,NULL,"MG Advanced","Celia Rouche",317
+"AMNKCM1H","Elease Gluck","MG Special","Betasoloin","Engaging","2017-02-17",NULL,NULL,"MG Special","Celia Rouche",317
+"MU7JWTP6","Cassey Cress","MG Special",NULL,"Engaging","2017-02-18",NULL,NULL,"MG Special","Rocco Neubert",316
+"1WHXI2RW","Markita Hansen","GTX Plus Basic",NULL,"Engaging","2017-02-19",NULL,NULL,"GTX Plus Basic","Celia Rouche",315
+"9HRMW8SL","Daniell Hammack","MG Special",NULL,"Engaging","2017-02-19",NULL,NULL,"MG Special","Rocco Neubert",315
+"CG9VXPV1","Zane Levy","GTX Basic",NULL,"Engaging","2017-02-19",NULL,NULL,"GTX Basic","Summer Sewald",315
+"G5JP0G7Q","Markita Hansen","MG Advanced",NULL,"Engaging","2017-02-19",NULL,NULL,"MG Advanced","Celia Rouche",315
+"RVH3UUKY","Vicki Laflamme","MG Advanced",NULL,"Engaging","2017-02-19",NULL,NULL,"MG Advanced","Celia Rouche",315
+"WJQ8VD51","Kami Bicknell","GTX Basic","Faxquote","Engaging","2017-02-19",NULL,NULL,"GTX Basic","Summer Sewald",315
+"0IO43YMS","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-02-20",NULL,NULL,"MG Advanced","Cara Losch",314
+"CYWZJ2AI","Kary Hendrixson","GTX Plus Basic","Donquadtech","Engaging","2017-02-20",NULL,NULL,"GTX Plus Basic","Summer Sewald",314
+"Y7N97FW8","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-02-20",NULL,NULL,"GTX Pro","Celia Rouche",314
+"1GIP77EP","Maureen Marcano","GTX Plus Pro",NULL,"Engaging","2017-02-21",NULL,NULL,"GTX Plus Pro","Summer Sewald",313
+"6HG76L6U","Boris Faz","GTXPro",NULL,"Engaging","2017-02-21",NULL,NULL,"GTX Pro","Rocco Neubert",313
+"9SLINQY5","Markita Hansen","MG Advanced","Newex","Engaging","2017-02-21",NULL,NULL,"MG Advanced","Celia Rouche",313
+"NOLCZMV6","Violet Mclelland","GTXPro","Goodsilron","Engaging","2017-02-21",NULL,NULL,"GTX Pro","Cara Losch",313
+"B4SIVH1O","Daniell Hammack","GTX Basic","Fasehatice","Engaging","2017-02-22",NULL,NULL,"GTX Basic","Rocco Neubert",312
+"ESZY10SI","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-02-22",NULL,NULL,"MG Advanced","Celia Rouche",312
+"Q19RWR17","Vicki Laflamme","GTX Basic","Rundofase","Engaging","2017-02-22",NULL,NULL,"GTX Basic","Celia Rouche",312
+"Y3CYQGPH","Rosalina Dieter","GTX Basic",NULL,"Engaging","2017-02-22",NULL,NULL,"GTX Basic","Celia Rouche",312
+"03VCDZEE","Maureen Marcano","GTXPro",NULL,"Engaging","2017-02-23",NULL,NULL,"GTX Pro","Summer Sewald",311
+"4E5A84H1","Kami Bicknell","MG Advanced",NULL,"Engaging","2017-02-23",NULL,NULL,"MG Advanced","Summer Sewald",311
+"6PW6ZQEE","Corliss Cosme","GTX Basic",NULL,"Engaging","2017-02-23",NULL,NULL,"GTX Basic","Cara Losch",311
+"7ONH55WT","Cassey Cress","GTX Basic",NULL,"Engaging","2017-02-24",NULL,NULL,"GTX Basic","Rocco Neubert",310
+"CMKXOOJQ","Corliss Cosme","GTX Basic",NULL,"Engaging","2017-02-24",NULL,NULL,"GTX Basic","Cara Losch",310
+"LMKNU8IZ","Markita Hansen","GTXPro",NULL,"Engaging","2017-02-24",NULL,NULL,"GTX Pro","Celia Rouche",310
+"NR947OAB","Kami Bicknell","GTXPro",NULL,"Engaging","2017-02-24",NULL,NULL,"GTX Pro","Summer Sewald",310
+"DN6SG3US","Wilburn Farren","GTX Plus Pro",NULL,"Engaging","2017-02-25",NULL,NULL,"GTX Plus Pro","Cara Losch",309
+"EW28ZONV","Zane Levy","GTX Plus Basic",NULL,"Engaging","2017-02-25",NULL,NULL,"GTX Plus Basic","Summer Sewald",309
+"GVYF29NM","Violet Mclelland","MG Advanced",NULL,"Engaging","2017-02-25",NULL,NULL,"MG Advanced","Cara Losch",309
+"R5RSH4JV","Boris Faz","GTX Plus Pro",NULL,"Engaging","2017-02-25",NULL,NULL,"GTX Plus Pro","Rocco Neubert",309
+"X1D1HYMM","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-02-25",NULL,NULL,"GTX Plus Pro","Summer Sewald",309
+"1H1YDS7C","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-02-26",NULL,NULL,"GTX Plus Basic","Summer Sewald",308
+"9E8A7MQ8","Kary Hendrixson","GTX Plus Pro","Blackzim","Engaging","2017-02-26",NULL,NULL,"GTX Plus Pro","Summer Sewald",308
+"FZC2J90W","Maureen Marcano","MG Advanced","Bluth Company","Engaging","2017-02-26",NULL,NULL,"MG Advanced","Summer Sewald",308
+"HVZMZW96","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-02-26",NULL,NULL,"GTX Plus Basic","Summer Sewald",308
+"UI3DE2C4","Zane Levy","GTX Plus Basic",NULL,"Engaging","2017-02-26",NULL,NULL,"GTX Plus Basic","Summer Sewald",308
+"25FUROM1","Daniell Hammack","GTX Plus Basic","Y-corporation","Engaging","2017-02-27",NULL,NULL,"GTX Plus Basic","Rocco Neubert",307
+"9X2S0K15","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-02-27",NULL,NULL,"MG Advanced","Celia Rouche",307
+"QDGUWTLU","Rosalina Dieter","MG Special",NULL,"Engaging","2017-02-27",NULL,NULL,"MG Special","Celia Rouche",307
+"XRZVJPD5","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-02-27",NULL,NULL,"GTX Plus Basic","Summer Sewald",307
+"F2B62IW4","Maureen Marcano","MG Special","Bioplex","Engaging","2017-02-28",NULL,NULL,"MG Special","Summer Sewald",306
+"JSZZN48S","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-02-28",NULL,NULL,"GTX Plus Pro","Summer Sewald",306
+"DEHQTB8B","Boris Faz","MG Special","Kinnamplus","Engaging","2017-03-01",NULL,NULL,"MG Special","Rocco Neubert",305
+"KVR52YDI","Corliss Cosme","GTXPro",NULL,"Engaging","2017-03-01",NULL,NULL,"GTX Pro","Cara Losch",305
+"STT3X4NB","Violet Mclelland","GTX Basic","Xx-holding","Engaging","2017-03-01",NULL,NULL,"GTX Basic","Cara Losch",305
+"XRDF1NAB","Zane Levy","GTXPro",NULL,"Engaging","2017-03-01",NULL,NULL,"GTX Pro","Summer Sewald",305
+"4CXUC4VR","Vicki Laflamme","GTX Basic","Rantouch","Engaging","2017-03-02",NULL,NULL,"GTX Basic","Celia Rouche",304
+"4V9NMGEA","Rosalina Dieter","GTX Basic",NULL,"Engaging","2017-03-02",NULL,NULL,"GTX Basic","Celia Rouche",304
+"79EHWR35","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-03-02",NULL,NULL,"GTX Basic","Celia Rouche",304
+"D3ZC338T","Zane Levy","GTX Basic",NULL,"Engaging","2017-03-02",NULL,NULL,"GTX Basic","Summer Sewald",304
+"L0GMLGRR","Vicki Laflamme","MG Special",NULL,"Engaging","2017-03-02",NULL,NULL,"MG Special","Celia Rouche",304
+"WUNMIJW9","Elease Gluck","MG Advanced",NULL,"Engaging","2017-03-02",NULL,NULL,"MG Advanced","Celia Rouche",304
+"KBQ16F1I","Zane Levy","GTX Basic",NULL,"Engaging","2017-03-03",NULL,NULL,"GTX Basic","Summer Sewald",303
+"QRQ8C6MQ","Cassey Cress","GTXPro","Globex Corporation","Engaging","2017-03-03",NULL,NULL,"GTX Pro","Rocco Neubert",303
+"TV300INP","Wilburn Farren","GTX Plus Pro",NULL,"Engaging","2017-03-03",NULL,NULL,"GTX Plus Pro","Cara Losch",303
+"U7M26UZV","Vicki Laflamme","MG Special",NULL,"Engaging","2017-03-03",NULL,NULL,"MG Special","Celia Rouche",303
+"ZG8WPG99","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-03-03",NULL,NULL,"GTX Pro","Summer Sewald",303
+"01EH41WA","Zane Levy","GTXPro",NULL,"Engaging","2017-03-04",NULL,NULL,"GTX Pro","Summer Sewald",302
+"5JDWBOLS","Daniell Hammack","GTX Basic",NULL,"Engaging","2017-03-04",NULL,NULL,"GTX Basic","Rocco Neubert",302
+"7TI1WTV9","Zane Levy","GTXPro","Acme Corporation","Engaging","2017-03-04",NULL,NULL,"GTX Pro","Summer Sewald",302
+"FYN7C0CV","Cassey Cress","MG Advanced",NULL,"Engaging","2017-03-04",NULL,NULL,"MG Advanced","Rocco Neubert",302
+"71GQNH5T","Cassey Cress","MG Advanced",NULL,"Engaging","2017-03-05",NULL,NULL,"MG Advanced","Rocco Neubert",301
+"AKTPC3M1","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-03-05",NULL,NULL,"GTX Basic","Summer Sewald",301
+"CZ8PPZTC","Rosie Papadopoulos","MG Special","Bioplex","Engaging","2017-03-05",NULL,NULL,"MG Special","Cara Losch",301
+"JA5G7YBO","Markita Hansen","MG Special","Blackzim","Engaging","2017-03-05",NULL,NULL,"MG Special","Celia Rouche",301
+"LSA39JBG","Daniell Hammack","GTX Basic",NULL,"Engaging","2017-03-05",NULL,NULL,"GTX Basic","Rocco Neubert",301
+"YQ0Y0YQS","Violet Mclelland","MG Advanced","Newex","Engaging","2017-03-05",NULL,NULL,"MG Advanced","Cara Losch",301
+"5Z8S8UHK","Cassey Cress","GTX Basic",NULL,"Engaging","2017-03-06",NULL,NULL,"GTX Basic","Rocco Neubert",300
+"I7BWM5O0","Violet Mclelland","MG Special","Warephase","Engaging","2017-03-06",NULL,NULL,"MG Special","Cara Losch",300
+"NMKAJZJ4","Kary Hendrixson","MG Special",NULL,"Engaging","2017-03-06",NULL,NULL,"MG Special","Summer Sewald",300
+"SX0SSL0H","Rosie Papadopoulos","GTX Plus Basic",NULL,"Engaging","2017-03-06",NULL,NULL,"GTX Plus Basic","Cara Losch",300
+"6F79VYH8","Boris Faz","GTX Basic",NULL,"Engaging","2017-03-07",NULL,NULL,"GTX Basic","Rocco Neubert",299
+"81FNO0VM","Wilburn Farren","GTX Plus Basic",NULL,"Engaging","2017-03-07",NULL,NULL,"GTX Plus Basic","Cara Losch",299
+"9A4H9IAC","James Ascencio","GTX Plus Basic",NULL,"Engaging","2017-03-07",NULL,NULL,"GTX Plus Basic","Summer Sewald",299
+"NCMT5KK3","Vicki Laflamme","GTX Basic","Dalttechnology","Engaging","2017-03-07",NULL,NULL,"GTX Basic","Celia Rouche",299
+"NGCM47PC","Zane Levy","GTXPro",NULL,"Engaging","2017-03-07",NULL,NULL,"GTX Pro","Summer Sewald",299
+"RFQP9VCW","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-03-07",NULL,NULL,"MG Advanced","Cara Losch",299
+"SLYFFVBE","Maureen Marcano","GTX Plus Basic","Blackzim","Engaging","2017-03-07",NULL,NULL,"GTX Plus Basic","Summer Sewald",299
+"ZQ4QTT1Z","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-03-07",NULL,NULL,"GTX Plus Basic","Rocco Neubert",299
+"ZTLLHCBU","Kary Hendrixson","GTX Basic","Dontechi","Engaging","2017-03-07",NULL,NULL,"GTX Basic","Summer Sewald",299
+"JDXSS1HT","Markita Hansen","GTX Basic","Silis","Engaging","2017-03-08",NULL,NULL,"GTX Basic","Celia Rouche",298
+"0A1LN7GB","Violet Mclelland","MG Special",NULL,"Engaging","2017-03-09",NULL,NULL,"MG Special","Cara Losch",297
+"26CH1NDR","Daniell Hammack","GTX Basic","Mathtouch","Engaging","2017-03-09",NULL,NULL,"GTX Basic","Rocco Neubert",297
+"ISAWVDYZ","Daniell Hammack","GTX Basic",NULL,"Engaging","2017-03-09",NULL,NULL,"GTX Basic","Rocco Neubert",297
+"LJBQ7P0V","James Ascencio","MG Special","Zotware","Engaging","2017-03-09",NULL,NULL,"MG Special","Summer Sewald",297
+"T1F2I8ED","Corliss Cosme","GTX Plus Basic",NULL,"Engaging","2017-03-09",NULL,NULL,"GTX Plus Basic","Cara Losch",297
+"ZRYPU2QW","James Ascencio","MG Advanced",NULL,"Engaging","2017-03-09",NULL,NULL,"MG Advanced","Summer Sewald",297
+"1B27CZ2M","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-03-10",NULL,NULL,"GTX Plus Pro","Summer Sewald",296
+"5XPYFICK","Rosie Papadopoulos","MG Special","Inity","Engaging","2017-03-10",NULL,NULL,"MG Special","Cara Losch",296
+"839AMI93","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-03-10",NULL,NULL,"GTX Basic","Summer Sewald",296
+"BFGASJAW","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-03-10",NULL,NULL,"GTX Basic","Summer Sewald",296
+"BY2L60V1","Zane Levy","MG Special",NULL,"Engaging","2017-03-11",NULL,NULL,"MG Special","Summer Sewald",295
+"ILR33OAV","James Ascencio","MG Advanced",NULL,"Engaging","2017-03-11",NULL,NULL,"MG Advanced","Summer Sewald",295
+"3E4VTH6E","Hayden Neloms","MG Special","Hatfan","Engaging","2017-03-12",NULL,NULL,"MG Special","Celia Rouche",294
+"73HO9OZC","Cassey Cress","GTX Basic","Finjob","Engaging","2017-03-12",NULL,NULL,"GTX Basic","Rocco Neubert",294
+"QHJ3W8FW","Kami Bicknell","GTXPro",NULL,"Engaging","2017-03-12",NULL,NULL,"GTX Pro","Summer Sewald",294
+"4IT33RBO","Markita Hansen","GTX Basic",NULL,"Engaging","2017-03-13",NULL,NULL,"GTX Basic","Celia Rouche",293
+"F5I33E1I","Elease Gluck","MG Special","Sumace","Engaging","2017-03-13",NULL,NULL,"MG Special","Celia Rouche",293
+"Y28VHZKQ","Cassey Cress","MG Advanced",NULL,"Engaging","2017-03-13",NULL,NULL,"MG Advanced","Rocco Neubert",293
+"3PVNGGBX","Markita Hansen","GTX Basic","The New York Inquirer","Engaging","2017-03-14",NULL,NULL,"GTX Basic","Celia Rouche",292
+"7VKQWIXD","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-03-14",NULL,NULL,"GTX Plus Basic","Rocco Neubert",292
+"MN6E59H6","Markita Hansen","GTX Plus Pro",NULL,"Engaging","2017-03-14",NULL,NULL,"GTX Plus Pro","Celia Rouche",292
+"MRCYKUX4","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-03-14",NULL,NULL,"MG Advanced","Celia Rouche",292
+"V74O6XQT","Daniell Hammack","GTXPro",NULL,"Engaging","2017-03-14",NULL,NULL,"GTX Pro","Rocco Neubert",292
+"4XZ4RY1N","Wilburn Farren","GTX Plus Basic",NULL,"Engaging","2017-03-15",NULL,NULL,"GTX Plus Basic","Cara Losch",291
+"7PXJ92C5","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-03-15",NULL,NULL,"GTX Pro","Summer Sewald",291
+"V4XHHFO3","Elease Gluck","GTX Basic","Blackzim","Engaging","2017-03-15",NULL,NULL,"GTX Basic","Celia Rouche",291
+"AF7XJNED","Rosie Papadopoulos","GTX Plus Pro",NULL,"Engaging","2017-03-16",NULL,NULL,"GTX Plus Pro","Cara Losch",290
+"GK1NH8G7","Kami Bicknell","GTX Basic","Iselectrics","Engaging","2017-03-16",NULL,NULL,"GTX Basic","Summer Sewald",290
+"OPCLCCQH","Kami Bicknell","GTX Plus Basic","Konex","Engaging","2017-03-16",NULL,NULL,"GTX Plus Basic","Summer Sewald",290
+"RQULJHTU","Daniell Hammack","GTX Plus Pro",NULL,"Engaging","2017-03-16",NULL,NULL,"GTX Plus Pro","Rocco Neubert",290
+"WFCEPHD3","Markita Hansen","GTXPro",NULL,"Engaging","2017-03-16",NULL,NULL,"GTX Pro","Celia Rouche",290
+"Z0RLNFVY","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-03-16",NULL,NULL,"GTX Plus Basic","Rocco Neubert",290
+"04YGLJ3N","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2017-03-17",NULL,NULL,"GTX Plus Pro","Summer Sewald",289
+"1GT10YJD","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-03-17",NULL,NULL,"GTX Plus Pro","Celia Rouche",289
+"4UZCVHEV","Violet Mclelland","GTX Basic",NULL,"Engaging","2017-03-17",NULL,NULL,"GTX Basic","Cara Losch",289
+"7VGJ2B7O","Violet Mclelland","MG Special",NULL,"Engaging","2017-03-17",NULL,NULL,"MG Special","Cara Losch",289
+"DF1011UT","Corliss Cosme","GTX Plus Basic","Konmatfix","Engaging","2017-03-17",NULL,NULL,"GTX Plus Basic","Cara Losch",289
+"DJH67UIZ","Violet Mclelland","MG Special",NULL,"Engaging","2017-03-17",NULL,NULL,"MG Special","Cara Losch",289
+"EJDHOY6M","Corliss Cosme","GTX Basic",NULL,"Engaging","2017-03-17",NULL,NULL,"GTX Basic","Cara Losch",289
+"IBS3H6Z4","Hayden Neloms","GTX Plus Basic",NULL,"Engaging","2017-03-17",NULL,NULL,"GTX Plus Basic","Celia Rouche",289
+"IN9S33CD","Rosalina Dieter","GTX Plus Pro","Finhigh","Engaging","2017-03-17",NULL,NULL,"GTX Plus Pro","Celia Rouche",289
+"10IY4PV4","Rosalina Dieter","MG Advanced",NULL,"Engaging","2017-03-18",NULL,NULL,"MG Advanced","Celia Rouche",288
+"2JY9SQ2L","Vicki Laflamme","MG Special",NULL,"Engaging","2017-03-18",NULL,NULL,"MG Special","Celia Rouche",288
+"A1TDRYHZ","Rosie Papadopoulos","MG Advanced","Rangreen","Engaging","2017-03-18",NULL,NULL,"MG Advanced","Cara Losch",288
+"H2IOHZ8R","James Ascencio","GTX Basic",NULL,"Engaging","2017-03-18",NULL,NULL,"GTX Basic","Summer Sewald",288
+"I7MDOGGU","Maureen Marcano","GTX Basic",NULL,"Engaging","2017-03-18",NULL,NULL,"GTX Basic","Summer Sewald",288
+"3N3RAHXR","Cassey Cress","GTX Plus Basic","Nam-zim","Engaging","2017-03-19",NULL,NULL,"GTX Plus Basic","Rocco Neubert",287
+"PD2198ZH","Zane Levy","GTXPro",NULL,"Engaging","2017-03-19",NULL,NULL,"GTX Pro","Summer Sewald",287
+"RACLHBXN","Daniell Hammack","GTX Plus Basic",NULL,"Engaging","2017-03-19",NULL,NULL,"GTX Plus Basic","Rocco Neubert",287
+"THKCN7HU","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-03-19",NULL,NULL,"GTX Basic","Summer Sewald",287
+"ALHQU8W8","Corliss Cosme","GTX Basic","Plexzap","Engaging","2017-03-20",NULL,NULL,"GTX Basic","Cara Losch",286
+"K72CEXGZ","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-03-20",NULL,NULL,"GTX Plus Basic","Summer Sewald",286
+"5C8HCDXT","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-03-21",NULL,NULL,"MG Advanced","Cara Losch",285
+"P1SGQODJ","Boris Faz","GTX Plus Basic","Rangreen","Engaging","2017-03-21",NULL,NULL,"GTX Plus Basic","Rocco Neubert",285
+"3JUL12VK","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-03-22",NULL,NULL,"GTX Basic","Summer Sewald",284
+"4RDJBBB6","Daniell Hammack","MG Special",NULL,"Engaging","2017-03-22",NULL,NULL,"MG Special","Rocco Neubert",284
+"4U9D1IZ5","Zane Levy","GTX Basic",NULL,"Engaging","2017-03-22",NULL,NULL,"GTX Basic","Summer Sewald",284
+"8GE7FY98","Violet Mclelland","GTXPro",NULL,"Engaging","2017-03-22",NULL,NULL,"GTX Pro","Cara Losch",284
+"9FPDDSIJ","Cassey Cress","GTXPro",NULL,"Engaging","2017-03-22",NULL,NULL,"GTX Pro","Rocco Neubert",284
+"9Y85N0W5","Markita Hansen","MG Advanced",NULL,"Engaging","2017-03-22",NULL,NULL,"MG Advanced","Celia Rouche",284
+"GZCWM6GK","Elease Gluck","MG Special","Statholdings","Engaging","2017-03-22",NULL,NULL,"MG Special","Celia Rouche",284
+"ODGKZEVV","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-03-23",NULL,NULL,"GTX Pro","Summer Sewald",283
+"PO158L29","Cassey Cress","GTX Basic","Blackzim","Engaging","2017-03-23",NULL,NULL,"GTX Basic","Rocco Neubert",283
+"43LFUTVM","Zane Levy","GTX Plus Pro",NULL,"Engaging","2017-03-24",NULL,NULL,"GTX Plus Pro","Summer Sewald",282
+"CR6ZLEWC","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2017-03-24",NULL,NULL,"GTX Plus Pro","Summer Sewald",282
+"GEJLL5L3","Corliss Cosme","GTX Basic",NULL,"Engaging","2017-03-24",NULL,NULL,"GTX Basic","Cara Losch",282
+"KMB8TJ0I","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-03-24",NULL,NULL,"MG Advanced","Celia Rouche",282
+"M41NS5DN","Cassey Cress","GTX Plus Pro",NULL,"Engaging","2017-03-24",NULL,NULL,"GTX Plus Pro","Rocco Neubert",282
+"QIHWKCFK","Cassey Cress","MG Advanced","Singletechno","Engaging","2017-03-24",NULL,NULL,"MG Advanced","Rocco Neubert",282
+"YB20NWM1","Vicki Laflamme","MG Special",NULL,"Engaging","2017-03-24",NULL,NULL,"MG Special","Celia Rouche",282
+"3F2ZPCSL","Kary Hendrixson","GTX Plus Basic",NULL,"Engaging","2017-03-25",NULL,NULL,"GTX Plus Basic","Summer Sewald",281
+"3T64Z7DB","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-03-25",NULL,NULL,"GTX Basic","Summer Sewald",281
+"6R6S91WE","Daniell Hammack","GTXPro",NULL,"Engaging","2017-03-25",NULL,NULL,"GTX Pro","Rocco Neubert",281
+"CMS1HUGL","Cassey Cress","MG Advanced",NULL,"Engaging","2017-03-25",NULL,NULL,"MG Advanced","Rocco Neubert",281
+"TJ03NDNX","Violet Mclelland","MG Advanced","Iselectrics","Engaging","2017-03-25",NULL,NULL,"MG Advanced","Cara Losch",281
+"VRYR5A81","Wilburn Farren","GTX Basic","Finhigh","Engaging","2017-03-25",NULL,NULL,"GTX Basic","Cara Losch",281
+"XFB1VXQY","Maureen Marcano","MG Advanced",NULL,"Engaging","2017-03-25",NULL,NULL,"MG Advanced","Summer Sewald",281
+"5G4I94TF","Kary Hendrixson","GTX Plus Pro","Statholdings","Engaging","2017-03-26",NULL,NULL,"GTX Plus Pro","Summer Sewald",280
+"97PFKCPG","James Ascencio","GTXPro",NULL,"Engaging","2017-03-26",NULL,NULL,"GTX Pro","Summer Sewald",280
+"FB9M4FR7","James Ascencio","MG Special",NULL,"Engaging","2017-03-26",NULL,NULL,"MG Special","Summer Sewald",280
+"J6OQS0AU","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-03-26",NULL,NULL,"MG Advanced","Celia Rouche",280
+"0QPZIIPF","Vicki Laflamme","GTX Plus Basic","Donware","Engaging","2017-03-27",NULL,NULL,"GTX Plus Basic","Celia Rouche",279
+"BXK5HGEY","Vicki Laflamme","MG Special",NULL,"Engaging","2017-03-28",NULL,NULL,"MG Special","Celia Rouche",278
+"DFFEQ87N","Maureen Marcano","MG Special","Scottech","Engaging","2017-03-28",NULL,NULL,"MG Special","Summer Sewald",278
+"LWXHKI88","Vicki Laflamme","MG Special",NULL,"Engaging","2017-03-28",NULL,NULL,"MG Special","Celia Rouche",278
+"XXUGTDX7","Vicki Laflamme","MG Special",NULL,"Engaging","2017-03-28",NULL,NULL,"MG Special","Celia Rouche",278
+"EB89ONZN","Kary Hendrixson","GTXPro","Funholding","Engaging","2017-03-29",NULL,NULL,"GTX Pro","Summer Sewald",277
+"I6U62W0R","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-03-29",NULL,NULL,"GTX Basic","Summer Sewald",277
+"2VDN72EP","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-03-30",NULL,NULL,"GTX Basic","Celia Rouche",276
+"NFMCPYOV","Rosie Papadopoulos","GTX Basic","Finjob","Engaging","2017-03-30",NULL,NULL,"GTX Basic","Cara Losch",276
+"Z9QZKUV5","Zane Levy","GTX Basic","Zumgoity","Engaging","2017-03-30",NULL,NULL,"GTX Basic","Summer Sewald",276
+"DOGKQHQP","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-03-31",NULL,NULL,"GTX Pro","Celia Rouche",275
+"G3SJ8X1K","Violet Mclelland","MG Advanced",NULL,"Engaging","2017-03-31",NULL,NULL,"MG Advanced","Cara Losch",275
+"LIQZNH9U","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2017-03-31",NULL,NULL,"GTX Plus Pro","Summer Sewald",275
+"P9LE92UR","Kary Hendrixson","MG Special",NULL,"Engaging","2017-03-31",NULL,NULL,"MG Special","Summer Sewald",275
+"T0VJ4AMX","Corliss Cosme","GTX Basic","Green-Plus","Engaging","2017-03-31",NULL,NULL,"GTX Basic","Cara Losch",275
+"WLS5J30E","Elease Gluck","MG Special","Inity","Engaging","2017-03-31",NULL,NULL,"MG Special","Celia Rouche",275
+"WW1WV7IT","Cassey Cress","GTXPro","Cancity","Engaging","2017-03-31",NULL,NULL,"GTX Pro","Rocco Neubert",275
+"20CVXRTX","Vicki Laflamme","GTXPro","Kinnamplus","Engaging","2017-04-01",NULL,NULL,"GTX Pro","Celia Rouche",274
+"H6I16U57","Rosie Papadopoulos","MG Advanced","Sunnamplex","Engaging","2017-04-01",NULL,NULL,"MG Advanced","Cara Losch",274
+"JW4Q5F4Z","Cassey Cress","MG Special",NULL,"Engaging","2017-04-01",NULL,NULL,"MG Special","Rocco Neubert",274
+"KKRJ6TBY","Daniell Hammack","GTXPro","Scotfind","Engaging","2017-04-01",NULL,NULL,"GTX Pro","Rocco Neubert",274
+"MIY4MF3R","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-04-01",NULL,NULL,"MG Advanced","Celia Rouche",274
+"YLK0MRJ3","Kary Hendrixson","GTX Basic","Iselectrics","Engaging","2017-04-01",NULL,NULL,"GTX Basic","Summer Sewald",274
+"BED55OSG","Markita Hansen","GTXPro",NULL,"Engaging","2017-04-02",NULL,NULL,"GTX Pro","Celia Rouche",273
+"D5VY17OP","Kami Bicknell","GTXPro",NULL,"Engaging","2017-04-02",NULL,NULL,"GTX Pro","Summer Sewald",273
+"DQ7GS2BN","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-04-02",NULL,NULL,"GTX Plus Pro","Summer Sewald",273
+"VK9KN5PT","Boris Faz","MG Advanced",NULL,"Engaging","2017-04-02",NULL,NULL,"MG Advanced","Rocco Neubert",273
+"2HS1C21I","Elease Gluck","GTXPro",NULL,"Engaging","2017-04-03",NULL,NULL,"GTX Pro","Celia Rouche",272
+"8TRT2HNF","Markita Hansen","GTX Basic","Green-Plus","Engaging","2017-04-03",NULL,NULL,"GTX Basic","Celia Rouche",272
+"H5VBBEVI","Cassey Cress","GTX Plus Basic",NULL,"Engaging","2017-04-03",NULL,NULL,"GTX Plus Basic","Rocco Neubert",272
+"HVT28XPH","Vicki Laflamme","MG Special",NULL,"Engaging","2017-04-03",NULL,NULL,"MG Special","Celia Rouche",272
+"MB7G8DWS","Cassey Cress","GTX Plus Pro",NULL,"Engaging","2017-04-03",NULL,NULL,"GTX Plus Pro","Rocco Neubert",272
+"Q2BB73WT","Hayden Neloms","GTX Plus Basic",NULL,"Engaging","2017-04-03",NULL,NULL,"GTX Plus Basic","Celia Rouche",272
+"VM0MHPAO","Wilburn Farren","MG Special",NULL,"Engaging","2017-04-03",NULL,NULL,"MG Special","Cara Losch",272
+"ZLN48IIP","Markita Hansen","GTX Basic","Iselectrics","Engaging","2017-04-03",NULL,NULL,"GTX Basic","Celia Rouche",272
+"BPOTQCFG","Elease Gluck","MG Special",NULL,"Engaging","2017-04-04",NULL,NULL,"MG Special","Celia Rouche",271
+"D62905BC","Maureen Marcano","GTX Plus Pro",NULL,"Engaging","2017-04-04",NULL,NULL,"GTX Plus Pro","Summer Sewald",271
+"LXZD2PZD","Corliss Cosme","GTX Plus Pro",NULL,"Engaging","2017-04-04",NULL,NULL,"GTX Plus Pro","Cara Losch",271
+"XM4VD3NN","Markita Hansen","GTX Plus Basic",NULL,"Engaging","2017-04-04",NULL,NULL,"GTX Plus Basic","Celia Rouche",271
+"9ILB20UV","Markita Hansen","MG Special",NULL,"Engaging","2017-04-05",NULL,NULL,"MG Special","Celia Rouche",270
+"PNO7D8PD","Zane Levy","GTX Basic",NULL,"Engaging","2017-04-05",NULL,NULL,"GTX Basic","Summer Sewald",270
+"2GV66JA7","Daniell Hammack","MG Advanced",NULL,"Engaging","2017-04-06",NULL,NULL,"MG Advanced","Rocco Neubert",269
+"8254HM4E","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2017-04-06",NULL,NULL,"GTX Plus Basic","Summer Sewald",269
+"AKMV6WN5","Elease Gluck","GTK 500",NULL,"Engaging","2017-04-06",NULL,NULL,"GTK 500","Celia Rouche",269
+"HPIKEMB9","Elease Gluck","MG Special",NULL,"Engaging","2017-04-06",NULL,NULL,"MG Special","Celia Rouche",269
+"U0E0XHK9","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-04-06",NULL,NULL,"MG Advanced","Celia Rouche",269
+"BHHDOY2E","Kary Hendrixson","MG Advanced",NULL,"Engaging","2017-04-07",NULL,NULL,"MG Advanced","Summer Sewald",268
+"M9V8824W","Corliss Cosme","MG Advanced",NULL,"Engaging","2017-04-07",NULL,NULL,"MG Advanced","Cara Losch",268
+"QCNOCX0P","Boris Faz","GTXPro",NULL,"Engaging","2017-04-07",NULL,NULL,"GTX Pro","Rocco Neubert",268
+"UUGY3W44","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-04-07",NULL,NULL,"GTX Basic","Summer Sewald",268
+"XDECB9X2","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-04-07",NULL,NULL,"GTX Basic","Celia Rouche",268
+"FM505XD5","Daniell Hammack","GTX Plus Pro","Y-corporation","Engaging","2017-04-08",NULL,NULL,"GTX Plus Pro","Rocco Neubert",267
+"GL95LARP","Cassey Cress","GTXPro",NULL,"Engaging","2017-04-08",NULL,NULL,"GTX Pro","Rocco Neubert",267
+"J6F10SFK","Markita Hansen","MG Advanced",NULL,"Engaging","2017-04-08",NULL,NULL,"MG Advanced","Celia Rouche",267
+"U4IJO6SL","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-04-08",NULL,NULL,"GTX Pro","Celia Rouche",267
+"45B6VA2Y","Violet Mclelland","MG Special",NULL,"Engaging","2017-04-09",NULL,NULL,"MG Special","Cara Losch",266
+"PVLGUIEN","Corliss Cosme","MG Advanced",NULL,"Engaging","2017-04-09",NULL,NULL,"MG Advanced","Cara Losch",266
+"SKBDCYV5","Zane Levy","GTX Plus Basic","Zencorporation","Engaging","2017-04-09",NULL,NULL,"GTX Plus Basic","Summer Sewald",266
+"456BP2X7","Zane Levy","MG Advanced",NULL,"Engaging","2017-04-10",NULL,NULL,"MG Advanced","Summer Sewald",265
+"IKU97NEU","Markita Hansen","MG Advanced","Funholding","Engaging","2017-04-10",NULL,NULL,"MG Advanced","Celia Rouche",265
+"XQ0N9T87","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-04-10",NULL,NULL,"MG Advanced","Celia Rouche",265
+"FN1QX0BQ","Violet Mclelland","MG Special",NULL,"Engaging","2017-04-11",NULL,NULL,"MG Special","Cara Losch",264
+"J58BUYQH","Kary Hendrixson","GTX Plus Basic",NULL,"Engaging","2017-04-11",NULL,NULL,"GTX Plus Basic","Summer Sewald",264
+"3P7QQSVF","Vicki Laflamme","MG Special",NULL,"Engaging","2017-04-12",NULL,NULL,"MG Special","Celia Rouche",263
+"7Y530NLJ","Boris Faz","GTX Plus Basic","Genco Pura Olive Oil Company","Engaging","2017-04-12",NULL,NULL,"GTX Plus Basic","Rocco Neubert",263
+"CVFUMOK9","Corliss Cosme","GTX Plus Pro","Rangreen","Engaging","2017-04-12",NULL,NULL,"GTX Plus Pro","Cara Losch",263
+"PGXIPGDM","Vicki Laflamme","MG Advanced","Lexiqvolax","Engaging","2017-04-12",NULL,NULL,"MG Advanced","Celia Rouche",263
+"R0CLLIH9","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-04-12",NULL,NULL,"GTX Pro","Summer Sewald",263
+"X8GGF9MG","Rosalina Dieter","MG Special","Dontechi","Engaging","2017-04-12",NULL,NULL,"MG Special","Celia Rouche",263
+"81G840FM","Zane Levy","GTX Basic",NULL,"Engaging","2017-04-13",NULL,NULL,"GTX Basic","Summer Sewald",262
+"U5K2MZB6","Zane Levy","MG Advanced",NULL,"Engaging","2017-04-13",NULL,NULL,"MG Advanced","Summer Sewald",262
+"Z7OH4GWO","Kami Bicknell","GTXPro",NULL,"Engaging","2017-04-13",NULL,NULL,"GTX Pro","Summer Sewald",262
+"6S2ABHZS","Markita Hansen","GTX Basic",NULL,"Engaging","2017-04-14",NULL,NULL,"GTX Basic","Celia Rouche",261
+"COM9RNBL","Markita Hansen","MG Special",NULL,"Engaging","2017-04-14",NULL,NULL,"MG Special","Celia Rouche",261
+"ZVAZKWF3","Kami Bicknell","GTXPro",NULL,"Engaging","2017-04-14",NULL,NULL,"GTX Pro","Summer Sewald",261
+"ANRCHVJM","Violet Mclelland","MG Special","Plusstrip","Engaging","2017-04-15",NULL,NULL,"MG Special","Cara Losch",260
+"K6M3EX4O","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2017-04-15",NULL,NULL,"GTX Plus Basic","Summer Sewald",260
+"LWPFQ1UA","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-04-15",NULL,NULL,"GTX Basic","Summer Sewald",260
+"10AEGW41","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-04-16",NULL,NULL,"GTX Pro","Summer Sewald",259
+"6G6ZCKSB","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-04-16",NULL,NULL,"GTX Pro","Celia Rouche",259
+"2LSNRT4U","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-04-17",NULL,NULL,"GTX Pro","Summer Sewald",258
+"7K0S2P6K","Rosalina Dieter","GTXPro",NULL,"Engaging","2017-04-17",NULL,NULL,"GTX Pro","Celia Rouche",258
+"C9330YF1","Markita Hansen","GTX Basic","Blackzim","Engaging","2017-04-17",NULL,NULL,"GTX Basic","Celia Rouche",258
+"E4082SMQ","James Ascencio","GTX Basic",NULL,"Engaging","2017-04-17",NULL,NULL,"GTX Basic","Summer Sewald",258
+"GACPNKGI","Elease Gluck","MG Special",NULL,"Engaging","2017-04-17",NULL,NULL,"MG Special","Celia Rouche",258
+"LSVGDJ1A","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2017-04-17",NULL,NULL,"GTX Plus Pro","Summer Sewald",258
+"QD8F0CI6","Rosalina Dieter","GTX Basic",NULL,"Engaging","2017-04-17",NULL,NULL,"GTX Basic","Celia Rouche",258
+"49ZS7GTS","Vicki Laflamme","MG Special",NULL,"Engaging","2017-04-18",NULL,NULL,"MG Special","Celia Rouche",257
+"5K0ZFCVO","Violet Mclelland","MG Special",NULL,"Engaging","2017-04-18",NULL,NULL,"MG Special","Cara Losch",257
+"6AEVX11M","Violet Mclelland","MG Special",NULL,"Engaging","2017-04-18",NULL,NULL,"MG Special","Cara Losch",257
+"BYF6ABTZ","Kary Hendrixson","GTX Plus Pro","Opentech","Engaging","2017-04-18",NULL,NULL,"GTX Plus Pro","Summer Sewald",257
+"DJMPI9TO","Elease Gluck","GTK 500","Xx-zobam","Engaging","2017-04-18",NULL,NULL,"GTK 500","Celia Rouche",257
+"K8LRZ95S","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-04-18",NULL,NULL,"GTX Plus Basic","Summer Sewald",257
+"M857G6G1","Vicki Laflamme","MG Advanced",NULL,"Engaging","2017-04-18",NULL,NULL,"MG Advanced","Celia Rouche",257
+"Q8BZ3PC9","Rosie Papadopoulos","GTX Plus Pro",NULL,"Engaging","2017-04-18",NULL,NULL,"GTX Plus Pro","Cara Losch",257
+"U6XJRWV8","James Ascencio","MG Advanced",NULL,"Engaging","2017-04-18",NULL,NULL,"MG Advanced","Summer Sewald",257
+"0EYXI1UN","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-04-19",NULL,NULL,"MG Advanced","Celia Rouche",256
+"CTWSDG4U","Corliss Cosme","GTX Basic",NULL,"Engaging","2017-04-19",NULL,NULL,"GTX Basic","Cara Losch",256
+"S2MSQIXP","Zane Levy","GTX Basic","Hottechi","Engaging","2017-04-19",NULL,NULL,"GTX Basic","Summer Sewald",256
+"WGETO859","Boris Faz","GTX Basic",NULL,"Engaging","2017-04-19",NULL,NULL,"GTX Basic","Rocco Neubert",256
+"XOVYPE58","Rosie Papadopoulos","GTXPro","Betasoloin","Engaging","2017-04-19",NULL,NULL,"GTX Pro","Cara Losch",256
+"C32E4E1D","Kami Bicknell","MG Special",NULL,"Engaging","2017-04-20",NULL,NULL,"MG Special","Summer Sewald",255
+"U2HYH97X","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-04-20",NULL,NULL,"GTX Basic","Summer Sewald",255
+"FVGRGJU8","Rosie Papadopoulos","MG Advanced","Betatech","Engaging","2017-04-21",NULL,NULL,"MG Advanced","Cara Losch",254
+"MRWHJE9P","Cassey Cress","GTX Plus Basic",NULL,"Engaging","2017-04-21",NULL,NULL,"GTX Plus Basic","Rocco Neubert",254
+"Q6OUJCH5","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-04-21",NULL,NULL,"GTX Pro","Celia Rouche",254
+"4QFATB6J","Violet Mclelland","GTX Basic",NULL,"Engaging","2017-04-22",NULL,NULL,"GTX Basic","Cara Losch",253
+"61E7IHAY","Violet Mclelland","MG Special",NULL,"Engaging","2017-04-22",NULL,NULL,"MG Special","Cara Losch",253
+"IIVP87B8","Maureen Marcano","MG Special",NULL,"Engaging","2017-04-22",NULL,NULL,"MG Special","Summer Sewald",253
+"CY7C3ZPJ","Markita Hansen","MG Advanced",NULL,"Engaging","2017-04-23",NULL,NULL,"MG Advanced","Celia Rouche",252
+"KTC0RC8I","James Ascencio","MG Special",NULL,"Engaging","2017-04-23",NULL,NULL,"MG Special","Summer Sewald",252
+"M9GP930T","Rosalina Dieter","MG Special",NULL,"Engaging","2017-04-23",NULL,NULL,"MG Special","Celia Rouche",252
+"INKH0Y59","Vicki Laflamme","MG Special",NULL,"Engaging","2017-04-24",NULL,NULL,"MG Special","Celia Rouche",251
+"NMY6FA6X","Corliss Cosme","MG Advanced",NULL,"Engaging","2017-04-24",NULL,NULL,"MG Advanced","Cara Losch",251
+"NUQPJV8A","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-04-24",NULL,NULL,"MG Advanced","Celia Rouche",251
+"OSMGVV1S","Vicki Laflamme","MG Special",NULL,"Engaging","2017-04-24",NULL,NULL,"MG Special","Celia Rouche",251
+"VY4IVO2W","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2017-04-24",NULL,NULL,"GTX Plus Basic","Summer Sewald",251
+"BDUNPUWY","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-04-25",NULL,NULL,"GTX Plus Basic","Rocco Neubert",250
+"CEEJ2EN5","Violet Mclelland","GTX Plus Basic",NULL,"Engaging","2017-04-25",NULL,NULL,"GTX Plus Basic","Cara Losch",250
+"GQ2W1DXM","Maureen Marcano","GTXPro",NULL,"Engaging","2017-04-25",NULL,NULL,"GTX Pro","Summer Sewald",250
+"HDALWEHF","Cassey Cress","GTXPro",NULL,"Engaging","2017-04-25",NULL,NULL,"GTX Pro","Rocco Neubert",250
+"JNEQWZQK","Wilburn Farren","GTX Basic",NULL,"Engaging","2017-04-25",NULL,NULL,"GTX Basic","Cara Losch",250
+"OTJR9SSK","Hayden Neloms","GTX Plus Basic",NULL,"Engaging","2017-04-25",NULL,NULL,"GTX Plus Basic","Celia Rouche",250
+"9HYMQL4I","Zane Levy","GTX Basic",NULL,"Engaging","2017-04-26",NULL,NULL,"GTX Basic","Summer Sewald",249
+"IGRY0M4Q","Daniell Hammack","MG Advanced",NULL,"Engaging","2017-04-26",NULL,NULL,"MG Advanced","Rocco Neubert",249
+"RXAQJKSL","Corliss Cosme","GTX Plus Pro",NULL,"Engaging","2017-04-26",NULL,NULL,"GTX Plus Pro","Cara Losch",249
+"0KEO3OP7","Daniell Hammack","GTX Plus Pro",NULL,"Engaging","2017-04-27",NULL,NULL,"GTX Plus Pro","Rocco Neubert",248
+"7882RJGY","Wilburn Farren","MG Special",NULL,"Engaging","2017-04-27",NULL,NULL,"MG Special","Cara Losch",248
+"HHDQ9EW4","Kami Bicknell","GTX Basic","Inity","Engaging","2017-04-28",NULL,NULL,"GTX Basic","Summer Sewald",247
+"VMIAO42Z","Vicki Laflamme","GTX Plus Pro","Donquadtech","Engaging","2017-04-28",NULL,NULL,"GTX Plus Pro","Celia Rouche",247
+"5CZBHSRI","Kary Hendrixson","MG Advanced","Toughzap","Engaging","2017-04-29",NULL,NULL,"MG Advanced","Summer Sewald",246
+"DYNHHN6P","Maureen Marcano","GTXPro","Massive Dynamic","Engaging","2017-04-29",NULL,NULL,"GTX Pro","Summer Sewald",246
+"R9U1QNHQ","Hayden Neloms","MG Special","Betasoloin","Engaging","2017-04-29",NULL,NULL,"MG Special","Celia Rouche",246
+"UEZOR630","Elease Gluck","GTX Basic",NULL,"Engaging","2017-04-29",NULL,NULL,"GTX Basic","Celia Rouche",246
+"VP8ERXPR","Cassey Cress","MG Special",NULL,"Engaging","2017-04-29",NULL,NULL,"MG Special","Rocco Neubert",246
+"ZH14SZPT","Violet Mclelland","GTX Plus Basic",NULL,"Engaging","2017-04-29",NULL,NULL,"GTX Plus Basic","Cara Losch",246
+"OTLQMB5X","Rosalina Dieter","GTX Basic",NULL,"Engaging","2017-04-30",NULL,NULL,"GTX Basic","Celia Rouche",245
+"Q2CLAKLM","Daniell Hammack","GTX Plus Pro",NULL,"Engaging","2017-04-30",NULL,NULL,"GTX Plus Pro","Rocco Neubert",245
+"5WHMLQDK","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-05-01",NULL,NULL,"GTX Pro","Summer Sewald",244
+"7DT8UKKY","Corliss Cosme","GTX Basic","Zencorporation","Engaging","2017-05-01",NULL,NULL,"GTX Basic","Cara Losch",244
+"I92EJ805","Kami Bicknell","GTX Basic","Bluth Company","Engaging","2017-05-01",NULL,NULL,"GTX Basic","Summer Sewald",244
+"OIO2H2MY","Boris Faz","GTX Plus Pro",NULL,"Engaging","2017-05-01",NULL,NULL,"GTX Plus Pro","Rocco Neubert",244
+"OLGT0VHP","James Ascencio","GTX Plus Pro","Statholdings","Engaging","2017-05-01",NULL,NULL,"GTX Plus Pro","Summer Sewald",244
+"QP006VDE","Markita Hansen","MG Advanced","Domzoom","Engaging","2017-05-01",NULL,NULL,"MG Advanced","Celia Rouche",244
+"R1K16RZO","Maureen Marcano","GTX Plus Pro",NULL,"Engaging","2017-05-01",NULL,NULL,"GTX Plus Pro","Summer Sewald",244
+"UIX6X6R3","Zane Levy","MG Advanced","Umbrella Corporation","Engaging","2017-05-01",NULL,NULL,"MG Advanced","Summer Sewald",244
+"UYQJ2A1O","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-05-01",NULL,NULL,"GTX Plus Pro","Celia Rouche",244
+"44Y3J17P","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-05-02",NULL,NULL,"GTX Plus Basic","Rocco Neubert",243
+"60NIT1PM","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-05-02",NULL,NULL,"GTX Plus Basic","Rocco Neubert",243
+"8WB5HXOB","Zane Levy","GTX Plus Pro",NULL,"Engaging","2017-05-02",NULL,NULL,"GTX Plus Pro","Summer Sewald",243
+"J9OP2A5I","Rosalina Dieter","MG Special",NULL,"Engaging","2017-05-02",NULL,NULL,"MG Special","Celia Rouche",243
+"4ZX1WPS7","Cassey Cress","GTXPro","Inity","Engaging","2017-05-03",NULL,NULL,"GTX Pro","Rocco Neubert",242
+"86C26QSR","Markita Hansen","GTX Plus Pro",NULL,"Engaging","2017-05-03",NULL,NULL,"GTX Plus Pro","Celia Rouche",242
+"LR45YFE4","Violet Mclelland","MG Special","Groovestreet","Engaging","2017-05-03",NULL,NULL,"MG Special","Cara Losch",242
+"UJ7BYO6A","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-05-04",NULL,NULL,"MG Advanced","Cara Losch",241
+"LCQ934W7","Cassey Cress","GTX Plus Basic","Xx-holding","Engaging","2017-05-05",NULL,NULL,"GTX Plus Basic","Rocco Neubert",240
+"RG893DYQ","Markita Hansen","GTX Basic","The New York Inquirer","Engaging","2017-05-05",NULL,NULL,"GTX Basic","Celia Rouche",240
+"WQSJNIEZ","Markita Hansen","GTX Basic",NULL,"Engaging","2017-05-05",NULL,NULL,"GTX Basic","Celia Rouche",240
+"Z236WCM1","Kary Hendrixson","GTX Plus Basic","Vehement Capital Partners","Engaging","2017-05-05",NULL,NULL,"GTX Plus Basic","Summer Sewald",240
+"3F34LWKM","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-05-06",NULL,NULL,"GTX Pro","Celia Rouche",239
+"FWTTJ2G8","Kary Hendrixson","GTX Basic","Initech","Engaging","2017-05-06",NULL,NULL,"GTX Basic","Summer Sewald",239
+"HF74MC9F","Corliss Cosme","GTX Plus Pro","Ganjaflex","Engaging","2017-05-06",NULL,NULL,"GTX Plus Pro","Cara Losch",239
+"IGHYUSN8","Vicki Laflamme","GTX Plus Pro","Golddex","Engaging","2017-05-06",NULL,NULL,"GTX Plus Pro","Celia Rouche",239
+"J71N4WQ6","Markita Hansen","GTX Plus Basic",NULL,"Engaging","2017-05-06",NULL,NULL,"GTX Plus Basic","Celia Rouche",239
+"73086D08","Markita Hansen","GTX Plus Pro",NULL,"Engaging","2017-05-07",NULL,NULL,"GTX Plus Pro","Celia Rouche",238
+"OIFERO7S","Rosalina Dieter","MG Advanced",NULL,"Engaging","2017-05-07",NULL,NULL,"MG Advanced","Celia Rouche",238
+"RIC5ZHK4","Corliss Cosme","GTX Plus Basic","Plussunin","Engaging","2017-05-07",NULL,NULL,"GTX Plus Basic","Cara Losch",238
+"YVXKNYSM","Corliss Cosme","GTXPro",NULL,"Engaging","2017-05-07",NULL,NULL,"GTX Pro","Cara Losch",238
+"Z2E1UVVB","Violet Mclelland","MG Advanced",NULL,"Engaging","2017-05-07",NULL,NULL,"MG Advanced","Cara Losch",238
+"0AQGBN7B","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-05-08",NULL,NULL,"GTX Plus Basic","Summer Sewald",237
+"UU25XD9E","Zane Levy","GTXPro","Hatfan","Engaging","2017-05-08",NULL,NULL,"GTX Pro","Summer Sewald",237
+"1K6HY455","Boris Faz","MG Advanced",NULL,"Engaging","2017-05-09",NULL,NULL,"MG Advanced","Rocco Neubert",236
+"246MLWZ7","Zane Levy","GTX Basic","Rangreen","Engaging","2017-05-09",NULL,NULL,"GTX Basic","Summer Sewald",236
+"8SVMGDPA","Maureen Marcano","GTX Plus Basic","Donquadtech","Engaging","2017-05-09",NULL,NULL,"GTX Plus Basic","Summer Sewald",236
+"FHWXZ6HL","Rosie Papadopoulos","GTXPro",NULL,"Engaging","2017-05-09",NULL,NULL,"GTX Pro","Cara Losch",236
+"GL1YE4PQ","Markita Hansen","GTK 500",NULL,"Engaging","2017-05-09",NULL,NULL,"GTK 500","Celia Rouche",236
+"HFUZQFQQ","Markita Hansen","GTX Basic","Groovestreet","Engaging","2017-05-09",NULL,NULL,"GTX Basic","Celia Rouche",236
+"K5GFWLKM","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-05-09",NULL,NULL,"GTX Plus Basic","Rocco Neubert",236
+"Q2RY668B","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-05-10",NULL,NULL,"GTX Basic","Summer Sewald",235
+"T5SX9Z3T","Vicki Laflamme","GTX Basic","Conecom","Engaging","2017-05-10",NULL,NULL,"GTX Basic","Celia Rouche",235
+"VBFYOCDO","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-05-10",NULL,NULL,"GTX Basic","Summer Sewald",235
+"5IQAJGCU","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-05-11",NULL,NULL,"GTX Basic","Summer Sewald",234
+"8I84MV5A","Cassey Cress","GTX Basic","Zencorporation","Engaging","2017-05-11",NULL,NULL,"GTX Basic","Rocco Neubert",234
+"E8QHX9TE","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-05-11",NULL,NULL,"GTX Plus Pro","Celia Rouche",234
+"KF05URX0","Corliss Cosme","MG Special",NULL,"Engaging","2017-05-11",NULL,NULL,"MG Special","Cara Losch",234
+"LTVGILHP","Kary Hendrixson","GTX Basic","Bioholding","Engaging","2017-05-11",NULL,NULL,"GTX Basic","Summer Sewald",234
+"MV227O65","Maureen Marcano","GTX Plus Pro","Sonron","Engaging","2017-05-11",NULL,NULL,"GTX Plus Pro","Summer Sewald",234
+"VPG5E490","Boris Faz","GTX Basic","Bubba Gump","Engaging","2017-05-11",NULL,NULL,"GTX Basic","Rocco Neubert",234
+"3N46WQVI","Hayden Neloms","MG Advanced","Faxquote","Engaging","2017-05-13",NULL,NULL,"MG Advanced","Celia Rouche",232
+"I6UG2OLX","Corliss Cosme","MG Advanced",NULL,"Engaging","2017-05-13",NULL,NULL,"MG Advanced","Cara Losch",232
+"848QSODT","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-05-14",NULL,NULL,"GTX Basic","Celia Rouche",231
+"89P5UVQ0","Wilburn Farren","GTXPro",NULL,"Engaging","2017-05-14",NULL,NULL,"GTX Pro","Cara Losch",231
+"ALZNZ666","Boris Faz","MG Advanced","Toughzap","Engaging","2017-05-14",NULL,NULL,"MG Advanced","Rocco Neubert",231
+"BJO24Z5A","Cassey Cress","GTX Plus Basic",NULL,"Engaging","2017-05-14",NULL,NULL,"GTX Plus Basic","Rocco Neubert",231
+"EF24VTVA","James Ascencio","GTX Plus Pro","Kinnamplus","Engaging","2017-05-14",NULL,NULL,"GTX Plus Pro","Summer Sewald",231
+"HY94AVIW","Maureen Marcano","GTX Basic",NULL,"Engaging","2017-05-14",NULL,NULL,"GTX Basic","Summer Sewald",231
+"T4FQOS6J","Maureen Marcano","GTX Plus Basic","Opentech","Engaging","2017-05-14",NULL,NULL,"GTX Plus Basic","Summer Sewald",231
+"3372JYYQ","Cassey Cress","MG Advanced","Condax","Engaging","2017-05-15",NULL,NULL,"MG Advanced","Rocco Neubert",230
+"7YT7NRV9","Elease Gluck","MG Special",NULL,"Engaging","2017-05-15",NULL,NULL,"MG Special","Celia Rouche",230
+"KJHM27ZM","Daniell Hammack","GTX Plus Pro","Labdrill","Engaging","2017-05-15",NULL,NULL,"GTX Plus Pro","Rocco Neubert",230
+"X4FW4JR1","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-05-15",NULL,NULL,"GTX Basic","Summer Sewald",230
+"XAC1J3TF","Rosalina Dieter","MG Advanced",NULL,"Engaging","2017-05-15",NULL,NULL,"MG Advanced","Celia Rouche",230
+"BTRIUUWG","Rosie Papadopoulos","GTX Basic",NULL,"Engaging","2017-05-16",NULL,NULL,"GTX Basic","Cara Losch",229
+"HF2DSIT5","Elease Gluck","GTX Basic",NULL,"Engaging","2017-05-16",NULL,NULL,"GTX Basic","Celia Rouche",229
+"M3IMVC9G","Rosalina Dieter","GTX Plus Basic",NULL,"Engaging","2017-05-16",NULL,NULL,"GTX Plus Basic","Celia Rouche",229
+"ZIK2R3S7","Corliss Cosme","MG Advanced",NULL,"Engaging","2017-05-16",NULL,NULL,"MG Advanced","Cara Losch",229
+"04OAV3CV","Elease Gluck","GTX Plus Pro",NULL,"Engaging","2017-05-17",NULL,NULL,"GTX Plus Pro","Celia Rouche",228
+"3SEMPUU1","Markita Hansen","GTXPro","Labdrill","Engaging","2017-05-17",NULL,NULL,"GTX Pro","Celia Rouche",228
+"8GV0BQTU","Kary Hendrixson","MG Advanced","Xx-holding","Engaging","2017-05-17",NULL,NULL,"MG Advanced","Summer Sewald",228
+"XRO7PMA2","Cassey Cress","GTX Plus Basic",NULL,"Engaging","2017-05-17",NULL,NULL,"GTX Plus Basic","Rocco Neubert",228
+"0K59ZLQC","Corliss Cosme","GTX Basic","Donquadtech","Engaging","2017-05-18",NULL,NULL,"GTX Basic","Cara Losch",227
+"2BXYT4PD","Hayden Neloms","GTX Plus Pro","Funholding","Engaging","2017-05-18",NULL,NULL,"GTX Plus Pro","Celia Rouche",227
+"2FMT1053","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-05-18",NULL,NULL,"MG Advanced","Celia Rouche",227
+"7D75QXBD","Kary Hendrixson","GTX Plus Basic","Groovestreet","Engaging","2017-05-18",NULL,NULL,"GTX Plus Basic","Summer Sewald",227
+"CX4ZLSDW","Wilburn Farren","MG Special",NULL,"Engaging","2017-05-18",NULL,NULL,"MG Special","Cara Losch",227
+"D85PDC6S","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-05-18",NULL,NULL,"GTX Plus Pro","Summer Sewald",227
+"HU970PDK","James Ascencio","GTX Plus Pro","Donquadtech","Engaging","2017-05-18",NULL,NULL,"GTX Plus Pro","Summer Sewald",227
+"N3GVE0VP","Markita Hansen","GTK 500",NULL,"Engaging","2017-05-18",NULL,NULL,"GTK 500","Celia Rouche",227
+"OK39IHP1","Rosalina Dieter","MG Special",NULL,"Engaging","2017-05-18",NULL,NULL,"MG Special","Celia Rouche",227
+"UFL6ZQDV","Zane Levy","GTX Basic",NULL,"Engaging","2017-05-18",NULL,NULL,"GTX Basic","Summer Sewald",227
+"8Z4ZMS9U","Violet Mclelland","MG Advanced",NULL,"Engaging","2017-05-19",NULL,NULL,"MG Advanced","Cara Losch",226
+"BRFHWGVC","Kary Hendrixson","GTX Plus Basic",NULL,"Engaging","2017-05-19",NULL,NULL,"GTX Plus Basic","Summer Sewald",226
+"MGD7DZAU","Kami Bicknell","GTX Basic","Globex Corporation","Engaging","2017-05-19",NULL,NULL,"GTX Basic","Summer Sewald",226
+"JL9ERNVY","Boris Faz","GTX Plus Pro",NULL,"Engaging","2017-05-20",NULL,NULL,"GTX Plus Pro","Rocco Neubert",225
+"JM5GDLEF","Corliss Cosme","GTXPro",NULL,"Engaging","2017-05-20",NULL,NULL,"GTX Pro","Cara Losch",225
+"CX0SXNCN","Corliss Cosme","GTX Basic","Treequote","Engaging","2017-05-21",NULL,NULL,"GTX Basic","Cara Losch",224
+"PPUSV3RG","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2017-05-21",NULL,NULL,"GTX Plus Pro","Summer Sewald",224
+"RE3UNESR","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-05-21",NULL,NULL,"GTX Basic","Summer Sewald",224
+"2YLXKON1","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-05-22",NULL,NULL,"MG Advanced","Celia Rouche",223
+"6I125KPN","Daniell Hammack","MG Advanced",NULL,"Engaging","2017-05-22",NULL,NULL,"MG Advanced","Rocco Neubert",223
+"SWEQFKRF","Rosie Papadopoulos","GTXPro",NULL,"Engaging","2017-05-22",NULL,NULL,"GTX Pro","Cara Losch",223
+"U177IWW0","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-05-22",NULL,NULL,"GTX Plus Basic","Summer Sewald",223
+"WM7XURV6","Corliss Cosme","GTX Plus Basic","Groovestreet","Engaging","2017-05-22",NULL,NULL,"GTX Plus Basic","Cara Losch",223
+"WS3BIQ4S","Markita Hansen","GTX Plus Pro",NULL,"Engaging","2017-05-22",NULL,NULL,"GTX Plus Pro","Celia Rouche",223
+"ZJQKUIZ4","Kary Hendrixson","MG Special","Opentech","Engaging","2017-05-22",NULL,NULL,"MG Special","Summer Sewald",223
+"3H3TNCP5","James Ascencio","GTX Plus Basic","Condax","Engaging","2017-05-23",NULL,NULL,"GTX Plus Basic","Summer Sewald",222
+"41RF80KQ","Boris Faz","GTX Plus Pro",NULL,"Engaging","2017-05-23",NULL,NULL,"GTX Plus Pro","Rocco Neubert",222
+"CYB0NUCJ","Cassey Cress","MG Special",NULL,"Engaging","2017-05-23",NULL,NULL,"MG Special","Rocco Neubert",222
+"HYSOZRCG","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-05-23",NULL,NULL,"GTX Plus Basic","Rocco Neubert",222
+"11V16SZZ","Corliss Cosme","GTX Basic","Labdrill","Engaging","2017-05-24",NULL,NULL,"GTX Basic","Cara Losch",221
+"3IWUUUCN","Elease Gluck","GTXPro",NULL,"Engaging","2017-05-24",NULL,NULL,"GTX Pro","Celia Rouche",221
+"4G0X8VHP","Markita Hansen","MG Advanced","Y-corporation","Engaging","2017-05-24",NULL,NULL,"MG Advanced","Celia Rouche",221
+"6BIZ2MB6","Maureen Marcano","MG Special",NULL,"Engaging","2017-05-24",NULL,NULL,"MG Special","Summer Sewald",221
+"K7TV5UBZ","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-05-24",NULL,NULL,"GTX Plus Pro","Summer Sewald",221
+"0STR2QEA","Corliss Cosme","GTX Plus Pro","Inity","Engaging","2017-05-25",NULL,NULL,"GTX Plus Pro","Cara Losch",220
+"2PI827MA","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-05-25",NULL,NULL,"GTX Pro","Summer Sewald",220
+"E5V4WT18","Vicki Laflamme","MG Special","Genco Pura Olive Oil Company","Engaging","2017-05-25",NULL,NULL,"MG Special","Celia Rouche",220
+"Y2EC6KYG","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-05-25",NULL,NULL,"MG Advanced","Celia Rouche",220
+"ZK4S74FD","Vicki Laflamme","GTX Plus Pro","Singletechno","Engaging","2017-05-25",NULL,NULL,"GTX Plus Pro","Celia Rouche",220
+"3ATYY665","Kami Bicknell","GTXPro","Conecom","Engaging","2017-05-26",NULL,NULL,"GTX Pro","Summer Sewald",219
+"7AXR8U55","Boris Faz","MG Advanced",NULL,"Engaging","2017-05-26",NULL,NULL,"MG Advanced","Rocco Neubert",219
+"7KKFQ7LX","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-05-26",NULL,NULL,"MG Advanced","Celia Rouche",219
+"7X0T2QOL","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-05-26",NULL,NULL,"MG Advanced","Celia Rouche",219
+"EPSIB2JR","Violet Mclelland","MG Special","Zoomit","Engaging","2017-05-26",NULL,NULL,"MG Special","Cara Losch",219
+"G1L2YY5P","Zane Levy","GTX Basic",NULL,"Engaging","2017-05-26",NULL,NULL,"GTX Basic","Summer Sewald",219
+"IBZI95HI","James Ascencio","GTX Plus Basic","Zoomit","Engaging","2017-05-26",NULL,NULL,"GTX Plus Basic","Summer Sewald",219
+"DC2JL47C","Daniell Hammack","GTXPro","Dontechi","Engaging","2017-05-27",NULL,NULL,"GTX Pro","Rocco Neubert",218
+"GMN9KQN2","Daniell Hammack","GTXPro",NULL,"Engaging","2017-05-27",NULL,NULL,"GTX Pro","Rocco Neubert",218
+"BO1ZOZG2","Kary Hendrixson","GTX Plus Basic","Ontomedia","Engaging","2017-05-28",NULL,NULL,"GTX Plus Basic","Summer Sewald",217
+"MWSPTOQK","Zane Levy","GTXPro",NULL,"Engaging","2017-05-28",NULL,NULL,"GTX Pro","Summer Sewald",217
+"OERROEPM","Markita Hansen","GTX Basic",NULL,"Engaging","2017-05-28",NULL,NULL,"GTX Basic","Celia Rouche",217
+"VXTVHC1Z","Boris Faz","GTX Plus Pro",NULL,"Engaging","2017-05-28",NULL,NULL,"GTX Plus Pro","Rocco Neubert",217
+"8G3HB5S6","James Ascencio","GTX Basic",NULL,"Engaging","2017-05-29",NULL,NULL,"GTX Basic","Summer Sewald",216
+"EUYJDW9C","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-05-29",NULL,NULL,"GTX Pro","Summer Sewald",216
+"MPME6VZD","Kami Bicknell","GTX Plus Basic","Dontechi","Engaging","2017-05-29",NULL,NULL,"GTX Plus Basic","Summer Sewald",216
+"RY6T3GLC","Corliss Cosme","GTXPro","Zathunicon","Engaging","2017-05-29",NULL,NULL,"GTX Pro","Cara Losch",216
+"UMXZFLO8","Zane Levy","GTXPro",NULL,"Engaging","2017-05-29",NULL,NULL,"GTX Pro","Summer Sewald",216
+"YRTI0EKE","Rosalina Dieter","GTX Basic",NULL,"Engaging","2017-05-29",NULL,NULL,"GTX Basic","Celia Rouche",216
+"QNVW1NSS","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-05-30",NULL,NULL,"MG Advanced","Cara Losch",215
+"GIPPUV2F","Hayden Neloms","GTX Plus Basic","Nam-zim","Engaging","2017-05-31",NULL,NULL,"GTX Plus Basic","Celia Rouche",214
+"HTBPSC2D","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-05-31",NULL,NULL,"GTX Basic","Summer Sewald",214
+"SIBR2J01","Maureen Marcano","MG Special",NULL,"Engaging","2017-05-31",NULL,NULL,"MG Special","Summer Sewald",214
+"UGTXH980","Daniell Hammack","GTXPro",NULL,"Engaging","2017-06-01",NULL,NULL,"GTX Pro","Rocco Neubert",213
+"ZTVWSE98","Rosalina Dieter","MG Special",NULL,"Engaging","2017-06-01",NULL,NULL,"MG Special","Celia Rouche",213
+"CUV49MUR","Violet Mclelland","GTXPro","Zathunicon","Engaging","2017-06-02",NULL,NULL,"GTX Pro","Cara Losch",212
+"N7G1TU1X","James Ascencio","MG Advanced",NULL,"Engaging","2017-06-02",NULL,NULL,"MG Advanced","Summer Sewald",212
+"SPV7OJTH","Cassey Cress","MG Advanced",NULL,"Engaging","2017-06-02",NULL,NULL,"MG Advanced","Rocco Neubert",212
+"7VMOJBPN","Kami Bicknell","GTXPro","Faxquote","Engaging","2017-06-03",NULL,NULL,"GTX Pro","Summer Sewald",211
+"YTGQKC7A","Rosalina Dieter","MG Special","Dalttechnology","Engaging","2017-06-03",NULL,NULL,"MG Special","Celia Rouche",211
+"4LXUITP3","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-06-04",NULL,NULL,"GTX Basic","Summer Sewald",210
+"F8QQEW1W","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2017-06-04",NULL,NULL,"GTX Plus Basic","Summer Sewald",210
+"GXC8JN36","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-06-04",NULL,NULL,"GTX Pro","Summer Sewald",210
+"XTE9XJTS","Kary Hendrixson","MG Special","Zencorporation","Engaging","2017-06-04",NULL,NULL,"MG Special","Summer Sewald",210
+"7J0ZLDB1","Zane Levy","MG Special",NULL,"Engaging","2017-06-05",NULL,NULL,"MG Special","Summer Sewald",209
+"PIFPDJMN","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-06-05",NULL,NULL,"GTX Basic","Summer Sewald",209
+"9GYIYGHW","Violet Mclelland","MG Advanced",NULL,"Engaging","2017-06-06",NULL,NULL,"MG Advanced","Cara Losch",208
+"XQY4Z4KI","Rosie Papadopoulos","MG Special",NULL,"Engaging","2017-06-06",NULL,NULL,"MG Special","Cara Losch",208
+"C6TQMD3C","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-06-07",NULL,NULL,"GTX Plus Pro","Celia Rouche",207
+"DW29KM30","Elease Gluck","MG Advanced","Zathunicon","Engaging","2017-06-07",NULL,NULL,"MG Advanced","Celia Rouche",207
+"G1AKE0NR","Zane Levy","GTXPro",NULL,"Engaging","2017-06-07",NULL,NULL,"GTX Pro","Summer Sewald",207
+"IQMW1VDP","Violet Mclelland","MG Special",NULL,"Engaging","2017-06-07",NULL,NULL,"MG Special","Cara Losch",207
+"R9AVNYCO","Zane Levy","GTX Plus Basic","Conecom","Engaging","2017-06-07",NULL,NULL,"GTX Plus Basic","Summer Sewald",207
+"RKVXBXBM","Markita Hansen","MG Special",NULL,"Engaging","2017-06-07",NULL,NULL,"MG Special","Celia Rouche",207
+"AY3KTIXX","James Ascencio","GTX Plus Pro","Cheers","Engaging","2017-06-08",NULL,NULL,"GTX Plus Pro","Summer Sewald",206
+"D17T8PTH","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-06-08",NULL,NULL,"GTX Basic","Celia Rouche",206
+"S2J63YRV","Rosie Papadopoulos","MG Special",NULL,"Engaging","2017-06-08",NULL,NULL,"MG Special","Cara Losch",206
+"BJJQSJD8","Daniell Hammack","GTX Plus Basic","Zotware","Engaging","2017-06-09",NULL,NULL,"GTX Plus Basic","Rocco Neubert",205
+"FHM7LYZ3","Corliss Cosme","MG Special",NULL,"Engaging","2017-06-09",NULL,NULL,"MG Special","Cara Losch",205
+"REO3FMSB","Corliss Cosme","MG Advanced","Massive Dynamic","Engaging","2017-06-09",NULL,NULL,"MG Advanced","Cara Losch",205
+"T56J7ES7","Kami Bicknell","GTX Plus Basic","Nam-zim","Engaging","2017-06-09",NULL,NULL,"GTX Plus Basic","Summer Sewald",205
+"GG85QBTM","Elease Gluck","GTK 500","Lexiqvolax","Engaging","2017-06-10",NULL,NULL,"GTK 500","Celia Rouche",204
+"LC2RIMSX","Rosalina Dieter","GTXPro","Vehement Capital Partners","Engaging","2017-06-10",NULL,NULL,"GTX Pro","Celia Rouche",204
+"RUAU1ORD","Zane Levy","GTX Basic",NULL,"Engaging","2017-06-10",NULL,NULL,"GTX Basic","Summer Sewald",204
+"477HSG28","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-06-11",NULL,NULL,"GTX Basic","Celia Rouche",203
+"5653N8BM","Rosie Papadopoulos","GTX Plus Basic","Zoomit","Engaging","2017-06-11",NULL,NULL,"GTX Plus Basic","Cara Losch",203
+"ZI89S9HC","Markita Hansen","MG Advanced","Dalttechnology","Engaging","2017-06-11",NULL,NULL,"MG Advanced","Celia Rouche",203
+"3A7G5K0E","Rosalina Dieter","GTX Basic",NULL,"Engaging","2017-06-12",NULL,NULL,"GTX Basic","Celia Rouche",202
+"MCA0202R","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-06-12",NULL,NULL,"GTX Basic","Summer Sewald",202
+"SE6OIGYN","Violet Mclelland","GTX Plus Basic","Isdom","Engaging","2017-06-12",NULL,NULL,"GTX Plus Basic","Cara Losch",202
+"TNWCER5C","Rosie Papadopoulos","GTX Plus Basic",NULL,"Engaging","2017-06-12",NULL,NULL,"GTX Plus Basic","Cara Losch",202
+"WWCMITY9","Rosalina Dieter","GTXPro","Funholding","Engaging","2017-06-12",NULL,NULL,"GTX Pro","Celia Rouche",202
+"YT34YUZN","Corliss Cosme","GTXPro","Betasoloin","Engaging","2017-06-12",NULL,NULL,"GTX Pro","Cara Losch",202
+"7HSRDCCK","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2017-06-13",NULL,NULL,"GTX Plus Pro","Summer Sewald",201
+"C7ODMOS2","Zane Levy","MG Advanced",NULL,"Engaging","2017-06-13",NULL,NULL,"MG Advanced","Summer Sewald",201
+"WA4TPQ5U","Maureen Marcano","GTX Plus Basic","Zoomit","Engaging","2017-06-13",NULL,NULL,"GTX Plus Basic","Summer Sewald",201
+"WTAM4BED","Cassey Cress","MG Special",NULL,"Engaging","2017-06-13",NULL,NULL,"MG Special","Rocco Neubert",201
+"3VC45PML","James Ascencio","GTX Basic",NULL,"Engaging","2017-06-14",NULL,NULL,"GTX Basic","Summer Sewald",200
+"5URQT67R","Markita Hansen","GTK 500","Treequote","Engaging","2017-06-14",NULL,NULL,"GTK 500","Celia Rouche",200
+"JS5N8USN","Corliss Cosme","GTX Plus Basic",NULL,"Engaging","2017-06-14",NULL,NULL,"GTX Plus Basic","Cara Losch",200
+"YX4E972E","Markita Hansen","GTXPro","Conecom","Engaging","2017-06-14",NULL,NULL,"GTX Pro","Celia Rouche",200
+"HKV37WU9","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-06-15",NULL,NULL,"GTX Basic","Celia Rouche",199
+"OXNWRI4I","Rosalina Dieter","MG Special",NULL,"Engaging","2017-06-15",NULL,NULL,"MG Special","Celia Rouche",199
+"YXXWQA4G","Zane Levy","MG Advanced",NULL,"Engaging","2017-06-15",NULL,NULL,"MG Advanced","Summer Sewald",199
+"ZU3GICE9","Maureen Marcano","GTX Basic",NULL,"Engaging","2017-06-15",NULL,NULL,"GTX Basic","Summer Sewald",199
+"0LRVHITK","Violet Mclelland","MG Special",NULL,"Engaging","2017-06-16",NULL,NULL,"MG Special","Cara Losch",198
+"3C5GNT3Q","Vicki Laflamme","MG Special",NULL,"Engaging","2017-06-16",NULL,NULL,"MG Special","Celia Rouche",198
+"L1YN7LDL","Cassey Cress","MG Special","Bluth Company","Engaging","2017-06-16",NULL,NULL,"MG Special","Rocco Neubert",198
+"NEFPSWOJ","Markita Hansen","GTX Plus Basic","Toughzap","Engaging","2017-06-16",NULL,NULL,"GTX Plus Basic","Celia Rouche",198
+"PFKDTEYU","Rosie Papadopoulos","GTXPro","Xx-zobam","Engaging","2017-06-16",NULL,NULL,"GTX Pro","Cara Losch",198
+"1ORXGKVH","Kary Hendrixson","GTXPro","Sonron","Engaging","2017-06-17",NULL,NULL,"GTX Pro","Summer Sewald",197
+"2O76H591","James Ascencio","MG Advanced",NULL,"Engaging","2017-06-17",NULL,NULL,"MG Advanced","Summer Sewald",197
+"EGEJA2HY","Markita Hansen","GTX Basic",NULL,"Engaging","2017-06-17",NULL,NULL,"GTX Basic","Celia Rouche",197
+"FHYD80FB","Kami Bicknell","GTXPro",NULL,"Engaging","2017-06-17",NULL,NULL,"GTX Pro","Summer Sewald",197
+"HABN7JBG","Elease Gluck","GTX Basic","Rantouch","Engaging","2017-06-17",NULL,NULL,"GTX Basic","Celia Rouche",197
+"KSOW4MUK","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-06-17",NULL,NULL,"GTX Basic","Summer Sewald",197
+"TIPG6R0Z","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-06-17",NULL,NULL,"GTX Basic","Celia Rouche",197
+"EFIR7HGR","Daniell Hammack","MG Advanced","Groovestreet","Engaging","2017-06-18",NULL,NULL,"MG Advanced","Rocco Neubert",196
+"H176AX96","James Ascencio","MG Advanced","Gekko & Co","Engaging","2017-06-18",NULL,NULL,"MG Advanced","Summer Sewald",196
+"H3DYTZIQ","Cassey Cress","GTX Plus Basic","Scottech","Engaging","2017-06-18",NULL,NULL,"GTX Plus Basic","Rocco Neubert",196
+"HEWKNHTH","Daniell Hammack","GTX Plus Pro",NULL,"Engaging","2017-06-18",NULL,NULL,"GTX Plus Pro","Rocco Neubert",196
+"XU836DFA","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-06-18",NULL,NULL,"GTX Basic","Summer Sewald",196
+"54OH0061","Maureen Marcano","GTXPro",NULL,"Engaging","2017-06-19",NULL,NULL,"GTX Pro","Summer Sewald",195
+"961ED0B1","Corliss Cosme","GTX Plus Basic",NULL,"Engaging","2017-06-19",NULL,NULL,"GTX Plus Basic","Cara Losch",195
+"LLQCQOCR","Kary Hendrixson","GTX Plus Basic",NULL,"Engaging","2017-06-19",NULL,NULL,"GTX Plus Basic","Summer Sewald",195
+"PCVNB0NO","Zane Levy","GTX Basic",NULL,"Engaging","2017-06-19",NULL,NULL,"GTX Basic","Summer Sewald",195
+"2MKG6ZDD","James Ascencio","GTX Basic","Domzoom","Engaging","2017-06-20",NULL,NULL,"GTX Basic","Summer Sewald",194
+"96798U7Y","Rosie Papadopoulos","GTXPro",NULL,"Engaging","2017-06-20",NULL,NULL,"GTX Pro","Cara Losch",194
+"B6Z5NFV0","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-06-20",NULL,NULL,"MG Advanced","Cara Losch",194
+"E29GOFUV","Elease Gluck","MG Special","Sumace","Engaging","2017-06-20",NULL,NULL,"MG Special","Celia Rouche",194
+"KDPBAHOJ","Kami Bicknell","MG Advanced",NULL,"Engaging","2017-06-20",NULL,NULL,"MG Advanced","Summer Sewald",194
+"RUFJMV3I","James Ascencio","MG Special",NULL,"Engaging","2017-06-20",NULL,NULL,"MG Special","Summer Sewald",194
+"VH6OFWCV","Zane Levy","MG Advanced",NULL,"Engaging","2017-06-20",NULL,NULL,"MG Advanced","Summer Sewald",194
+"WEKW3XIN","Cassey Cress","GTX Plus Pro","Condax","Engaging","2017-06-20",NULL,NULL,"GTX Plus Pro","Rocco Neubert",194
+"14CNQKX8","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-06-21",NULL,NULL,"GTX Pro","Summer Sewald",193
+"BJO4VYLK","Daniell Hammack","GTXPro",NULL,"Engaging","2017-06-21",NULL,NULL,"GTX Pro","Rocco Neubert",193
+"10THTNLC","Zane Levy","GTX Plus Basic",NULL,"Engaging","2017-06-22",NULL,NULL,"GTX Plus Basic","Summer Sewald",192
+"VHZFABAC","Daniell Hammack","MG Special",NULL,"Engaging","2017-06-22",NULL,NULL,"MG Special","Rocco Neubert",192
+"BJOY31DL","Violet Mclelland","MG Special","Betasoloin","Engaging","2017-06-23",NULL,NULL,"MG Special","Cara Losch",191
+"O9WYT5ST","Zane Levy","GTXPro","Kan-code","Engaging","2017-06-23",NULL,NULL,"GTX Pro","Summer Sewald",191
+"QU6CFZ22","Cassey Cress","MG Advanced",NULL,"Engaging","2017-06-23",NULL,NULL,"MG Advanced","Rocco Neubert",191
+"13FIM9V3","Corliss Cosme","GTXPro",NULL,"Engaging","2017-06-24",NULL,NULL,"GTX Pro","Cara Losch",190
+"74KGIZW4","Kary Hendrixson","GTXPro","Betasoloin","Engaging","2017-06-24",NULL,NULL,"GTX Pro","Summer Sewald",190
+"EBLSL27F","Boris Faz","GTX Plus Pro",NULL,"Engaging","2017-06-24",NULL,NULL,"GTX Plus Pro","Rocco Neubert",190
+"HSYU33MS","Vicki Laflamme","MG Special",NULL,"Engaging","2017-06-24",NULL,NULL,"MG Special","Celia Rouche",190
+"24REVMX7","Rosalina Dieter","GTX Basic",NULL,"Engaging","2017-06-25",NULL,NULL,"GTX Basic","Celia Rouche",189
+"2FNTCPOU","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-06-25",NULL,NULL,"GTX Plus Pro","Celia Rouche",189
+"A8QRKXG3","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-06-25",NULL,NULL,"GTX Pro","Celia Rouche",189
+"AW4PSTWR","Rosie Papadopoulos","GTX Basic","Ron-tech","Engaging","2017-06-25",NULL,NULL,"GTX Basic","Cara Losch",189
+"S2SC8AP7","Violet Mclelland","MG Special",NULL,"Engaging","2017-06-25",NULL,NULL,"MG Special","Cara Losch",189
+"Z6R4KJFU","Daniell Hammack","GTXPro",NULL,"Engaging","2017-06-25",NULL,NULL,"GTX Pro","Rocco Neubert",189
+"23NAJF9W","Zane Levy","GTXPro","Plussunin","Engaging","2017-06-26",NULL,NULL,"GTX Pro","Summer Sewald",188
+"ND0OV6MQ","Kary Hendrixson","GTX Plus Basic",NULL,"Engaging","2017-06-26",NULL,NULL,"GTX Plus Basic","Summer Sewald",188
+"ZT52DT8H","Daniell Hammack","MG Advanced",NULL,"Engaging","2017-06-26",NULL,NULL,"MG Advanced","Rocco Neubert",188
+"HTF7TYQS","Daniell Hammack","GTXPro",NULL,"Engaging","2017-06-27",NULL,NULL,"GTX Pro","Rocco Neubert",187
+"R443AUAG","Violet Mclelland","GTXPro",NULL,"Engaging","2017-06-27",NULL,NULL,"GTX Pro","Cara Losch",187
+"SZAMHBGA","Violet Mclelland","MG Advanced","Nam-zim","Engaging","2017-06-28",NULL,NULL,"MG Advanced","Cara Losch",186
+"V71FMJBD","Rosie Papadopoulos","MG Advanced",NULL,"Engaging","2017-06-28",NULL,NULL,"MG Advanced","Cara Losch",186
+"EMUG64GW","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-06-29",NULL,NULL,"GTX Basic","Summer Sewald",185
+"T4FR3FAC","Vicki Laflamme","MG Advanced",NULL,"Engaging","2017-06-29",NULL,NULL,"MG Advanced","Celia Rouche",185
+"XYRO1TLJ","Markita Hansen","GTXPro",NULL,"Engaging","2017-06-29",NULL,NULL,"GTX Pro","Celia Rouche",185
+"ZD1X3R4G","Corliss Cosme","GTX Plus Basic",NULL,"Engaging","2017-06-29",NULL,NULL,"GTX Plus Basic","Cara Losch",185
+"3T23AW36","James Ascencio","GTX Plus Basic",NULL,"Engaging","2017-06-30",NULL,NULL,"GTX Plus Basic","Summer Sewald",184
+"BMH2FEGF","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-06-30",NULL,NULL,"GTX Plus Basic","Rocco Neubert",184
+"04SCU6DK","Corliss Cosme","MG Advanced",NULL,"Engaging","2017-07-01",NULL,NULL,"MG Advanced","Cara Losch",183
+"AR33M33M","Hayden Neloms","GTX Plus Basic",NULL,"Engaging","2017-07-01",NULL,NULL,"GTX Plus Basic","Celia Rouche",183
+"BCA6Y34B","Rosie Papadopoulos","MG Advanced",NULL,"Engaging","2017-07-01",NULL,NULL,"MG Advanced","Cara Losch",183
+"FOJG3OCO","Corliss Cosme","GTX Plus Pro",NULL,"Engaging","2017-07-01",NULL,NULL,"GTX Plus Pro","Cara Losch",183
+"H9N9DP3D","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-07-01",NULL,NULL,"GTX Basic","Celia Rouche",183
+"JUHQ1POT","Boris Faz","GTX Plus Basic","Streethex","Engaging","2017-07-01",NULL,NULL,"GTX Plus Basic","Rocco Neubert",183
+"VSYO182N","Kary Hendrixson","GTXPro","Dalttechnology","Engaging","2017-07-01",NULL,NULL,"GTX Pro","Summer Sewald",183
+"4EGO7VCJ","Kami Bicknell","GTXPro",NULL,"Engaging","2017-07-02",NULL,NULL,"GTX Pro","Summer Sewald",182
+"HAUB1NBF","Corliss Cosme","GTXPro",NULL,"Engaging","2017-07-02",NULL,NULL,"GTX Pro","Cara Losch",182
+"HIV4W2E0","Kary Hendrixson","GTX Plus Basic","Betasoloin","Engaging","2017-07-02",NULL,NULL,"GTX Plus Basic","Summer Sewald",182
+"HLDA8IA1","Elease Gluck","MG Special",NULL,"Engaging","2017-07-02",NULL,NULL,"MG Special","Celia Rouche",182
+"WQAKXOYU","Boris Faz","GTXPro",NULL,"Engaging","2017-07-02",NULL,NULL,"GTX Pro","Rocco Neubert",182
+"Z9S1ZX7W","Daniell Hammack","GTX Plus Basic","Condax","Engaging","2017-07-02",NULL,NULL,"GTX Plus Basic","Rocco Neubert",182
+"35LLMROC","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-07-03",NULL,NULL,"GTX Basic","Summer Sewald",181
+"49T60OCI","Cassey Cress","GTX Plus Pro","Scottech","Engaging","2017-07-04",NULL,NULL,"GTX Plus Pro","Rocco Neubert",180
+"UGB3A3CE","Maureen Marcano","MG Special",NULL,"Engaging","2017-07-04",NULL,NULL,"MG Special","Summer Sewald",180
+"W07RZO17","Kary Hendrixson","MG Advanced",NULL,"Engaging","2017-07-04",NULL,NULL,"MG Advanced","Summer Sewald",180
+"AWORM94L","Cassey Cress","GTX Basic",NULL,"Engaging","2017-07-05",NULL,NULL,"GTX Basic","Rocco Neubert",179
+"K7056XS7","Rosie Papadopoulos","MG Advanced","Kinnamplus","Engaging","2017-07-05",NULL,NULL,"MG Advanced","Cara Losch",179
+"QP0QCP8Y","Kary Hendrixson","GTX Plus Pro","Dalttechnology","Engaging","2017-07-05",NULL,NULL,"GTX Plus Pro","Summer Sewald",179
+"SXYJU7LC","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-07-05",NULL,NULL,"GTX Basic","Summer Sewald",179
+"81PWOUF0","Maureen Marcano","GTXPro",NULL,"Engaging","2017-07-06",NULL,NULL,"GTX Pro","Summer Sewald",178
+"BRFZCNMP","Corliss Cosme","GTX Plus Basic",NULL,"Engaging","2017-07-06",NULL,NULL,"GTX Plus Basic","Cara Losch",178
+"E2KGQVEO","Daniell Hammack","MG Advanced",NULL,"Engaging","2017-07-06",NULL,NULL,"MG Advanced","Rocco Neubert",178
+"5M5TW9RC","Cassey Cress","GTX Plus Basic","Umbrella Corporation","Engaging","2017-07-07",NULL,NULL,"GTX Plus Basic","Rocco Neubert",177
+"CFI2GXN1","Boris Faz","GTXPro",NULL,"Engaging","2017-07-07",NULL,NULL,"GTX Pro","Rocco Neubert",177
+"K1K48OTP","Kary Hendrixson","GTX Plus Pro","Conecom","Engaging","2017-07-07",NULL,NULL,"GTX Plus Pro","Summer Sewald",177
+"ORM1IRQ2","Violet Mclelland","MG Special",NULL,"Engaging","2017-07-07",NULL,NULL,"MG Special","Cara Losch",177
+"YYTZSTL0","Rosie Papadopoulos","GTX Plus Pro",NULL,"Engaging","2017-07-07",NULL,NULL,"GTX Plus Pro","Cara Losch",177
+"0D37PQA0","Violet Mclelland","GTX Plus Basic",NULL,"Engaging","2017-07-08",NULL,NULL,"GTX Plus Basic","Cara Losch",176
+"B3A6VXVQ","Corliss Cosme","GTX Basic","Acme Corporation","Engaging","2017-07-08",NULL,NULL,"GTX Basic","Cara Losch",176
+"D193SPY4","Violet Mclelland","MG Special","Plussunin","Engaging","2017-07-08",NULL,NULL,"MG Special","Cara Losch",176
+"QKXCMJVB","James Ascencio","GTX Basic",NULL,"Engaging","2017-07-08",NULL,NULL,"GTX Basic","Summer Sewald",176
+"QU220OFI","Boris Faz","GTX Basic","Finhigh","Engaging","2017-07-08",NULL,NULL,"GTX Basic","Rocco Neubert",176
+"6AO6E15O","Rosalina Dieter","GTXPro","Statholdings","Engaging","2017-07-09",NULL,NULL,"GTX Pro","Celia Rouche",175
+"CQYAMIQ3","Zane Levy","GTXPro",NULL,"Engaging","2017-07-09",NULL,NULL,"GTX Pro","Summer Sewald",175
+"HI9S2MRZ","Elease Gluck","GTX Plus Basic",NULL,"Engaging","2017-07-09",NULL,NULL,"GTX Plus Basic","Celia Rouche",175
+"NK1B8YME","Cassey Cress","GTX Plus Pro",NULL,"Engaging","2017-07-09",NULL,NULL,"GTX Plus Pro","Rocco Neubert",175
+"OT26ZUZ7","Daniell Hammack","GTXPro","Betatech","Engaging","2017-07-09",NULL,NULL,"GTX Pro","Rocco Neubert",175
+"OW9OM3UO","Rosalina Dieter","MG Advanced",NULL,"Engaging","2017-07-09",NULL,NULL,"MG Advanced","Celia Rouche",175
+"QV3TAWDT","Rosie Papadopoulos","GTXPro",NULL,"Engaging","2017-07-10",NULL,NULL,"GTX Pro","Cara Losch",174
+"USJWM3F3","Violet Mclelland","GTX Basic",NULL,"Engaging","2017-07-10",NULL,NULL,"GTX Basic","Cara Losch",174
+"0T9KUEQ2","Cassey Cress","GTX Plus Pro",NULL,"Engaging","2017-07-11",NULL,NULL,"GTX Plus Pro","Rocco Neubert",173
+"JB3J080M","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2017-07-11",NULL,NULL,"GTX Plus Pro","Summer Sewald",173
+"21OMR381","Corliss Cosme","MG Special",NULL,"Engaging","2017-07-12",NULL,NULL,"MG Special","Cara Losch",172
+"R0XNAFUB","Zane Levy","GTX Basic",NULL,"Engaging","2017-07-12",NULL,NULL,"GTX Basic","Summer Sewald",172
+"X9HFP474","Daniell Hammack","GTX Basic","Dontechi","Engaging","2017-07-12",NULL,NULL,"GTX Basic","Rocco Neubert",172
+"4LOHS2AJ","Rosie Papadopoulos","MG Special",NULL,"Engaging","2017-07-13",NULL,NULL,"MG Special","Cara Losch",171
+"8BYEALF9","Vicki Laflamme","MG Special",NULL,"Engaging","2017-07-14",NULL,NULL,"MG Special","Celia Rouche",170
+"8JH8YA79","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-07-14",NULL,NULL,"GTX Basic","Summer Sewald",170
+"CI9S6CST","Rosalina Dieter","MG Special",NULL,"Engaging","2017-07-15",NULL,NULL,"MG Special","Celia Rouche",169
+"YVDQ80A0","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-07-15",NULL,NULL,"GTX Plus Basic","Summer Sewald",169
+"ISQJD695","Boris Faz","GTX Basic","Sunnamplex","Engaging","2017-07-16",NULL,NULL,"GTX Basic","Rocco Neubert",168
+"M2A8EY5Q","Hayden Neloms","GTX Plus Pro",NULL,"Engaging","2017-07-16",NULL,NULL,"GTX Plus Pro","Celia Rouche",168
+"3CB3WNBM","Boris Faz","GTX Basic","Kinnamplus","Engaging","2017-07-17",NULL,NULL,"GTX Basic","Rocco Neubert",167
+"7A3R2M9T","Vicki Laflamme","GTX Plus Pro","Sonron","Engaging","2017-07-17",NULL,NULL,"GTX Plus Pro","Celia Rouche",167
+"EJDRMHNC","Boris Faz","MG Special",NULL,"Engaging","2017-07-17",NULL,NULL,"MG Special","Rocco Neubert",167
+"HBN3R2TJ","Elease Gluck","MG Advanced",NULL,"Engaging","2017-07-17",NULL,NULL,"MG Advanced","Celia Rouche",167
+"O8C2G4G2","Cassey Cress","MG Advanced",NULL,"Engaging","2017-07-17",NULL,NULL,"MG Advanced","Rocco Neubert",167
+"39EYEBMK","Violet Mclelland","GTX Basic",NULL,"Engaging","2017-07-18",NULL,NULL,"GTX Basic","Cara Losch",166
+"MIXJ9F4F","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-07-18",NULL,NULL,"GTX Plus Basic","Summer Sewald",166
+"O28I4VDY","Corliss Cosme","GTX Plus Basic",NULL,"Engaging","2017-07-18",NULL,NULL,"GTX Plus Basic","Cara Losch",166
+"XRWMLGOG","James Ascencio","MG Advanced",NULL,"Engaging","2017-07-18",NULL,NULL,"MG Advanced","Summer Sewald",166
+"055Z2OAS","Anna Snelling","MG Special","Dontechi","Engaging","2017-07-19",NULL,NULL,"MG Special","Dustin Brinkmann",165
+"2WDSO6PG","Niesha Huffines","GTX Basic","Hatfan","Engaging","2017-07-19",NULL,NULL,"GTX Basic","Melvin Marxen",165
+"7LD79NYD","Marty Freudenburg","MG Advanced",NULL,"Engaging","2017-07-19",NULL,NULL,"MG Advanced","Melvin Marxen",165
+"8D8JOXP6","Cecily Lampkin","MG Special",NULL,"Engaging","2017-07-19",NULL,NULL,"MG Special","Dustin Brinkmann",165
+"BKOWQMMV","Moses Frase","GTX Basic",NULL,"Engaging","2017-07-19",NULL,NULL,"GTX Basic","Dustin Brinkmann",165
+"CCLIVXMG","Elease Gluck","GTXPro",NULL,"Engaging","2017-07-19",NULL,NULL,"GTX Pro","Celia Rouche",165
+"DMG5EOFC","Violet Mclelland","MG Advanced","Lexiqvolax","Engaging","2017-07-19",NULL,NULL,"MG Advanced","Cara Losch",165
+"E3XLWCWX","Marty Freudenburg","GTX Plus Pro","Ontomedia","Engaging","2017-07-19",NULL,NULL,"GTX Plus Pro","Melvin Marxen",165
+"HIVUC1C4","Lajuana Vencill","MG Special",NULL,"Engaging","2017-07-19",NULL,NULL,"MG Special","Dustin Brinkmann",165
+"I3KQNE9V","Darcel Schlecht","GTX Plus Pro","Isdom","Engaging","2017-07-19",NULL,NULL,"GTX Plus Pro","Melvin Marxen",165
+"IPHP2GVT","Cecily Lampkin","MG Special",NULL,"Engaging","2017-07-19",NULL,NULL,"MG Special","Dustin Brinkmann",165
+"IQFDPIND","Versie Hillebrand","GTX Basic",NULL,"Engaging","2017-07-19",NULL,NULL,"GTX Basic","Dustin Brinkmann",165
+"JHCA115A","Vicki Laflamme","GTXPro","Green-Plus","Engaging","2017-07-19",NULL,NULL,"GTX Pro","Celia Rouche",165
+"LAYVBSH4","Anna Snelling","GTX Basic",NULL,"Engaging","2017-07-19",NULL,NULL,"GTX Basic","Dustin Brinkmann",165
+"LDK61ORQ","Hayden Neloms","MG Special","Xx-zobam","Engaging","2017-07-19",NULL,NULL,"MG Special","Celia Rouche",165
+"LORMJLTE","Lajuana Vencill","GTX Plus Basic","Konmatfix","Engaging","2017-07-19",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",165
+"NU4ACGMY","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-19",NULL,NULL,"GTX Pro","Melvin Marxen",165
+"PQOHTS9I","Jonathan Berthelot","GTXPro","Inity","Engaging","2017-07-19",NULL,NULL,"GTX Pro","Melvin Marxen",165
+"Q9VC6GV0","Anna Snelling","MG Special","Konmatfix","Engaging","2017-07-19",NULL,NULL,"MG Special","Dustin Brinkmann",165
+"X8M3SCVF","Darcel Schlecht","GTX Basic",NULL,"Engaging","2017-07-19",NULL,NULL,"GTX Basic","Melvin Marxen",165
+"0NSRB3EO","Jonathan Berthelot","MG Special",NULL,"Engaging","2017-07-20",NULL,NULL,"MG Special","Melvin Marxen",164
+"1FEHFRKX","Anna Snelling","GTX Plus Pro","Labdrill","Engaging","2017-07-20",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",164
+"1R2CLEGQ","Anna Snelling","MG Special",NULL,"Engaging","2017-07-20",NULL,NULL,"MG Special","Dustin Brinkmann",164
+"29W6WPLA","Jonathan Berthelot","GTX Plus Basic","Gekko & Co","Engaging","2017-07-20",NULL,NULL,"GTX Plus Basic","Melvin Marxen",164
+"3JW6CZ7K","Moses Frase","GTX Basic",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Basic","Dustin Brinkmann",164
+"6V7FT2YU","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Pro","Melvin Marxen",164
+"7439NGIG","Marty Freudenburg","GTXPro","Sumace","Engaging","2017-07-20",NULL,NULL,"GTX Pro","Melvin Marxen",164
+"90G292UY","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Basic","Melvin Marxen",164
+"AERVH1AC","Niesha Huffines","GTX Plus Basic",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Plus Basic","Melvin Marxen",164
+"BBOWBQA6","Niesha Huffines","GTX Plus Pro","Blackzim","Engaging","2017-07-20",NULL,NULL,"GTX Plus Pro","Melvin Marxen",164
+"CDVDL9I5","Jonathan Berthelot","GTX Plus Basic",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Plus Basic","Melvin Marxen",164
+"DNBR1VHP","Anna Snelling","MG Special","Silis","Engaging","2017-07-20",NULL,NULL,"MG Special","Dustin Brinkmann",164
+"F3EOBN5A","Moses Frase","GTX Plus Pro","Genco Pura Olive Oil Company","Engaging","2017-07-20",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",164
+"GEQ7KT9J","Wilburn Farren","GTX Plus Basic","Plussunin","Engaging","2017-07-20",NULL,NULL,"GTX Plus Basic","Cara Losch",164
+"GY10EROJ","Jonathan Berthelot","GTX Basic","Cheers","Engaging","2017-07-20",NULL,NULL,"GTX Basic","Melvin Marxen",164
+"JDHHDOX8","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Basic","Melvin Marxen",164
+"KRWKDPWW","Darcel Schlecht","GTX Plus Basic",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Plus Basic","Melvin Marxen",164
+"KTWP0SMT","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Basic","Melvin Marxen",164
+"LD4F6QTP","Anna Snelling","GTX Plus Pro","Groovestreet","Engaging","2017-07-20",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",164
+"LHBWJAD3","Darcel Schlecht","GTX Plus Basic",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Plus Basic","Melvin Marxen",164
+"NSO0UHK1","Daniell Hammack","GTX Plus Basic",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Plus Basic","Rocco Neubert",164
+"OI3UIKVF","Hayden Neloms","GTX Plus Basic","Konmatfix","Engaging","2017-07-20",NULL,NULL,"GTX Plus Basic","Celia Rouche",164
+"PJ75Q8VM","Jonathan Berthelot","GTXPro",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Pro","Melvin Marxen",164
+"TDJ3N8EJ","Kami Bicknell","MG Advanced","Kinnamplus","Engaging","2017-07-20",NULL,NULL,"MG Advanced","Summer Sewald",164
+"ZGFB0IF1","Anna Snelling","GTX Plus Basic",NULL,"Engaging","2017-07-20",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",164
+"02K37JAK","Jonathan Berthelot","GTX Plus Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Plus Basic","Melvin Marxen",163
+"0HVUV9OY","Gladys Colclough","GTX Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Basic","Melvin Marxen",163
+"0KRVN3V5","Anna Snelling","MG Advanced","Hatfan","Engaging","2017-07-21",NULL,NULL,"MG Advanced","Dustin Brinkmann",163
+"0Z8ZAS2M","Zane Levy","GTX Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Basic","Summer Sewald",163
+"3YDXZ4FA","Versie Hillebrand","GTX Plus Pro",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",163
+"6F5TIV66","Jonathan Berthelot","GTX Plus Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Plus Basic","Melvin Marxen",163
+"A3T91VUM","Cecily Lampkin","MG Special",NULL,"Engaging","2017-07-21",NULL,NULL,"MG Special","Dustin Brinkmann",163
+"CBQRKYZP","Marty Freudenburg","GTX Plus Pro","Silis","Engaging","2017-07-21",NULL,NULL,"GTX Plus Pro","Melvin Marxen",163
+"COSC7XVA","Gladys Colclough","MG Advanced",NULL,"Engaging","2017-07-21",NULL,NULL,"MG Advanced","Melvin Marxen",163
+"E8GD44YC","Cecily Lampkin","GTX Plus Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",163
+"ETLF2H4K","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Plus Basic","Summer Sewald",163
+"EUBMHJGQ","Versie Hillebrand","MG Special","Hottechi","Engaging","2017-07-21",NULL,NULL,"MG Special","Dustin Brinkmann",163
+"GE4QGOCI","Moses Frase","MG Special",NULL,"Engaging","2017-07-21",NULL,NULL,"MG Special","Dustin Brinkmann",163
+"GVJFKHNL","Gladys Colclough","MG Special","Silis","Engaging","2017-07-21",NULL,NULL,"MG Special","Melvin Marxen",163
+"HTEAOHFO","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Basic","Summer Sewald",163
+"I9SPENCQ","Violet Mclelland","GTX Plus Basic","Cheers","Engaging","2017-07-21",NULL,NULL,"GTX Plus Basic","Cara Losch",163
+"MV7I9RKH","Marty Freudenburg","GTX Plus Basic","Treequote","Engaging","2017-07-21",NULL,NULL,"GTX Plus Basic","Melvin Marxen",163
+"PI45UJKA","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Pro","Melvin Marxen",163
+"PNISVWNN","Darcel Schlecht","MG Advanced","Scotfind","Engaging","2017-07-21",NULL,NULL,"MG Advanced","Melvin Marxen",163
+"R69OYH4Z","Vicki Laflamme","GTXPro","Umbrella Corporation","Engaging","2017-07-21",NULL,NULL,"GTX Pro","Celia Rouche",163
+"REAFB3C3","Zane Levy","GTX Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Basic","Summer Sewald",163
+"S0Z4QVL2","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Pro","Celia Rouche",163
+"S50ETCN7","Anna Snelling","GTX Plus Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",163
+"S6YZO6UQ","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Pro","Melvin Marxen",163
+"T9QD8U1Y","Darcel Schlecht","MG Special","Betasoloin","Engaging","2017-07-21",NULL,NULL,"MG Special","Melvin Marxen",163
+"UJ58VMZT","Cecily Lampkin","GTX Plus Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",163
+"VJ9K12PY","Lajuana Vencill","MG Special",NULL,"Engaging","2017-07-21",NULL,NULL,"MG Special","Dustin Brinkmann",163
+"VRCYXSP1","Zane Levy","GTX Basic",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Basic","Summer Sewald",163
+"WARBRUXU","Jonathan Berthelot","GTX Basic","Stanredtax","Engaging","2017-07-21",NULL,NULL,"GTX Basic","Melvin Marxen",163
+"WLDFQR7Z","Darcel Schlecht","MG Advanced","Bubba Gump","Engaging","2017-07-21",NULL,NULL,"MG Advanced","Melvin Marxen",163
+"XVB2CGL6","Maureen Marcano","GTXPro",NULL,"Engaging","2017-07-21",NULL,NULL,"GTX Pro","Summer Sewald",163
+"0T2CY70E","Lajuana Vencill","MG Advanced",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Advanced","Dustin Brinkmann",162
+"2CZUU9E0","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Basic","Dustin Brinkmann",162
+"33BMGHPN","Gladys Colclough","MG Special","Opentech","Engaging","2017-07-22",NULL,NULL,"MG Special","Melvin Marxen",162
+"3DATPTEH","Anna Snelling","MG Special",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Special","Dustin Brinkmann",162
+"4JTH72JR","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Special","Dustin Brinkmann",162
+"5DQZSOBE","Cecily Lampkin","GTX Plus Basic",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",162
+"751V8OFM","Gladys Colclough","GTX Plus Basic","Funholding","Engaging","2017-07-22",NULL,NULL,"GTX Plus Basic","Melvin Marxen",162
+"8QDSXHQ8","Cecily Lampkin","GTX Basic",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Basic","Dustin Brinkmann",162
+"8TFYRWZ6","Gladys Colclough","MG Advanced","Mathtouch","Engaging","2017-07-22",NULL,NULL,"MG Advanced","Melvin Marxen",162
+"AWCGYWTE","Moses Frase","MG Special","Kinnamplus","Engaging","2017-07-22",NULL,NULL,"MG Special","Dustin Brinkmann",162
+"E26Z10W7","James Ascencio","MG Special",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Special","Summer Sewald",162
+"E9J482PX","Anna Snelling","MG Advanced",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Advanced","Dustin Brinkmann",162
+"FEFNNXH1","Anna Snelling","MG Special","Singletechno","Engaging","2017-07-22",NULL,NULL,"MG Special","Dustin Brinkmann",162
+"FT5U6NIG","Anna Snelling","MG Special",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Special","Dustin Brinkmann",162
+"FY5MBCWQ","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Pro","Melvin Marxen",162
+"I2ESAAIK","Lajuana Vencill","GTX Plus Basic",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",162
+"IMLG35AP","Lajuana Vencill","GTX Plus Pro",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",162
+"INLVV78V","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Special","Dustin Brinkmann",162
+"JOLNKYNH","Moses Frase","MG Advanced",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Advanced","Dustin Brinkmann",162
+"MM79TSUR","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Special","Dustin Brinkmann",162
+"OT5G3M9A","Cecily Lampkin","MG Advanced","Treequote","Engaging","2017-07-22",NULL,NULL,"MG Advanced","Dustin Brinkmann",162
+"P66UXGPS","Darcel Schlecht","GTX Plus Basic",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Plus Basic","Melvin Marxen",162
+"QELHQ898","Zane Levy","GTX Plus Basic","Statholdings","Engaging","2017-07-22",NULL,NULL,"GTX Plus Basic","Summer Sewald",162
+"QRR70537","Anna Snelling","GTX Basic",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Basic","Dustin Brinkmann",162
+"RQF6II3D","Anna Snelling","MG Special",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Special","Dustin Brinkmann",162
+"SJGOQMLT","Moses Frase","MG Advanced",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Advanced","Dustin Brinkmann",162
+"T4AW06MM","Anna Snelling","GTX Plus Pro",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",162
+"TQQDICC6","Darcel Schlecht","GTX Basic",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Basic","Melvin Marxen",162
+"TTKPNDTP","Versie Hillebrand","MG Advanced",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Advanced","Dustin Brinkmann",162
+"TV2M081C","Moses Frase","MG Advanced",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Advanced","Dustin Brinkmann",162
+"UAX2OR58","Darcel Schlecht","MG Special",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Special","Melvin Marxen",162
+"UJTU7DUB","Moses Frase","MG Special",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Special","Dustin Brinkmann",162
+"XNHTLVT1","Gladys Colclough","MG Special",NULL,"Engaging","2017-07-22",NULL,NULL,"MG Special","Melvin Marxen",162
+"YBY3PA1S","Gladys Colclough","GTX Basic",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Basic","Melvin Marxen",162
+"ZTQD4PLQ","Jonathan Berthelot","GTX Plus Basic",NULL,"Engaging","2017-07-22",NULL,NULL,"GTX Plus Basic","Melvin Marxen",162
+"021Z2J9L","Markita Hansen","GTK 500","Rundofase","Engaging","2017-07-23",NULL,NULL,"GTK 500","Celia Rouche",161
+"5WSQ6D2E","Gladys Colclough","MG Special",NULL,"Engaging","2017-07-23",NULL,NULL,"MG Special","Melvin Marxen",161
+"6GG9CSTV","Gladys Colclough","MG Special",NULL,"Engaging","2017-07-23",NULL,NULL,"MG Special","Melvin Marxen",161
+"9Q7NSPTF","Cassey Cress","GTX Plus Pro",NULL,"Engaging","2017-07-23",NULL,NULL,"GTX Plus Pro","Rocco Neubert",161
+"D2QPN9LN","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-07-23",NULL,NULL,"GTX Basic","Dustin Brinkmann",161
+"EJJCUJ3P","Darcel Schlecht","GTX Plus Basic",NULL,"Engaging","2017-07-23",NULL,NULL,"GTX Plus Basic","Melvin Marxen",161
+"EYBMEX1Z","Moses Frase","GTX Basic",NULL,"Engaging","2017-07-23",NULL,NULL,"GTX Basic","Dustin Brinkmann",161
+"G1M1KVHU","Niesha Huffines","GTX Plus Basic","Xx-zobam","Engaging","2017-07-23",NULL,NULL,"GTX Plus Basic","Melvin Marxen",161
+"G7H64S20","Anna Snelling","MG Advanced",NULL,"Engaging","2017-07-23",NULL,NULL,"MG Advanced","Dustin Brinkmann",161
+"IAUXJ05J","Anna Snelling","MG Special",NULL,"Engaging","2017-07-23",NULL,NULL,"MG Special","Dustin Brinkmann",161
+"J732416R","Anna Snelling","MG Special",NULL,"Engaging","2017-07-23",NULL,NULL,"MG Special","Dustin Brinkmann",161
+"K6MTPSB5","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-07-23",NULL,NULL,"GTX Basic","Dustin Brinkmann",161
+"LXS3Z82E","Niesha Huffines","MG Advanced",NULL,"Engaging","2017-07-23",NULL,NULL,"MG Advanced","Melvin Marxen",161
+"MIGDLH14","Zane Levy","GTX Basic",NULL,"Engaging","2017-07-23",NULL,NULL,"GTX Basic","Summer Sewald",161
+"ODFL6HOF","Darcel Schlecht","GTX Plus Basic",NULL,"Engaging","2017-07-23",NULL,NULL,"GTX Plus Basic","Melvin Marxen",161
+"P3Z2LYCL","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-23",NULL,NULL,"MG Special","Dustin Brinkmann",161
+"Q1HNDPKW","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-23",NULL,NULL,"GTX Pro","Melvin Marxen",161
+"S3LATQVJ","Versie Hillebrand","GTX Plus Basic","Kinnamplus","Engaging","2017-07-23",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",161
+"ZRCQXB38","Darcel Schlecht","GTX Basic",NULL,"Engaging","2017-07-23",NULL,NULL,"GTX Basic","Melvin Marxen",161
+"0S6OQ9AO","Marty Freudenburg","GTX Plus Basic",NULL,"Engaging","2017-07-24",NULL,NULL,"GTX Plus Basic","Melvin Marxen",160
+"0TC6I9SJ","Darcel Schlecht","GTXPro","Dontechi","Engaging","2017-07-24",NULL,NULL,"GTX Pro","Melvin Marxen",160
+"11LIZUQE","Cassey Cress","MG Advanced",NULL,"Engaging","2017-07-24",NULL,NULL,"MG Advanced","Rocco Neubert",160
+"2TYZRE2R","Moses Frase","MG Special","Massive Dynamic","Engaging","2017-07-24",NULL,NULL,"MG Special","Dustin Brinkmann",160
+"513PSPBN","Anna Snelling","GTX Plus Pro",NULL,"Engaging","2017-07-24",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",160
+"7AFBJFP5","Maureen Marcano","MG Special",NULL,"Engaging","2017-07-24",NULL,NULL,"MG Special","Summer Sewald",160
+"7FZ9CBZ3","Anna Snelling","GTX Plus Pro","Scotfind","Engaging","2017-07-24",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",160
+"7MP6KLZO","Moses Frase","GTX Basic","Goodsilron","Engaging","2017-07-24",NULL,NULL,"GTX Basic","Dustin Brinkmann",160
+"7OZ7L8BB","Gladys Colclough","GTX Basic",NULL,"Engaging","2017-07-24",NULL,NULL,"GTX Basic","Melvin Marxen",160
+"806KPNNN","Versie Hillebrand","GTX Basic","Zathunicon","Engaging","2017-07-24",NULL,NULL,"GTX Basic","Dustin Brinkmann",160
+"8Y4LJOJ0","Versie Hillebrand","GTX Plus Basic",NULL,"Engaging","2017-07-24",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",160
+"E3Z74U5K","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-07-24",NULL,NULL,"GTX Basic","Dustin Brinkmann",160
+"H2FCUPHJ","Niesha Huffines","GTXPro",NULL,"Engaging","2017-07-24",NULL,NULL,"GTX Pro","Melvin Marxen",160
+"KT4OEP4X","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-24",NULL,NULL,"MG Special","Dustin Brinkmann",160
+"NCCB118E","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-24",NULL,NULL,"GTX Pro","Melvin Marxen",160
+"ODHVHXKS","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-24",NULL,NULL,"MG Special","Dustin Brinkmann",160
+"Q3HHDSDS","Marty Freudenburg","GTX Basic",NULL,"Engaging","2017-07-24",NULL,NULL,"GTX Basic","Melvin Marxen",160
+"QGXJLNK1","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-07-24",NULL,NULL,"GTX Basic","Melvin Marxen",160
+"RTWAUR7C","Gladys Colclough","GTX Plus Pro","Y-corporation","Engaging","2017-07-24",NULL,NULL,"GTX Plus Pro","Melvin Marxen",160
+"SZS2IPM3","Versie Hillebrand","MG Advanced","Doncon","Engaging","2017-07-24",NULL,NULL,"MG Advanced","Dustin Brinkmann",160
+"VV6T07G4","Darcel Schlecht","MG Advanced",NULL,"Engaging","2017-07-24",NULL,NULL,"MG Advanced","Melvin Marxen",160
+"WGFTBY3W","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-24",NULL,NULL,"GTX Pro","Melvin Marxen",160
+"WSQHC199","Darcel Schlecht","MG Special",NULL,"Engaging","2017-07-24",NULL,NULL,"MG Special","Melvin Marxen",160
+"YY2DWBG5","Versie Hillebrand","MG Advanced","Ron-tech","Engaging","2017-07-24",NULL,NULL,"MG Advanced","Dustin Brinkmann",160
+"Z7EBMMAE","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-24",NULL,NULL,"MG Special","Dustin Brinkmann",160
+"1QKDD1OI","Darcel Schlecht","GTXPro","Isdom","Engaging","2017-07-25",NULL,NULL,"GTX Pro","Melvin Marxen",159
+"2GFL3TAF","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Pro","Melvin Marxen",159
+"4DLY9ZDH","Anna Snelling","MG Advanced","Dalttechnology","Engaging","2017-07-25",NULL,NULL,"MG Advanced","Dustin Brinkmann",159
+"7F2DDW3C","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-07-25",NULL,NULL,"MG Advanced","Celia Rouche",159
+"8AK3KGFA","Gladys Colclough","MG Advanced",NULL,"Engaging","2017-07-25",NULL,NULL,"MG Advanced","Melvin Marxen",159
+"8ODHXBNE","Rosalina Dieter","MG Special",NULL,"Engaging","2017-07-25",NULL,NULL,"MG Special","Celia Rouche",159
+"APIB681L","Darcel Schlecht","GTX Basic",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Basic","Melvin Marxen",159
+"BEDNZXVE","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Basic","Melvin Marxen",159
+"CGFLLZZI","Kary Hendrixson","MG Special",NULL,"Engaging","2017-07-25",NULL,NULL,"MG Special","Summer Sewald",159
+"CMW6IQJI","Niesha Huffines","MG Advanced","Faxquote","Engaging","2017-07-25",NULL,NULL,"MG Advanced","Melvin Marxen",159
+"CUSWE9PB","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Pro","Melvin Marxen",159
+"DZP0MNRM","Niesha Huffines","GTX Plus Basic","Konex","Engaging","2017-07-25",NULL,NULL,"GTX Plus Basic","Melvin Marxen",159
+"FHPRER2D","Versie Hillebrand","MG Special","Sonron","Engaging","2017-07-25",NULL,NULL,"MG Special","Dustin Brinkmann",159
+"G2XP6IGJ","Moses Frase","GTX Basic",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Basic","Dustin Brinkmann",159
+"GZ6SFRAT","Lajuana Vencill","MG Special","Hottechi","Engaging","2017-07-25",NULL,NULL,"MG Special","Dustin Brinkmann",159
+"HJRM13DI","Marty Freudenburg","MG Special","Treequote","Engaging","2017-07-25",NULL,NULL,"MG Special","Melvin Marxen",159
+"JH643YRI","Lajuana Vencill","MG Advanced","Umbrella Corporation","Engaging","2017-07-25",NULL,NULL,"MG Advanced","Dustin Brinkmann",159
+"LUTZ8UQM","Darcel Schlecht","GTXPro","Isdom","Engaging","2017-07-25",NULL,NULL,"GTX Pro","Melvin Marxen",159
+"MLD3WEJC","Moses Frase","MG Advanced","Xx-holding","Engaging","2017-07-25",NULL,NULL,"MG Advanced","Dustin Brinkmann",159
+"OBC504T8","Niesha Huffines","GTX Plus Basic",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Plus Basic","Melvin Marxen",159
+"P91SQBST","Anna Snelling","MG Special","Dalttechnology","Engaging","2017-07-25",NULL,NULL,"MG Special","Dustin Brinkmann",159
+"PQL5GITI","Gladys Colclough","GTX Basic",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Basic","Melvin Marxen",159
+"RV5Y8DRY","Marty Freudenburg","GTX Plus Pro",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Plus Pro","Melvin Marxen",159
+"SXFE42KG","Cecily Lampkin","MG Advanced","Gogozoom","Engaging","2017-07-25",NULL,NULL,"MG Advanced","Dustin Brinkmann",159
+"TFSKOBH7","Darcel Schlecht","GTX Basic",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Basic","Melvin Marxen",159
+"VO1YR5CY","Versie Hillebrand","GTX Basic",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Basic","Dustin Brinkmann",159
+"VVO21D4Z","Cecily Lampkin","GTX Basic",NULL,"Engaging","2017-07-25",NULL,NULL,"GTX Basic","Dustin Brinkmann",159
+"XFCKQ7RI","Darcel Schlecht","MG Advanced",NULL,"Engaging","2017-07-25",NULL,NULL,"MG Advanced","Melvin Marxen",159
+"Y3TOQUQI","Marty Freudenburg","GTX Basic","Zotware","Engaging","2017-07-25",NULL,NULL,"GTX Basic","Melvin Marxen",159
+"YCQTM2BQ","Lajuana Vencill","MG Advanced",NULL,"Engaging","2017-07-25",NULL,NULL,"MG Advanced","Dustin Brinkmann",159
+"ZNEQXZZK","Anna Snelling","MG Advanced","Donquadtech","Engaging","2017-07-25",NULL,NULL,"MG Advanced","Dustin Brinkmann",159
+"1976N63N","Darcel Schlecht","GTX Plus Basic","Kinnamplus","Engaging","2017-07-26",NULL,NULL,"GTX Plus Basic","Melvin Marxen",158
+"37UCYEDY","Cassey Cress","GTX Plus Basic","Bluth Company","Engaging","2017-07-26",NULL,NULL,"GTX Plus Basic","Rocco Neubert",158
+"7RLLNAYC","Gladys Colclough","MG Special",NULL,"Engaging","2017-07-26",NULL,NULL,"MG Special","Melvin Marxen",158
+"7TFHGN6O","Darcel Schlecht","GTX Plus Pro","Inity","Engaging","2017-07-26",NULL,NULL,"GTX Plus Pro","Melvin Marxen",158
+"8TD2LLOF","Darcel Schlecht","MG Advanced",NULL,"Engaging","2017-07-26",NULL,NULL,"MG Advanced","Melvin Marxen",158
+"BB1PRS3T","Moses Frase","MG Advanced",NULL,"Engaging","2017-07-26",NULL,NULL,"MG Advanced","Dustin Brinkmann",158
+"BRDB1I76","Gladys Colclough","MG Special",NULL,"Engaging","2017-07-26",NULL,NULL,"MG Special","Melvin Marxen",158
+"EFKPYBI9","Gladys Colclough","MG Advanced","Xx-holding","Engaging","2017-07-26",NULL,NULL,"MG Advanced","Melvin Marxen",158
+"FPLXC8Z3","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2017-07-26",NULL,NULL,"GTX Plus Pro","Summer Sewald",158
+"G0DTQHIC","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-07-26",NULL,NULL,"GTX Basic","Melvin Marxen",158
+"IK7LMFER","Moses Frase","MG Special",NULL,"Engaging","2017-07-26",NULL,NULL,"MG Special","Dustin Brinkmann",158
+"KPH05GU8","Lajuana Vencill","MG Advanced","The New York Inquirer","Engaging","2017-07-26",NULL,NULL,"MG Advanced","Dustin Brinkmann",158
+"L6223VHA","Darcel Schlecht","GTXPro","Sumace","Engaging","2017-07-26",NULL,NULL,"GTX Pro","Melvin Marxen",158
+"OD895EQM","Lajuana Vencill","GTX Plus Pro",NULL,"Engaging","2017-07-26",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",158
+"P3K1DVYB","Moses Frase","MG Advanced",NULL,"Engaging","2017-07-26",NULL,NULL,"MG Advanced","Dustin Brinkmann",158
+"PW9DTZON","James Ascencio","GTXPro","Donquadtech","Engaging","2017-07-26",NULL,NULL,"GTX Pro","Summer Sewald",158
+"Q5GNQ823","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-07-26",NULL,NULL,"GTX Pro","Celia Rouche",158
+"T50TV9SO","Zane Levy","GTX Basic",NULL,"Engaging","2017-07-26",NULL,NULL,"GTX Basic","Summer Sewald",158
+"TJ7PNIXL","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-26",NULL,NULL,"GTX Pro","Melvin Marxen",158
+"UVCHXUIG","Anna Snelling","MG Special","Konmatfix","Engaging","2017-07-26",NULL,NULL,"MG Special","Dustin Brinkmann",158
+"V02WMIWK","Anna Snelling","MG Special",NULL,"Engaging","2017-07-26",NULL,NULL,"MG Special","Dustin Brinkmann",158
+"VBB0LCEN","Lajuana Vencill","MG Advanced",NULL,"Engaging","2017-07-26",NULL,NULL,"MG Advanced","Dustin Brinkmann",158
+"VMBM5EKL","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-26",NULL,NULL,"GTX Pro","Melvin Marxen",158
+"WQ5U8PPM","Niesha Huffines","GTX Plus Basic","Umbrella Corporation","Engaging","2017-07-26",NULL,NULL,"GTX Plus Basic","Melvin Marxen",158
+"18YA4UUP","Versie Hillebrand","GTX Plus Pro","Xx-zobam","Engaging","2017-07-27",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",157
+"1T5WFCEJ","Anna Snelling","GTX Plus Pro",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",157
+"1XJFMYCW","Anna Snelling","MG Special","Golddex","Engaging","2017-07-27",NULL,NULL,"MG Special","Dustin Brinkmann",157
+"45H84LNT","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Pro","Melvin Marxen",157
+"51H02FX1","Niesha Huffines","MG Special",NULL,"Engaging","2017-07-27",NULL,NULL,"MG Special","Melvin Marxen",157
+"5PWO4RPC","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Basic","Melvin Marxen",157
+"64KHY8MT","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Basic","Melvin Marxen",157
+"82K9NWKO","Gladys Colclough","MG Advanced",NULL,"Engaging","2017-07-27",NULL,NULL,"MG Advanced","Melvin Marxen",157
+"9B7FS6YL","Darcel Schlecht","GTXPro","Konex","Engaging","2017-07-27",NULL,NULL,"GTX Pro","Melvin Marxen",157
+"9SRD5NCR","Rosalina Dieter","GTK 500",NULL,"Engaging","2017-07-27",NULL,NULL,"GTK 500","Celia Rouche",157
+"E8MIFXOH","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Pro","Melvin Marxen",157
+"EN8JHUXA","Moses Frase","GTX Basic",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Basic","Dustin Brinkmann",157
+"EVDKJDY3","Jonathan Berthelot","GTX Plus Basic",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Plus Basic","Melvin Marxen",157
+"G7RZTAMV","Gladys Colclough","GTX Plus Pro",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Plus Pro","Melvin Marxen",157
+"GQ7H31ZJ","Darcel Schlecht","GTXPro","Funholding","Engaging","2017-07-27",NULL,NULL,"GTX Pro","Melvin Marxen",157
+"I3IRJZRL","Niesha Huffines","GTX Basic",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Basic","Melvin Marxen",157
+"JQ5AOYQ8","Darcel Schlecht","MG Advanced",NULL,"Engaging","2017-07-27",NULL,NULL,"MG Advanced","Melvin Marxen",157
+"KPYCCBQA","Cecily Lampkin","GTX Plus Basic",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",157
+"M6JT5RL8","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Pro","Melvin Marxen",157
+"N9GIC5PC","Anna Snelling","GTX Plus Pro",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",157
+"PQ104BT2","Darcel Schlecht","GTXPro","Finjob","Engaging","2017-07-27",NULL,NULL,"GTX Pro","Melvin Marxen",157
+"PU62ZGX4","Jonathan Berthelot","GTX Plus Basic","Singletechno","Engaging","2017-07-27",NULL,NULL,"GTX Plus Basic","Melvin Marxen",157
+"PYRLUYIQ","Marty Freudenburg","GTX Plus Basic","Y-corporation","Engaging","2017-07-27",NULL,NULL,"GTX Plus Basic","Melvin Marxen",157
+"R7H0M07R","Darcel Schlecht","MG Advanced",NULL,"Engaging","2017-07-27",NULL,NULL,"MG Advanced","Melvin Marxen",157
+"RFXH6VDX","Hayden Neloms","GTX Plus Basic",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Plus Basic","Celia Rouche",157
+"S2Y2Q1D2","Marty Freudenburg","GTX Plus Basic","Singletechno","Engaging","2017-07-27",NULL,NULL,"GTX Plus Basic","Melvin Marxen",157
+"SSK95WLX","Darcel Schlecht","GTX Plus Basic",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Plus Basic","Melvin Marxen",157
+"UO8DLVVQ","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Pro","Melvin Marxen",157
+"VD2KHXRY","Zane Levy","GTXPro","Toughzap","Engaging","2017-07-27",NULL,NULL,"GTX Pro","Summer Sewald",157
+"WVT3X6IC","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-27",NULL,NULL,"MG Special","Dustin Brinkmann",157
+"WX546S1D","Marty Freudenburg","GTX Basic",NULL,"Engaging","2017-07-27",NULL,NULL,"GTX Basic","Melvin Marxen",157
+"YYU1J6E1","Anna Snelling","MG Special",NULL,"Engaging","2017-07-27",NULL,NULL,"MG Special","Dustin Brinkmann",157
+"0RI2I8ZL","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-07-28",NULL,NULL,"GTX Basic","Dustin Brinkmann",156
+"10QE4JCA","Anna Snelling","MG Special",NULL,"Engaging","2017-07-28",NULL,NULL,"MG Special","Dustin Brinkmann",156
+"3L3W9W8I","Marty Freudenburg","GTX Basic",NULL,"Engaging","2017-07-28",NULL,NULL,"GTX Basic","Melvin Marxen",156
+"3PPHOXTT","Darcel Schlecht","MG Special",NULL,"Engaging","2017-07-28",NULL,NULL,"MG Special","Melvin Marxen",156
+"7K31BXX3","Jonathan Berthelot","GTXPro",NULL,"Engaging","2017-07-28",NULL,NULL,"GTX Pro","Melvin Marxen",156
+"7W9S4DCZ","Lajuana Vencill","MG Special","Dalttechnology","Engaging","2017-07-28",NULL,NULL,"MG Special","Dustin Brinkmann",156
+"9Z2WTTNY","Darcel Schlecht","GTX Plus Basic","Statholdings","Engaging","2017-07-28",NULL,NULL,"GTX Plus Basic","Melvin Marxen",156
+"DXRG254A","Boris Faz","GTX Basic",NULL,"Engaging","2017-07-28",NULL,NULL,"GTX Basic","Rocco Neubert",156
+"M2ZRU2UH","Rosalina Dieter","GTX Basic",NULL,"Engaging","2017-07-28",NULL,NULL,"GTX Basic","Celia Rouche",156
+"M5FP7HGQ","Moses Frase","MG Special",NULL,"Engaging","2017-07-28",NULL,NULL,"MG Special","Dustin Brinkmann",156
+"N07XYH50","Gladys Colclough","GTXPro","Newex","Engaging","2017-07-28",NULL,NULL,"GTX Pro","Melvin Marxen",156
+"NX2EICNQ","Versie Hillebrand","GTX Basic","Kan-code","Engaging","2017-07-28",NULL,NULL,"GTX Basic","Dustin Brinkmann",156
+"P7MSQO38","Anna Snelling","GTX Basic","Yearin","Engaging","2017-07-28",NULL,NULL,"GTX Basic","Dustin Brinkmann",156
+"Q62JFLLD","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-28",NULL,NULL,"GTX Pro","Melvin Marxen",156
+"SJ3QA8KP","Niesha Huffines","MG Advanced","Treequote","Engaging","2017-07-28",NULL,NULL,"MG Advanced","Melvin Marxen",156
+"V3G1HBTZ","Lajuana Vencill","GTX Basic","Nam-zim","Engaging","2017-07-28",NULL,NULL,"GTX Basic","Dustin Brinkmann",156
+"VIFA2I18","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-07-28",NULL,NULL,"GTX Basic","Melvin Marxen",156
+"WL6CZ7N4","Marty Freudenburg","GTX Plus Basic",NULL,"Engaging","2017-07-28",NULL,NULL,"GTX Plus Basic","Melvin Marxen",156
+"X33HL9WS","Daniell Hammack","GTX Plus Basic",NULL,"Engaging","2017-07-28",NULL,NULL,"GTX Plus Basic","Rocco Neubert",156
+"XV41LZYE","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-07-28",NULL,NULL,"GTX Basic","Dustin Brinkmann",156
+"ZJLW1OPF","Darcel Schlecht","GTXPro","Xx-zobam","Engaging","2017-07-28",NULL,NULL,"GTX Pro","Melvin Marxen",156
+"1RXGKOUE","Versie Hillebrand","GTX Plus Pro",NULL,"Engaging","2017-07-29",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",155
+"2I7IFY8D","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-29",NULL,NULL,"GTX Pro","Melvin Marxen",155
+"3A2CCWEG","Cecily Lampkin","MG Special",NULL,"Engaging","2017-07-29",NULL,NULL,"MG Special","Dustin Brinkmann",155
+"3FI1J4VO","Gladys Colclough","MG Special",NULL,"Engaging","2017-07-29",NULL,NULL,"MG Special","Melvin Marxen",155
+"3SD04QJ4","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-07-29",NULL,NULL,"MG Advanced","Cara Losch",155
+"4OYGRQGO","Kami Bicknell","MG Advanced",NULL,"Engaging","2017-07-29",NULL,NULL,"MG Advanced","Summer Sewald",155
+"4QQOSYGL","Corliss Cosme","MG Advanced",NULL,"Engaging","2017-07-29",NULL,NULL,"MG Advanced","Cara Losch",155
+"6US3WW0M","Jonathan Berthelot","MG Special",NULL,"Engaging","2017-07-29",NULL,NULL,"MG Special","Melvin Marxen",155
+"7BKYKVF2","Jonathan Berthelot","GTX Plus Basic",NULL,"Engaging","2017-07-29",NULL,NULL,"GTX Plus Basic","Melvin Marxen",155
+"9M72KPA3","Kami Bicknell","GTX Plus Basic","Bluth Company","Engaging","2017-07-29",NULL,NULL,"GTX Plus Basic","Summer Sewald",155
+"B1ZN2CFP","Anna Snelling","MG Advanced",NULL,"Engaging","2017-07-29",NULL,NULL,"MG Advanced","Dustin Brinkmann",155
+"ERTQ4SN3","Lajuana Vencill","MG Special","Zumgoity","Engaging","2017-07-29",NULL,NULL,"MG Special","Dustin Brinkmann",155
+"FQI66XXN","Marty Freudenburg","GTX Basic",NULL,"Engaging","2017-07-29",NULL,NULL,"GTX Basic","Melvin Marxen",155
+"G40058T1","Versie Hillebrand","MG Special","Yearin","Engaging","2017-07-29",NULL,NULL,"MG Special","Dustin Brinkmann",155
+"NJNY07JZ","Darcel Schlecht","GTX Basic","Codehow","Engaging","2017-07-29",NULL,NULL,"GTX Basic","Melvin Marxen",155
+"PNTHPFHY","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-29",NULL,NULL,"GTX Pro","Melvin Marxen",155
+"SPMQ0BHA","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-07-29",NULL,NULL,"GTX Basic","Dustin Brinkmann",155
+"T0TDA2O1","Anna Snelling","GTX Plus Pro",NULL,"Engaging","2017-07-29",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",155
+"T1SITEI0","Darcel Schlecht","MG Special","Singletechno","Engaging","2017-07-29",NULL,NULL,"MG Special","Melvin Marxen",155
+"TQZLDFIJ","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-29",NULL,NULL,"MG Special","Dustin Brinkmann",155
+"UWI771ZX","Darcel Schlecht","GTX Plus Basic",NULL,"Engaging","2017-07-29",NULL,NULL,"GTX Plus Basic","Melvin Marxen",155
+"YI1V6SOX","Darcel Schlecht","GTXPro","The New York Inquirer","Engaging","2017-07-29",NULL,NULL,"GTX Pro","Melvin Marxen",155
+"0M3NCPQX","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Special","Dustin Brinkmann",154
+"0XBGT413","Gladys Colclough","GTXPro",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Pro","Melvin Marxen",154
+"5SNCUQ8Z","Anna Snelling","MG Special",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Special","Dustin Brinkmann",154
+"5W29OCB8","Lajuana Vencill","MG Special","Bioholding","Engaging","2017-07-30",NULL,NULL,"MG Special","Dustin Brinkmann",154
+"754UOV5F","Marty Freudenburg","MG Special",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Special","Melvin Marxen",154
+"7COYG1Z2","Kami Bicknell","MG Special",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Special","Summer Sewald",154
+"ABT1TDH1","Moses Frase","GTX Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Basic","Dustin Brinkmann",154
+"CUZDYOOO","Darcel Schlecht","GTX Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Basic","Melvin Marxen",154
+"D9NLFAEG","Niesha Huffines","GTX Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Basic","Melvin Marxen",154
+"DJFMG9QI","Moses Frase","MG Special","Plusstrip","Engaging","2017-07-30",NULL,NULL,"MG Special","Dustin Brinkmann",154
+"DVT7NPEH","Darcel Schlecht","MG Advanced",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Advanced","Melvin Marxen",154
+"ERD6D5K3","Anna Snelling","GTX Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Basic","Dustin Brinkmann",154
+"EY7OI10Z","Darcel Schlecht","GTX Plus Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Plus Basic","Melvin Marxen",154
+"GWQX8BSZ","Niesha Huffines","GTX Basic","Donquadtech","Engaging","2017-07-30",NULL,NULL,"GTX Basic","Melvin Marxen",154
+"I5AKI9KC","Niesha Huffines","MG Special",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Special","Melvin Marxen",154
+"IG540SIB","Cecily Lampkin","MG Advanced",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Advanced","Dustin Brinkmann",154
+"MK380H70","Anna Snelling","MG Special",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Special","Dustin Brinkmann",154
+"MTN3BOMC","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Plus Basic","Summer Sewald",154
+"OJ42ZCHR","Violet Mclelland","MG Special",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Special","Cara Losch",154
+"OVLGWURN","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Basic","Summer Sewald",154
+"P9EJ68SM","Cassey Cress","GTX Plus Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Plus Basic","Rocco Neubert",154
+"R55U5QI4","Darcel Schlecht","GTX Plus Pro","Scottech","Engaging","2017-07-30",NULL,NULL,"GTX Plus Pro","Melvin Marxen",154
+"R6OZIG5J","Darcel Schlecht","MG Advanced",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Advanced","Melvin Marxen",154
+"R7I947IZ","Marty Freudenburg","GTX Plus Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Plus Basic","Melvin Marxen",154
+"RN7M3757","Versie Hillebrand","MG Advanced",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Advanced","Dustin Brinkmann",154
+"RTOIXNPC","Gladys Colclough","MG Special",NULL,"Engaging","2017-07-30",NULL,NULL,"MG Special","Melvin Marxen",154
+"S9JXWIBD","Gladys Colclough","GTX Plus Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Plus Basic","Melvin Marxen",154
+"SP9W5IND","Boris Faz","MG Special","Acme Corporation","Engaging","2017-07-30",NULL,NULL,"MG Special","Rocco Neubert",154
+"TJ95PY76","Darcel Schlecht","GTXPro","J-Texon","Engaging","2017-07-30",NULL,NULL,"GTX Pro","Melvin Marxen",154
+"TX5SADEI","Niesha Huffines","GTX Plus Basic","Dontechi","Engaging","2017-07-30",NULL,NULL,"GTX Plus Basic","Melvin Marxen",154
+"UHIIYU2J","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Basic","Dustin Brinkmann",154
+"VVM42VWQ","Anna Snelling","GTX Basic",NULL,"Engaging","2017-07-30",NULL,NULL,"GTX Basic","Dustin Brinkmann",154
+"0PT4RY4P","Cecily Lampkin","MG Advanced",NULL,"Engaging","2017-07-31",NULL,NULL,"MG Advanced","Dustin Brinkmann",153
+"1O72EKFY","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-07-31",NULL,NULL,"GTX Plus Pro","Summer Sewald",153
+"283MDYKM","Moses Frase","GTX Plus Basic",NULL,"Engaging","2017-07-31",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",153
+"4XXAK1QL","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-07-31",NULL,NULL,"GTX Basic","Melvin Marxen",153
+"56LUBQTV","Moses Frase","MG Advanced",NULL,"Engaging","2017-07-31",NULL,NULL,"MG Advanced","Dustin Brinkmann",153
+"DZQW0KQ4","Markita Hansen","GTX Plus Pro",NULL,"Engaging","2017-07-31",NULL,NULL,"GTX Plus Pro","Celia Rouche",153
+"EMH2I8XE","Lajuana Vencill","MG Advanced","Acme Corporation","Engaging","2017-07-31",NULL,NULL,"MG Advanced","Dustin Brinkmann",153
+"EP9JNNF1","Violet Mclelland","MG Special",NULL,"Engaging","2017-07-31",NULL,NULL,"MG Special","Cara Losch",153
+"FSEV7ZJC","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-31",NULL,NULL,"GTX Pro","Melvin Marxen",153
+"HHWZEWDV","Lajuana Vencill","GTX Plus Basic",NULL,"Engaging","2017-07-31",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",153
+"ICG3THQK","Gladys Colclough","GTX Basic","Sumace","Engaging","2017-07-31",NULL,NULL,"GTX Basic","Melvin Marxen",153
+"K63TD0WD","Versie Hillebrand","MG Special",NULL,"Engaging","2017-07-31",NULL,NULL,"MG Special","Dustin Brinkmann",153
+"OAUUCC2N","Marty Freudenburg","GTX Plus Basic",NULL,"Engaging","2017-07-31",NULL,NULL,"GTX Plus Basic","Melvin Marxen",153
+"OBDEDIXA","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-07-31",NULL,NULL,"MG Advanced","Celia Rouche",153
+"OEP0IJ6S","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-07-31",NULL,NULL,"GTX Pro","Melvin Marxen",153
+"Q65B52C5","Niesha Huffines","GTX Basic","Kan-code","Engaging","2017-07-31",NULL,NULL,"GTX Basic","Melvin Marxen",153
+"QD4ONE04","Anna Snelling","MG Special","Rangreen","Engaging","2017-07-31",NULL,NULL,"MG Special","Dustin Brinkmann",153
+"STI8KYWL","Niesha Huffines","GTX Plus Basic",NULL,"Engaging","2017-07-31",NULL,NULL,"GTX Plus Basic","Melvin Marxen",153
+"UBO7V799","Lajuana Vencill","MG Advanced",NULL,"Engaging","2017-07-31",NULL,NULL,"MG Advanced","Dustin Brinkmann",153
+"WOO9JXOQ","Gladys Colclough","MG Advanced","Sumace","Engaging","2017-07-31",NULL,NULL,"MG Advanced","Melvin Marxen",153
+"WU81R3XH","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-07-31",NULL,NULL,"GTX Basic","Dustin Brinkmann",153
+"YWGU40CP","Darcel Schlecht","MG Special",NULL,"Engaging","2017-07-31",NULL,NULL,"MG Special","Melvin Marxen",153
+"1DC9PQ4S","Versie Hillebrand","MG Special",NULL,"Engaging","2017-08-01",NULL,NULL,"MG Special","Dustin Brinkmann",152
+"1FLN8BTI","Darcel Schlecht","MG Special","Rundofase","Engaging","2017-08-01",NULL,NULL,"MG Special","Melvin Marxen",152
+"22HV3N2W","Niesha Huffines","GTX Plus Basic","Rangreen","Engaging","2017-08-01",NULL,NULL,"GTX Plus Basic","Melvin Marxen",152
+"3FWZBSW1","Versie Hillebrand","MG Special","Cancity","Engaging","2017-08-01",NULL,NULL,"MG Special","Dustin Brinkmann",152
+"4ZB2W6O7","Anna Snelling","MG Special","Plusstrip","Engaging","2017-08-01",NULL,NULL,"MG Special","Dustin Brinkmann",152
+"9C3YHNBY","Gladys Colclough","MG Advanced",NULL,"Engaging","2017-08-01",NULL,NULL,"MG Advanced","Melvin Marxen",152
+"A2YIYWNW","Cassey Cress","MG Advanced",NULL,"Engaging","2017-08-01",NULL,NULL,"MG Advanced","Rocco Neubert",152
+"A9TEJW6U","Versie Hillebrand","MG Special",NULL,"Engaging","2017-08-01",NULL,NULL,"MG Special","Dustin Brinkmann",152
+"BSKNQJOJ","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-08-01",NULL,NULL,"GTX Pro","Melvin Marxen",152
+"CFKXEPFN","Anna Snelling","GTX Plus Basic",NULL,"Engaging","2017-08-01",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",152
+"DO6VKC2G","Marty Freudenburg","GTK 500",NULL,"Engaging","2017-08-01",NULL,NULL,"GTK 500","Melvin Marxen",152
+"FKY3O5O1","Niesha Huffines","GTXPro","Zotware","Engaging","2017-08-01",NULL,NULL,"GTX Pro","Melvin Marxen",152
+"G78ZK6XI","Gladys Colclough","MG Special",NULL,"Engaging","2017-08-01",NULL,NULL,"MG Special","Melvin Marxen",152
+"H85L45JM","Anna Snelling","MG Special",NULL,"Engaging","2017-08-01",NULL,NULL,"MG Special","Dustin Brinkmann",152
+"HISWL7B0","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-08-01",NULL,NULL,"GTX Pro","Melvin Marxen",152
+"I1R23P5F","Anna Snelling","GTX Plus Basic",NULL,"Engaging","2017-08-01",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",152
+"IW6S2BN0","Gladys Colclough","GTX Plus Basic",NULL,"Engaging","2017-08-01",NULL,NULL,"GTX Plus Basic","Melvin Marxen",152
+"JGXK8P6T","Zane Levy","MG Advanced",NULL,"Engaging","2017-08-01",NULL,NULL,"MG Advanced","Summer Sewald",152
+"MBYOJR5A","Marty Freudenburg","GTX Plus Pro",NULL,"Engaging","2017-08-01",NULL,NULL,"GTX Plus Pro","Melvin Marxen",152
+"NBJR3GVR","Marty Freudenburg","GTXPro",NULL,"Engaging","2017-08-01",NULL,NULL,"GTX Pro","Melvin Marxen",152
+"PR1H7NHK","Versie Hillebrand","MG Special","Mathtouch","Engaging","2017-08-01",NULL,NULL,"MG Special","Dustin Brinkmann",152
+"RZXMIHGO","Gladys Colclough","GTX Basic",NULL,"Engaging","2017-08-01",NULL,NULL,"GTX Basic","Melvin Marxen",152
+"U4L1277G","Hayden Neloms","GTX Plus Basic",NULL,"Engaging","2017-08-01",NULL,NULL,"GTX Plus Basic","Celia Rouche",152
+"VAL8O4PH","Darcel Schlecht","MG Special",NULL,"Engaging","2017-08-01",NULL,NULL,"MG Special","Melvin Marxen",152
+"VIY7P8J6","Versie Hillebrand","MG Special","Hatfan","Engaging","2017-08-01",NULL,NULL,"MG Special","Dustin Brinkmann",152
+"WRKPDK7O","Versie Hillebrand","GTX Plus Pro","Hatfan","Engaging","2017-08-01",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",152
+"Y7244XW7","Moses Frase","MG Special","Plussunin","Engaging","2017-08-01",NULL,NULL,"MG Special","Dustin Brinkmann",152
+"YE7F777U","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-08-01",NULL,NULL,"GTX Basic","Dustin Brinkmann",152
+"2E2FDZHG","Niesha Huffines","GTXPro",NULL,"Engaging","2017-08-02",NULL,NULL,"GTX Pro","Melvin Marxen",151
+"8LP076IV","Versie Hillebrand","MG Special",NULL,"Engaging","2017-08-02",NULL,NULL,"MG Special","Dustin Brinkmann",151
+"CWXHKUV5","Versie Hillebrand","MG Special",NULL,"Engaging","2017-08-02",NULL,NULL,"MG Special","Dustin Brinkmann",151
+"KIKG1BGV","Moses Frase","MG Advanced","Domzoom","Engaging","2017-08-02",NULL,NULL,"MG Advanced","Dustin Brinkmann",151
+"N909ADDC","Vicki Laflamme","MG Advanced",NULL,"Engaging","2017-08-02",NULL,NULL,"MG Advanced","Celia Rouche",151
+"URQYDGX8","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-08-02",NULL,NULL,"GTX Basic","Melvin Marxen",151
+"0R5KAHNB","Moses Frase","MG Advanced","Umbrella Corporation","Engaging","2017-08-03",NULL,NULL,"MG Advanced","Dustin Brinkmann",150
+"3BA9OPGY","Lajuana Vencill","MG Special",NULL,"Engaging","2017-08-03",NULL,NULL,"MG Special","Dustin Brinkmann",150
+"3G61D5KV","Gladys Colclough","MG Special",NULL,"Engaging","2017-08-03",NULL,NULL,"MG Special","Melvin Marxen",150
+"6RZ5GSAB","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-08-03",NULL,NULL,"GTX Basic","Melvin Marxen",150
+"6TGCOE5O","Cassey Cress","GTX Plus Pro",NULL,"Engaging","2017-08-03",NULL,NULL,"GTX Plus Pro","Rocco Neubert",150
+"7VSFD2MV","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-08-03",NULL,NULL,"GTX Basic","Summer Sewald",150
+"9V2SW5MV","Marty Freudenburg","MG Advanced",NULL,"Engaging","2017-08-03",NULL,NULL,"MG Advanced","Melvin Marxen",150
+"A04V2WB3","Elease Gluck","GTK 500",NULL,"Engaging","2017-08-03",NULL,NULL,"GTK 500","Celia Rouche",150
+"ATMWAQL5","Niesha Huffines","GTX Plus Basic","Gogozoom","Engaging","2017-08-03",NULL,NULL,"GTX Plus Basic","Melvin Marxen",150
+"AZN2K0V9","Anna Snelling","MG Advanced","Ganjaflex","Engaging","2017-08-03",NULL,NULL,"MG Advanced","Dustin Brinkmann",150
+"LDQITW5C","Lajuana Vencill","MG Advanced","Acme Corporation","Engaging","2017-08-03",NULL,NULL,"MG Advanced","Dustin Brinkmann",150
+"NNH4EBG8","Vicki Laflamme","MG Special","Mathtouch","Engaging","2017-08-03",NULL,NULL,"MG Special","Celia Rouche",150
+"Q1TS5ZKD","Versie Hillebrand","MG Special",NULL,"Engaging","2017-08-03",NULL,NULL,"MG Special","Dustin Brinkmann",150
+"QIEAKLRU","Cecily Lampkin","MG Advanced",NULL,"Engaging","2017-08-03",NULL,NULL,"MG Advanced","Dustin Brinkmann",150
+"RD6Y5R4P","Kami Bicknell","MG Special","Cancity","Engaging","2017-08-03",NULL,NULL,"MG Special","Summer Sewald",150
+"SUUVV6RP","Niesha Huffines","MG Special",NULL,"Engaging","2017-08-03",NULL,NULL,"MG Special","Melvin Marxen",150
+"TIPXNDS2","Gladys Colclough","MG Special","Betatech","Engaging","2017-08-03",NULL,NULL,"MG Special","Melvin Marxen",150
+"ULJG457F","Anna Snelling","MG Special",NULL,"Engaging","2017-08-03",NULL,NULL,"MG Special","Dustin Brinkmann",150
+"XB1ZV04H","Versie Hillebrand","GTX Basic",NULL,"Engaging","2017-08-03",NULL,NULL,"GTX Basic","Dustin Brinkmann",150
+"49SUORYW","Niesha Huffines","GTX Plus Basic","Betasoloin","Engaging","2017-08-04",NULL,NULL,"GTX Plus Basic","Melvin Marxen",149
+"51VR0RD3","Violet Mclelland","MG Special",NULL,"Engaging","2017-08-04",NULL,NULL,"MG Special","Cara Losch",149
+"5UFU5IO4","Corliss Cosme","MG Special","Cancity","Engaging","2017-08-04",NULL,NULL,"MG Special","Cara Losch",149
+"5VW9YVTU","Moses Frase","GTX Basic","Condax","Engaging","2017-08-04",NULL,NULL,"GTX Basic","Dustin Brinkmann",149
+"69U39SXU","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-08-04",NULL,NULL,"GTX Pro","Melvin Marxen",149
+"CPOA6FVA","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-08-04",NULL,NULL,"GTX Basic","Dustin Brinkmann",149
+"FUI9BIS3","Moses Frase","MG Advanced","Funholding","Engaging","2017-08-04",NULL,NULL,"MG Advanced","Dustin Brinkmann",149
+"UM1OU73X","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-08-04",NULL,NULL,"GTX Pro","Melvin Marxen",149
+"V1KABF71","Jonathan Berthelot","GTX Plus Basic",NULL,"Engaging","2017-08-04",NULL,NULL,"GTX Plus Basic","Melvin Marxen",149
+"VLYT262U","Daniell Hammack","GTX Plus Basic",NULL,"Engaging","2017-08-04",NULL,NULL,"GTX Plus Basic","Rocco Neubert",149
+"ZCUMC0XC","Gladys Colclough","MG Special",NULL,"Engaging","2017-08-04",NULL,NULL,"MG Special","Melvin Marxen",149
+"2N2MUDOA","Daniell Hammack","GTXPro","Bioholding","Engaging","2017-08-05",NULL,NULL,"GTX Pro","Rocco Neubert",148
+"3A54O8JT","Versie Hillebrand","MG Special",NULL,"Engaging","2017-08-05",NULL,NULL,"MG Special","Dustin Brinkmann",148
+"4PNXMXXC","Anna Snelling","GTX Basic",NULL,"Engaging","2017-08-05",NULL,NULL,"GTX Basic","Dustin Brinkmann",148
+"5NGPM4C3","Darcel Schlecht","GTX Plus Pro",NULL,"Engaging","2017-08-05",NULL,NULL,"GTX Plus Pro","Melvin Marxen",148
+"7DOGGIXI","Elease Gluck","MG Special","Bioplex","Engaging","2017-08-05",NULL,NULL,"MG Special","Celia Rouche",148
+"80QJ0BQH","Anna Snelling","MG Special",NULL,"Engaging","2017-08-05",NULL,NULL,"MG Special","Dustin Brinkmann",148
+"9P180HVQ","Moses Frase","GTX Basic","Zencorporation","Engaging","2017-08-05",NULL,NULL,"GTX Basic","Dustin Brinkmann",148
+"ACGLK2YE","Moses Frase","GTX Plus Basic","Treequote","Engaging","2017-08-05",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",148
+"DAAHNY6T","Anna Snelling","MG Special",NULL,"Engaging","2017-08-05",NULL,NULL,"MG Special","Dustin Brinkmann",148
+"MOAP4XN7","Boris Faz","GTXPro",NULL,"Engaging","2017-08-05",NULL,NULL,"GTX Pro","Rocco Neubert",148
+"NY7Z4I06","Kary Hendrixson","GTX Plus Pro","Betasoloin","Engaging","2017-08-05",NULL,NULL,"GTX Plus Pro","Summer Sewald",148
+"OVA9HMN1","Anna Snelling","GTX Plus Pro",NULL,"Engaging","2017-08-05",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",148
+"R9GI5SJ5","Vicki Laflamme","MG Advanced","Domzoom","Engaging","2017-08-05",NULL,NULL,"MG Advanced","Celia Rouche",148
+"RCJRB8W8","Darcel Schlecht","GTX Plus Pro",NULL,"Engaging","2017-08-05",NULL,NULL,"GTX Plus Pro","Melvin Marxen",148
+"04T6SOQW","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-08-06",NULL,NULL,"GTX Basic","Summer Sewald",147
+"7FFV8D9U","Gladys Colclough","GTXPro","Plusstrip","Engaging","2017-08-06",NULL,NULL,"GTX Pro","Melvin Marxen",147
+"98K99UW9","Rosie Papadopoulos","GTX Plus Pro",NULL,"Engaging","2017-08-06",NULL,NULL,"GTX Plus Pro","Cara Losch",147
+"A8NDGVJE","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-08-06",NULL,NULL,"GTX Pro","Melvin Marxen",147
+"AD2YEH7W","Marty Freudenburg","GTX Plus Pro",NULL,"Engaging","2017-08-06",NULL,NULL,"GTX Plus Pro","Melvin Marxen",147
+"AV72Y65Y","Cecily Lampkin","MG Special","Streethex","Engaging","2017-08-06",NULL,NULL,"MG Special","Dustin Brinkmann",147
+"G6CMP5I9","Versie Hillebrand","MG Advanced",NULL,"Engaging","2017-08-06",NULL,NULL,"MG Advanced","Dustin Brinkmann",147
+"OMJHW2J1","Versie Hillebrand","MG Advanced",NULL,"Engaging","2017-08-06",NULL,NULL,"MG Advanced","Dustin Brinkmann",147
+"PDMZ1I99","Lajuana Vencill","MG Advanced","Globex Corporation","Engaging","2017-08-06",NULL,NULL,"MG Advanced","Dustin Brinkmann",147
+"SLMY2KDA","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-08-06",NULL,NULL,"GTX Pro","Summer Sewald",147
+"WO1OYV0Z","Boris Faz","GTX Plus Pro",NULL,"Engaging","2017-08-06",NULL,NULL,"GTX Plus Pro","Rocco Neubert",147
+"ZGK1AWBD","Boris Faz","MG Special","Vehement Capital Partners","Engaging","2017-08-06",NULL,NULL,"MG Special","Rocco Neubert",147
+"693K7IAT","Boris Faz","GTX Basic","Funholding","Engaging","2017-08-07",NULL,NULL,"GTX Basic","Rocco Neubert",146
+"9AESK6QV","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-08-07",NULL,NULL,"GTX Basic","Celia Rouche",146
+"I6M40320","Niesha Huffines","GTX Plus Basic","Betatech","Engaging","2017-08-07",NULL,NULL,"GTX Plus Basic","Melvin Marxen",146
+"OSG9KZGB","Anna Snelling","GTX Plus Basic","Kan-code","Engaging","2017-08-07",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",146
+"SYA1A4E5","Niesha Huffines","GTXPro",NULL,"Engaging","2017-08-07",NULL,NULL,"GTX Pro","Melvin Marxen",146
+"WD7Q5D3G","Markita Hansen","GTX Plus Basic",NULL,"Engaging","2017-08-07",NULL,NULL,"GTX Plus Basic","Celia Rouche",146
+"ZC987DAQ","Markita Hansen","MG Advanced",NULL,"Engaging","2017-08-07",NULL,NULL,"MG Advanced","Celia Rouche",146
+"CLRPASVW","Kami Bicknell","GTX Basic","Cancity","Engaging","2017-08-08",NULL,NULL,"GTX Basic","Summer Sewald",145
+"FH3UXT3T","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-08-08",NULL,NULL,"GTX Pro","Melvin Marxen",145
+"FS60AX8A","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-08-08",NULL,NULL,"GTX Basic","Dustin Brinkmann",145
+"O7LSETHG","Rosie Papadopoulos","MG Advanced",NULL,"Engaging","2017-08-08",NULL,NULL,"MG Advanced","Cara Losch",145
+"Q8QGD2OG","Cecily Lampkin","MG Advanced",NULL,"Engaging","2017-08-08",NULL,NULL,"MG Advanced","Dustin Brinkmann",145
+"298J5EM0","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-08-09",NULL,NULL,"GTX Basic","Celia Rouche",144
+"9B20R6A5","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-08-09",NULL,NULL,"GTX Pro","Melvin Marxen",144
+"BJH89YWM","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-08-09",NULL,NULL,"GTX Basic","Melvin Marxen",144
+"EVXPG3V5","Lajuana Vencill","GTX Basic","The New York Inquirer","Engaging","2017-08-09",NULL,NULL,"GTX Basic","Dustin Brinkmann",144
+"FCBSZ6FJ","Anna Snelling","GTX Plus Pro",NULL,"Engaging","2017-08-09",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",144
+"FSNL204U","Marty Freudenburg","GTX Plus Pro","Hatfan","Engaging","2017-08-09",NULL,NULL,"GTX Plus Pro","Melvin Marxen",144
+"MUSSD9WD","Darcel Schlecht","GTX Plus Basic","Goodsilron","Engaging","2017-08-09",NULL,NULL,"GTX Plus Basic","Melvin Marxen",144
+"RC4LEDIA","Marty Freudenburg","MG Advanced",NULL,"Engaging","2017-08-09",NULL,NULL,"MG Advanced","Melvin Marxen",144
+"S931EBRN","Cassey Cress","GTX Basic",NULL,"Engaging","2017-08-09",NULL,NULL,"GTX Basic","Rocco Neubert",144
+"2KWJIZX6","Lajuana Vencill","GTX Plus Basic",NULL,"Engaging","2017-08-10",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",143
+"68EYCEV4","Rosie Papadopoulos","GTXPro","Faxquote","Engaging","2017-08-10",NULL,NULL,"GTX Pro","Cara Losch",143
+"988J5AUI","Hayden Neloms","GTX Plus Basic",NULL,"Engaging","2017-08-10",NULL,NULL,"GTX Plus Basic","Celia Rouche",143
+"99EA6HXJ","Markita Hansen","GTX Basic",NULL,"Engaging","2017-08-10",NULL,NULL,"GTX Basic","Celia Rouche",143
+"DYO98F6J","Marty Freudenburg","MG Special",NULL,"Engaging","2017-08-10",NULL,NULL,"MG Special","Melvin Marxen",143
+"EEB0JYIQ","Niesha Huffines","GTX Plus Basic",NULL,"Engaging","2017-08-10",NULL,NULL,"GTX Plus Basic","Melvin Marxen",143
+"J31SUXQJ","Marty Freudenburg","GTX Plus Pro","Sumace","Engaging","2017-08-10",NULL,NULL,"GTX Plus Pro","Melvin Marxen",143
+"MBPJUJ7F","Jonathan Berthelot","GTX Basic","Plexzap","Engaging","2017-08-10",NULL,NULL,"GTX Basic","Melvin Marxen",143
+"Z4OOTJAJ","Darcel Schlecht","GTX Plus Pro",NULL,"Engaging","2017-08-10",NULL,NULL,"GTX Plus Pro","Melvin Marxen",143
+"5MAXF8FK","Gladys Colclough","GTX Plus Pro","The New York Inquirer","Engaging","2017-08-11",NULL,NULL,"GTX Plus Pro","Melvin Marxen",142
+"8CBTC1PX","Marty Freudenburg","MG Advanced","Streethex","Engaging","2017-08-11",NULL,NULL,"MG Advanced","Melvin Marxen",142
+"P4D1NK6D","Elease Gluck","GTX Basic",NULL,"Engaging","2017-08-11",NULL,NULL,"GTX Basic","Celia Rouche",142
+"UMF3KRCL","Maureen Marcano","GTX Basic",NULL,"Engaging","2017-08-11",NULL,NULL,"GTX Basic","Summer Sewald",142
+"VJSI29OF","Versie Hillebrand","MG Special",NULL,"Engaging","2017-08-11",NULL,NULL,"MG Special","Dustin Brinkmann",142
+"Z7Q2USU1","Markita Hansen","MG Special",NULL,"Engaging","2017-08-11",NULL,NULL,"MG Special","Celia Rouche",142
+"27REMGYU","James Ascencio","GTX Basic",NULL,"Engaging","2017-08-12",NULL,NULL,"GTX Basic","Summer Sewald",141
+"3C6E0D28","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-08-12",NULL,NULL,"GTX Plus Pro","Celia Rouche",141
+"44Q1W18Y","Moses Frase","MG Special","Zoomit","Engaging","2017-08-12",NULL,NULL,"MG Special","Dustin Brinkmann",141
+"58W7CZGD","Vicki Laflamme","GTXPro","Cancity","Engaging","2017-08-12",NULL,NULL,"GTX Pro","Celia Rouche",141
+"6KEWAQMX","Cassey Cress","GTXPro",NULL,"Engaging","2017-08-12",NULL,NULL,"GTX Pro","Rocco Neubert",141
+"7ZN8YCH8","Versie Hillebrand","MG Special","Gekko & Co","Engaging","2017-08-12",NULL,NULL,"MG Special","Dustin Brinkmann",141
+"8MUD1WS1","Cecily Lampkin","MG Advanced",NULL,"Engaging","2017-08-12",NULL,NULL,"MG Advanced","Dustin Brinkmann",141
+"B96E3BBD","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-08-12",NULL,NULL,"GTX Basic","Celia Rouche",141
+"EEQV0YY4","Violet Mclelland","GTX Basic",NULL,"Engaging","2017-08-12",NULL,NULL,"GTX Basic","Cara Losch",141
+"HMWIP0F2","Darcel Schlecht","MG Special","Finjob","Engaging","2017-08-12",NULL,NULL,"MG Special","Melvin Marxen",141
+"LT111IZL","Moses Frase","MG Special",NULL,"Engaging","2017-08-12",NULL,NULL,"MG Special","Dustin Brinkmann",141
+"MQEFGUOG","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-08-12",NULL,NULL,"GTX Basic","Celia Rouche",141
+"O0L6JUYE","Marty Freudenburg","GTX Basic","Bluth Company","Engaging","2017-08-12",NULL,NULL,"GTX Basic","Melvin Marxen",141
+"QFRZLXF3","Cecily Lampkin","MG Special",NULL,"Engaging","2017-08-12",NULL,NULL,"MG Special","Dustin Brinkmann",141
+"QHY85D44","Moses Frase","MG Special",NULL,"Engaging","2017-08-12",NULL,NULL,"MG Special","Dustin Brinkmann",141
+"ZR436XWW","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-08-12",NULL,NULL,"GTX Plus Basic","Summer Sewald",141
+"0OHEJOI5","Corliss Cosme","MG Advanced",NULL,"Engaging","2017-08-13",NULL,NULL,"MG Advanced","Cara Losch",140
+"5CAP1055","Kary Hendrixson","GTX Plus Pro","Kan-code","Engaging","2017-08-13",NULL,NULL,"GTX Plus Pro","Summer Sewald",140
+"7FVBMH48","Markita Hansen","MG Advanced",NULL,"Engaging","2017-08-13",NULL,NULL,"MG Advanced","Celia Rouche",140
+"7O1UQ19W","Gladys Colclough","GTX Basic",NULL,"Engaging","2017-08-13",NULL,NULL,"GTX Basic","Melvin Marxen",140
+"9CPUX0D0","Marty Freudenburg","GTXPro",NULL,"Engaging","2017-08-13",NULL,NULL,"GTX Pro","Melvin Marxen",140
+"DFSFEADV","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-08-13",NULL,NULL,"GTX Basic","Dustin Brinkmann",140
+"HQKWQ004","Moses Frase","MG Advanced",NULL,"Engaging","2017-08-13",NULL,NULL,"MG Advanced","Dustin Brinkmann",140
+"LFJVV393","Hayden Neloms","GTX Plus Basic",NULL,"Engaging","2017-08-13",NULL,NULL,"GTX Plus Basic","Celia Rouche",140
+"PXNDLIL2","Lajuana Vencill","MG Special","Initech","Engaging","2017-08-13",NULL,NULL,"MG Special","Dustin Brinkmann",140
+"QMFN71BT","Darcel Schlecht","GTX Plus Basic",NULL,"Engaging","2017-08-13",NULL,NULL,"GTX Plus Basic","Melvin Marxen",140
+"QQPAK72N","Hayden Neloms","GTX Plus Pro",NULL,"Engaging","2017-08-13",NULL,NULL,"GTX Plus Pro","Celia Rouche",140
+"USS2SNQI","Maureen Marcano","MG Special",NULL,"Engaging","2017-08-13",NULL,NULL,"MG Special","Summer Sewald",140
+"V0G393Q6","Marty Freudenburg","GTX Plus Basic",NULL,"Engaging","2017-08-13",NULL,NULL,"GTX Plus Basic","Melvin Marxen",140
+"0GS0L5VR","Anna Snelling","MG Special",NULL,"Engaging","2017-08-14",NULL,NULL,"MG Special","Dustin Brinkmann",139
+"8FGW6RSX","Elease Gluck","MG Special",NULL,"Engaging","2017-08-14",NULL,NULL,"MG Special","Celia Rouche",139
+"AILB4LIX","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-08-14",NULL,NULL,"GTX Pro","Melvin Marxen",139
+"AMP2GT6F","Maureen Marcano","GTXPro",NULL,"Engaging","2017-08-14",NULL,NULL,"GTX Pro","Summer Sewald",139
+"CYV6MJL9","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-08-14",NULL,NULL,"MG Advanced","Celia Rouche",139
+"E617EXPD","Vicki Laflamme","MG Advanced","Iselectrics","Engaging","2017-08-14",NULL,NULL,"MG Advanced","Celia Rouche",139
+"EZDMNAK8","Lajuana Vencill","MG Advanced","Plussunin","Engaging","2017-08-14",NULL,NULL,"MG Advanced","Dustin Brinkmann",139
+"FJE58EP1","Darcel Schlecht","GTXPro",NULL,"Engaging","2017-08-14",NULL,NULL,"GTX Pro","Melvin Marxen",139
+"I6PXHXST","Marty Freudenburg","MG Advanced","Singletechno","Engaging","2017-08-14",NULL,NULL,"MG Advanced","Melvin Marxen",139
+"JEWIBFH9","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-08-14",NULL,NULL,"MG Advanced","Cara Losch",139
+"KBPKLB2X","Jonathan Berthelot","GTXPro",NULL,"Engaging","2017-08-14",NULL,NULL,"GTX Pro","Melvin Marxen",139
+"LBO52V0N","Cassey Cress","GTXPro",NULL,"Engaging","2017-08-14",NULL,NULL,"GTX Pro","Rocco Neubert",139
+"NPORW46K","Anna Snelling","MG Special",NULL,"Engaging","2017-08-14",NULL,NULL,"MG Special","Dustin Brinkmann",139
+"NSX4NR40","Anna Snelling","GTX Plus Pro","Bioholding","Engaging","2017-08-14",NULL,NULL,"GTX Plus Pro","Dustin Brinkmann",139
+"PQJZNRKK","Rosie Papadopoulos","GTXPro",NULL,"Engaging","2017-08-14",NULL,NULL,"GTX Pro","Cara Losch",139
+"SAMPTSH0","Anna Snelling","GTX Plus Basic",NULL,"Engaging","2017-08-14",NULL,NULL,"GTX Plus Basic","Dustin Brinkmann",139
+"VHT6G2BS","Jonathan Berthelot","GTX Plus Basic",NULL,"Engaging","2017-08-14",NULL,NULL,"GTX Plus Basic","Melvin Marxen",139
+"Y8ZUSC9C","Jonathan Berthelot","GTX Basic",NULL,"Engaging","2017-08-14",NULL,NULL,"GTX Basic","Melvin Marxen",139
+"041Q1IZL","Zane Levy","GTXPro","Green-Plus","Engaging","2017-08-15",NULL,NULL,"GTX Pro","Summer Sewald",138
+"1MQ3015O","Niesha Huffines","GTX Plus Basic",NULL,"Engaging","2017-08-15",NULL,NULL,"GTX Plus Basic","Melvin Marxen",138
+"5378T3K3","Markita Hansen","GTX Plus Pro",NULL,"Engaging","2017-08-15",NULL,NULL,"GTX Plus Pro","Celia Rouche",138
+"6SMB6SDY","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-08-15",NULL,NULL,"GTX Pro","Celia Rouche",138
+"B08R55ET","Anna Snelling","MG Special",NULL,"Engaging","2017-08-15",NULL,NULL,"MG Special","Dustin Brinkmann",138
+"ICR59VIJ","Cassey Cress","MG Advanced",NULL,"Engaging","2017-08-15",NULL,NULL,"MG Advanced","Rocco Neubert",138
+"PYQ3VX08","Niesha Huffines","GTXPro",NULL,"Engaging","2017-08-15",NULL,NULL,"GTX Pro","Melvin Marxen",138
+"TQJJDWWH","James Ascencio","MG Advanced",NULL,"Engaging","2017-08-15",NULL,NULL,"MG Advanced","Summer Sewald",138
+"W1XRTUT2","Versie Hillebrand","MG Special","Finhigh","Engaging","2017-08-15",NULL,NULL,"MG Special","Dustin Brinkmann",138
+"XGHMOHYQ","Lajuana Vencill","GTX Basic",NULL,"Engaging","2017-08-15",NULL,NULL,"GTX Basic","Dustin Brinkmann",138
+"SU1NDYXR","Boris Faz","GTX Plus Basic","Stanredtax","Engaging","2017-08-16",NULL,NULL,"GTX Plus Basic","Rocco Neubert",137
+"V7W8CA47","Vicki Laflamme","MG Special",NULL,"Engaging","2017-08-16",NULL,NULL,"MG Special","Celia Rouche",137
+"FKVC924F","Daniell Hammack","GTXPro",NULL,"Engaging","2017-08-17",NULL,NULL,"GTX Pro","Rocco Neubert",136
+"KR22DD8M","Cassey Cress","GTX Basic",NULL,"Engaging","2017-08-17",NULL,NULL,"GTX Basic","Rocco Neubert",136
+"L4R7LDY1","Violet Mclelland","MG Special","Hatfan","Engaging","2017-08-17",NULL,NULL,"MG Special","Cara Losch",136
+"LXVCMY4C","Daniell Hammack","GTXPro",NULL,"Engaging","2017-08-17",NULL,NULL,"GTX Pro","Rocco Neubert",136
+"QJ1DIUN7","Rosalina Dieter","MG Special","Ganjaflex","Engaging","2017-08-17",NULL,NULL,"MG Special","Celia Rouche",136
+"SY61BAXZ","Cassey Cress","GTX Plus Basic","Rantouch","Engaging","2017-08-17",NULL,NULL,"GTX Plus Basic","Rocco Neubert",136
+"MAH5U65E","Vicki Laflamme","MG Advanced",NULL,"Engaging","2017-08-18",NULL,NULL,"MG Advanced","Celia Rouche",135
+"PODXJ4SP","Maureen Marcano","GTX Basic","Donquadtech","Engaging","2017-08-18",NULL,NULL,"GTX Basic","Summer Sewald",135
+"VYR4EWHR","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-08-18",NULL,NULL,"GTX Basic","Summer Sewald",135
+"X9L0T199","Kami Bicknell","GTXPro",NULL,"Engaging","2017-08-18",NULL,NULL,"GTX Pro","Summer Sewald",135
+"XNKIZY9J","Corliss Cosme","MG Advanced",NULL,"Engaging","2017-08-18",NULL,NULL,"MG Advanced","Cara Losch",135
+"H7GXKD3O","Maureen Marcano","GTX Plus Basic","Kan-code","Engaging","2017-08-19",NULL,NULL,"GTX Plus Basic","Summer Sewald",134
+"NZJXKD9H","Daniell Hammack","MG Special",NULL,"Engaging","2017-08-19",NULL,NULL,"MG Special","Rocco Neubert",134
+"7P069DNF","Kary Hendrixson","GTX Plus Basic","Labdrill","Engaging","2017-08-20",NULL,NULL,"GTX Plus Basic","Summer Sewald",133
+"9D43V124","Vicki Laflamme","MG Special","Mathtouch","Engaging","2017-08-20",NULL,NULL,"MG Special","Celia Rouche",133
+"QPUPBL50","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-08-20",NULL,NULL,"GTX Basic","Summer Sewald",133
+"TUKHDOGS","Maureen Marcano","GTXPro",NULL,"Engaging","2017-08-20",NULL,NULL,"GTX Pro","Summer Sewald",133
+"1VFT3UCK","Boris Faz","GTX Plus Basic","Condax","Engaging","2017-08-21",NULL,NULL,"GTX Plus Basic","Rocco Neubert",132
+"23J295J4","Rosalina Dieter","MG Special","Xx-holding","Engaging","2017-08-21",NULL,NULL,"MG Special","Celia Rouche",132
+"8P3O8A9H","Vicki Laflamme","MG Special",NULL,"Engaging","2017-08-21",NULL,NULL,"MG Special","Celia Rouche",132
+"R2V49PU5","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2017-08-21",NULL,NULL,"GTX Plus Basic","Summer Sewald",132
+"RFQFJLNJ","Markita Hansen","MG Special",NULL,"Engaging","2017-08-21",NULL,NULL,"MG Special","Celia Rouche",132
+"5P4O1IU6","Cassey Cress","MG Advanced",NULL,"Engaging","2017-08-22",NULL,NULL,"MG Advanced","Rocco Neubert",131
+"G03J67Z1","Zane Levy","GTX Plus Basic",NULL,"Engaging","2017-08-22",NULL,NULL,"GTX Plus Basic","Summer Sewald",131
+"TM70L0W8","Zane Levy","GTXPro",NULL,"Engaging","2017-08-22",NULL,NULL,"GTX Pro","Summer Sewald",131
+"TZPE6M07","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-08-22",NULL,NULL,"MG Advanced","Cara Losch",131
+"0XYUJ7HF","Vicki Laflamme","MG Special","Isdom","Engaging","2017-08-23",NULL,NULL,"MG Special","Celia Rouche",130
+"P6NQ2LZK","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-08-23",NULL,NULL,"GTX Basic","Celia Rouche",130
+"QKW7MDJK","Violet Mclelland","GTXPro",NULL,"Engaging","2017-08-23",NULL,NULL,"GTX Pro","Cara Losch",130
+"S53EVWFC","Daniell Hammack","GTXPro",NULL,"Engaging","2017-08-23",NULL,NULL,"GTX Pro","Rocco Neubert",130
+"WK1319MB","Boris Faz","MG Advanced",NULL,"Engaging","2017-08-23",NULL,NULL,"MG Advanced","Rocco Neubert",130
+"YB4YJTK4","Kami Bicknell","GTX Basic","Lexiqvolax","Engaging","2017-08-23",NULL,NULL,"GTX Basic","Summer Sewald",130
+"CN8X0DLA","Daniell Hammack","GTX Plus Basic","Stanredtax","Engaging","2017-08-24",NULL,NULL,"GTX Plus Basic","Rocco Neubert",129
+"HF1GSBT4","Daniell Hammack","GTX Plus Pro",NULL,"Engaging","2017-08-24",NULL,NULL,"GTX Plus Pro","Rocco Neubert",129
+"LKJZEISS","Zane Levy","GTX Basic",NULL,"Engaging","2017-08-24",NULL,NULL,"GTX Basic","Summer Sewald",129
+"UIOJX7O0","Cassey Cress","GTXPro",NULL,"Engaging","2017-08-24",NULL,NULL,"GTX Pro","Rocco Neubert",129
+"Z8Z77GN3","Kami Bicknell","GTXPro",NULL,"Engaging","2017-08-24",NULL,NULL,"GTX Pro","Summer Sewald",129
+"0H9C9J03","Markita Hansen","GTX Plus Basic",NULL,"Engaging","2017-08-25",NULL,NULL,"GTX Plus Basic","Celia Rouche",128
+"TLLW2ZRM","Zane Levy","GTXPro","Condax","Engaging","2017-08-25",NULL,NULL,"GTX Pro","Summer Sewald",128
+"TWEVVI99","Daniell Hammack","GTX Plus Basic","Scottech","Engaging","2017-08-25",NULL,NULL,"GTX Plus Basic","Rocco Neubert",128
+"VGSH1TSW","Violet Mclelland","MG Special","Vehement Capital Partners","Engaging","2017-08-25",NULL,NULL,"MG Special","Cara Losch",128
+"WZ3FJA3V","Zane Levy","GTX Plus Basic","Labdrill","Engaging","2017-08-25",NULL,NULL,"GTX Plus Basic","Summer Sewald",128
+"Y0M8X7BV","Corliss Cosme","GTX Plus Pro",NULL,"Engaging","2017-08-25",NULL,NULL,"GTX Plus Pro","Cara Losch",128
+"059K86LU","Kami Bicknell","GTX Plus Pro","Labdrill","Engaging","2017-08-26",NULL,NULL,"GTX Plus Pro","Summer Sewald",127
+"2F41W100","Daniell Hammack","GTX Plus Basic",NULL,"Engaging","2017-08-26",NULL,NULL,"GTX Plus Basic","Rocco Neubert",127
+"8PLXH354","Rosalina Dieter","MG Special",NULL,"Engaging","2017-08-26",NULL,NULL,"MG Special","Celia Rouche",127
+"RU5X1LZM","Zane Levy","GTXPro",NULL,"Engaging","2017-08-26",NULL,NULL,"GTX Pro","Summer Sewald",127
+"7K1KXMBT","Kami Bicknell","GTXPro",NULL,"Engaging","2017-08-27",NULL,NULL,"GTX Pro","Summer Sewald",126
+"OLXEYM3P","Zane Levy","GTX Basic",NULL,"Engaging","2017-08-27",NULL,NULL,"GTX Basic","Summer Sewald",126
+"OO9U4C0Y","Cassey Cress","GTX Plus Basic","Y-corporation","Engaging","2017-08-27",NULL,NULL,"GTX Plus Basic","Rocco Neubert",126
+"TCJA7XF2","Kami Bicknell","MG Special",NULL,"Engaging","2017-08-27",NULL,NULL,"MG Special","Summer Sewald",126
+"TGSLH2ZD","Zane Levy","GTX Basic",NULL,"Engaging","2017-08-27",NULL,NULL,"GTX Basic","Summer Sewald",126
+"WZN26QZQ","Corliss Cosme","GTX Plus Pro","Lexiqvolax","Engaging","2017-08-27",NULL,NULL,"GTX Plus Pro","Cara Losch",126
+"3ORQ2R0R","Elease Gluck","GTXPro",NULL,"Engaging","2017-08-28",NULL,NULL,"GTX Pro","Celia Rouche",125
+"7868JVH9","Cassey Cress","GTX Plus Basic","Rantouch","Engaging","2017-08-29",NULL,NULL,"GTX Plus Basic","Rocco Neubert",124
+"PTZ9QLEF","Violet Mclelland","GTX Basic",NULL,"Engaging","2017-08-29",NULL,NULL,"GTX Basic","Cara Losch",124
+"RYNZ2WOK","Markita Hansen","MG Advanced","Iselectrics","Engaging","2017-08-29",NULL,NULL,"MG Advanced","Celia Rouche",124
+"1Y58TSUU","Violet Mclelland","MG Special",NULL,"Engaging","2017-08-30",NULL,NULL,"MG Special","Cara Losch",123
+"LMU41E2W","Rosalina Dieter","MG Special",NULL,"Engaging","2017-08-30",NULL,NULL,"MG Special","Celia Rouche",123
+"R65LGLJ0","Cassey Cress","MG Special",NULL,"Engaging","2017-08-30",NULL,NULL,"MG Special","Rocco Neubert",123
+"XXD7OQOH","Markita Hansen","MG Special",NULL,"Engaging","2017-08-30",NULL,NULL,"MG Special","Celia Rouche",123
+"6C6Z3HRA","Zane Levy","GTX Basic",NULL,"Engaging","2017-08-31",NULL,NULL,"GTX Basic","Summer Sewald",122
+"6CT660FF","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-08-31",NULL,NULL,"GTX Plus Basic","Summer Sewald",122
+"EDM7CEZ6","Kami Bicknell","GTXPro","Opentech","Engaging","2017-08-31",NULL,NULL,"GTX Pro","Summer Sewald",122
+"NUS67BOQ","Rosie Papadopoulos","GTX Basic",NULL,"Engaging","2017-08-31",NULL,NULL,"GTX Basic","Cara Losch",122
+"RTX8ZJXT","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-08-31",NULL,NULL,"GTX Basic","Celia Rouche",122
+"WNTAT1OT","Boris Faz","GTX Basic",NULL,"Engaging","2017-08-31",NULL,NULL,"GTX Basic","Rocco Neubert",122
+"XBPJ6M4K","Kary Hendrixson","GTX Basic","Finhigh","Engaging","2017-08-31",NULL,NULL,"GTX Basic","Summer Sewald",122
+"XRZNF1LQ","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-08-31",NULL,NULL,"GTX Pro","Summer Sewald",122
+"102XKYAC","Cassey Cress","GTXPro","Zotware","Engaging","2017-09-01",NULL,NULL,"GTX Pro","Rocco Neubert",121
+"A5SCVK7E","Corliss Cosme","GTX Plus Pro","Goodsilron","Engaging","2017-09-01",NULL,NULL,"GTX Plus Pro","Cara Losch",121
+"ASZNII2J","Elease Gluck","MG Special",NULL,"Engaging","2017-09-01",NULL,NULL,"MG Special","Celia Rouche",121
+"KAGK2GQJ","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-09-01",NULL,NULL,"GTX Plus Pro","Summer Sewald",121
+"6OD1J7MW","Elease Gluck","GTX Plus Pro","Plexzap","Engaging","2017-09-02",NULL,NULL,"GTX Plus Pro","Celia Rouche",120
+"J0G6ZLYZ","Zane Levy","GTX Plus Pro",NULL,"Engaging","2017-09-02",NULL,NULL,"GTX Plus Pro","Summer Sewald",120
+"DZP41ANW","Hayden Neloms","GTX Plus Basic",NULL,"Engaging","2017-09-03",NULL,NULL,"GTX Plus Basic","Celia Rouche",119
+"GRYHHER0","Hayden Neloms","MG Special","Finhigh","Engaging","2017-09-03",NULL,NULL,"MG Special","Celia Rouche",119
+"H8XH5MFQ","Kary Hendrixson","GTX Plus Pro",NULL,"Engaging","2017-09-03",NULL,NULL,"GTX Plus Pro","Summer Sewald",119
+"JKAYQ4HQ","Elease Gluck","MG Special",NULL,"Engaging","2017-09-03",NULL,NULL,"MG Special","Celia Rouche",119
+"LOQ46F0T","Cassey Cress","GTX Basic",NULL,"Engaging","2017-09-03",NULL,NULL,"GTX Basic","Rocco Neubert",119
+"OGHK250E","Violet Mclelland","GTX Basic",NULL,"Engaging","2017-09-03",NULL,NULL,"GTX Basic","Cara Losch",119
+"YPM5PZMD","Vicki Laflamme","MG Special",NULL,"Engaging","2017-09-03",NULL,NULL,"MG Special","Celia Rouche",119
+"KXR63BV7","Corliss Cosme","GTXPro",NULL,"Engaging","2017-09-04",NULL,NULL,"GTX Pro","Cara Losch",118
+"RW3CJO8D","Zane Levy","MG Advanced",NULL,"Engaging","2017-09-04",NULL,NULL,"MG Advanced","Summer Sewald",118
+"VKIR68JX","Violet Mclelland","GTX Plus Basic",NULL,"Engaging","2017-09-04",NULL,NULL,"GTX Plus Basic","Cara Losch",118
+"W533W8G6","Zane Levy","GTX Basic",NULL,"Engaging","2017-09-04",NULL,NULL,"GTX Basic","Summer Sewald",118
+"1UW6ILCH","Maureen Marcano","GTX Basic","Bioplex","Engaging","2017-09-05",NULL,NULL,"GTX Basic","Summer Sewald",117
+"5E274CQS","Boris Faz","GTXPro",NULL,"Engaging","2017-09-05",NULL,NULL,"GTX Pro","Rocco Neubert",117
+"7GDSUY9K","Hayden Neloms","GTX Plus Pro","Konmatfix","Engaging","2017-09-05",NULL,NULL,"GTX Plus Pro","Celia Rouche",117
+"H5J7C2FE","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-09-05",NULL,NULL,"GTX Basic","Summer Sewald",117
+"95YT659K","Zane Levy","MG Special","Groovestreet","Engaging","2017-09-06",NULL,NULL,"MG Special","Summer Sewald",116
+"FH30JK3J","Cassey Cress","GTX Plus Basic","Ontomedia","Engaging","2017-09-06",NULL,NULL,"GTX Plus Basic","Rocco Neubert",116
+"OM8LELJW","Kary Hendrixson","GTX Basic","Iselectrics","Engaging","2017-09-06",NULL,NULL,"GTX Basic","Summer Sewald",116
+"U1XSUD1P","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-09-06",NULL,NULL,"GTX Basic","Summer Sewald",116
+"WEES59KH","Violet Mclelland","MG Special",NULL,"Engaging","2017-09-06",NULL,NULL,"MG Special","Cara Losch",116
+"X6NSKI7H","Cassey Cress","GTX Basic",NULL,"Engaging","2017-09-06",NULL,NULL,"GTX Basic","Rocco Neubert",116
+"ZPXE49AP","Daniell Hammack","GTX Basic",NULL,"Engaging","2017-09-06",NULL,NULL,"GTX Basic","Rocco Neubert",116
+"IOPIJ6C6","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-09-07",NULL,NULL,"GTX Plus Basic","Rocco Neubert",115
+"QEZ2X87C","Rosalina Dieter","MG Special","Iselectrics","Engaging","2017-09-07",NULL,NULL,"MG Special","Celia Rouche",115
+"S8FODURJ","Zane Levy","GTX Basic","Nam-zim","Engaging","2017-09-07",NULL,NULL,"GTX Basic","Summer Sewald",115
+"8DDR4MUL","James Ascencio","MG Advanced",NULL,"Engaging","2017-09-08",NULL,NULL,"MG Advanced","Summer Sewald",114
+"EJGRLQP8","James Ascencio","GTXPro",NULL,"Engaging","2017-09-08",NULL,NULL,"GTX Pro","Summer Sewald",114
+"H0RRUQZ6","Maureen Marcano","MG Special",NULL,"Engaging","2017-09-08",NULL,NULL,"MG Special","Summer Sewald",114
+"IMLFM79C","Markita Hansen","GTX Plus Basic",NULL,"Engaging","2017-09-09",NULL,NULL,"GTX Plus Basic","Celia Rouche",113
+"NJC4XMEN","James Ascencio","GTX Plus Basic","Initech","Engaging","2017-09-09",NULL,NULL,"GTX Plus Basic","Summer Sewald",113
+"34XWXEQE","James Ascencio","GTXPro",NULL,"Engaging","2017-09-10",NULL,NULL,"GTX Pro","Summer Sewald",112
+"8NG46N94","Kami Bicknell","GTXPro",NULL,"Engaging","2017-09-10",NULL,NULL,"GTX Pro","Summer Sewald",112
+"LOHJU3OB","Zane Levy","GTXPro",NULL,"Engaging","2017-09-10",NULL,NULL,"GTX Pro","Summer Sewald",112
+"WIQQUZRQ","Rosalina Dieter","MG Special",NULL,"Engaging","2017-09-10",NULL,NULL,"MG Special","Celia Rouche",112
+"XT8HCGAD","Rosalina Dieter","MG Special","Bubba Gump","Engaging","2017-09-10",NULL,NULL,"MG Special","Celia Rouche",112
+"ZGW9SCQ0","Hayden Neloms","MG Advanced",NULL,"Engaging","2017-09-10",NULL,NULL,"MG Advanced","Celia Rouche",112
+"0558PJL2","Corliss Cosme","GTX Basic",NULL,"Engaging","2017-09-11",NULL,NULL,"GTX Basic","Cara Losch",111
+"77IBMLTB","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-09-11",NULL,NULL,"GTX Plus Pro","Summer Sewald",111
+"8XY5IA68","Rosie Papadopoulos","GTXPro","Sonron","Engaging","2017-09-11",NULL,NULL,"GTX Pro","Cara Losch",111
+"JB60NPU9","Corliss Cosme","GTXPro",NULL,"Engaging","2017-09-11",NULL,NULL,"GTX Pro","Cara Losch",111
+"RKOQZJZR","Zane Levy","GTX Plus Basic","J-Texon","Engaging","2017-09-11",NULL,NULL,"GTX Plus Basic","Summer Sewald",111
+"S2XTTF3B","Rosalina Dieter","MG Special",NULL,"Engaging","2017-09-11",NULL,NULL,"MG Special","Celia Rouche",111
+"3NC5XSDF","Violet Mclelland","MG Advanced",NULL,"Engaging","2017-09-12",NULL,NULL,"MG Advanced","Cara Losch",110
+"8V5OCDHN","Cassey Cress","GTX Basic",NULL,"Engaging","2017-09-12",NULL,NULL,"GTX Basic","Rocco Neubert",110
+"I35REHYN","Vicki Laflamme","GTX Basic","Genco Pura Olive Oil Company","Engaging","2017-09-12",NULL,NULL,"GTX Basic","Celia Rouche",110
+"Y3AAS62P","Vicki Laflamme","GTX Plus Basic","Zoomit","Engaging","2017-09-12",NULL,NULL,"GTX Plus Basic","Celia Rouche",110
+"5X3TSUA9","Cassey Cress","GTX Plus Basic",NULL,"Engaging","2017-09-13",NULL,NULL,"GTX Plus Basic","Rocco Neubert",109
+"9DY57A6F","Daniell Hammack","GTXPro",NULL,"Engaging","2017-09-13",NULL,NULL,"GTX Pro","Rocco Neubert",109
+"EQ0PLA0O","Vicki Laflamme","MG Special",NULL,"Engaging","2017-09-13",NULL,NULL,"MG Special","Celia Rouche",109
+"JBECEURV","Zane Levy","GTX Basic",NULL,"Engaging","2017-09-14",NULL,NULL,"GTX Basic","Summer Sewald",108
+"VRWH3YJV","Maureen Marcano","GTX Plus Pro",NULL,"Engaging","2017-09-14",NULL,NULL,"GTX Plus Pro","Summer Sewald",108
+"24K085JJ","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-09-15",NULL,NULL,"GTX Plus Basic","Summer Sewald",107
+"ER0U0TOC","Corliss Cosme","GTX Basic",NULL,"Engaging","2017-09-15",NULL,NULL,"GTX Basic","Cara Losch",107
+"NBBIFIKB","Wilburn Farren","MG Advanced",NULL,"Engaging","2017-09-15",NULL,NULL,"MG Advanced","Cara Losch",107
+"DY8DMZZ9","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-09-16",NULL,NULL,"GTX Plus Pro","Celia Rouche",106
+"R6Q5JOLX","Cassey Cress","GTX Plus Pro",NULL,"Engaging","2017-09-16",NULL,NULL,"GTX Plus Pro","Rocco Neubert",106
+"8LA72RM8","Maureen Marcano","MG Advanced","Donware","Engaging","2017-09-17",NULL,NULL,"MG Advanced","Summer Sewald",105
+"KQ83VL8T","Boris Faz","GTX Plus Basic",NULL,"Engaging","2017-09-17",NULL,NULL,"GTX Plus Basic","Rocco Neubert",105
+"PAQ6EKHB","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-09-17",NULL,NULL,"GTX Basic","Summer Sewald",105
+"01XZ9CRY","Zane Levy","GTX Plus Pro","Initech","Engaging","2017-09-18",NULL,NULL,"GTX Plus Pro","Summer Sewald",104
+"HJY0TQ7X","Zane Levy","MG Special","Toughzap","Engaging","2017-09-18",NULL,NULL,"MG Special","Summer Sewald",104
+"UU7N7LZK","James Ascencio","MG Advanced",NULL,"Engaging","2017-09-18",NULL,NULL,"MG Advanced","Summer Sewald",104
+"WSO3NMK5","Maureen Marcano","MG Advanced",NULL,"Engaging","2017-09-18",NULL,NULL,"MG Advanced","Summer Sewald",104
+"ZBDT3T2H","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-09-18",NULL,NULL,"GTX Basic","Summer Sewald",104
+"A7OVC1WK","Corliss Cosme","GTX Plus Pro",NULL,"Engaging","2017-09-19",NULL,NULL,"GTX Plus Pro","Cara Losch",103
+"V1SX6HOD","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-09-19",NULL,NULL,"GTX Plus Basic","Summer Sewald",103
+"WVKBXWA9","Rosie Papadopoulos","MG Advanced",NULL,"Engaging","2017-09-19",NULL,NULL,"MG Advanced","Cara Losch",103
+"197EQMY8","Kami Bicknell","GTXPro",NULL,"Engaging","2017-09-20",NULL,NULL,"GTX Pro","Summer Sewald",102
+"2FM8HJDM","Vicki Laflamme","MG Advanced",NULL,"Engaging","2017-09-20",NULL,NULL,"MG Advanced","Celia Rouche",102
+"4R4QF0ZU","Zane Levy","GTXPro",NULL,"Engaging","2017-09-20",NULL,NULL,"GTX Pro","Summer Sewald",102
+"5F1RM2YM","Elease Gluck","MG Special",NULL,"Engaging","2017-09-20",NULL,NULL,"MG Special","Celia Rouche",102
+"61IKUAZI","Rosalina Dieter","GTX Plus Basic","Dalttechnology","Engaging","2017-09-20",NULL,NULL,"GTX Plus Basic","Celia Rouche",102
+"D9MZMDOL","Vicki Laflamme","MG Special","Zumgoity","Engaging","2017-09-20",NULL,NULL,"MG Special","Celia Rouche",102
+"NRK892VX","Elease Gluck","GTX Plus Pro",NULL,"Engaging","2017-09-20",NULL,NULL,"GTX Plus Pro","Celia Rouche",102
+"PSMWYTMB","Boris Faz","MG Advanced","Toughzap","Engaging","2017-09-20",NULL,NULL,"MG Advanced","Rocco Neubert",102
+"IDKBZCAF","Daniell Hammack","GTXPro",NULL,"Engaging","2017-09-21",NULL,NULL,"GTX Pro","Rocco Neubert",101
+"1LHU0876","Elease Gluck","MG Advanced","Labdrill","Engaging","2017-09-22",NULL,NULL,"MG Advanced","Celia Rouche",100
+"LFI3BGEE","Daniell Hammack","GTX Plus Pro",NULL,"Engaging","2017-09-22",NULL,NULL,"GTX Plus Pro","Rocco Neubert",100
+"3Q15OHQB","Vicki Laflamme","MG Advanced",NULL,"Engaging","2017-09-23",NULL,NULL,"MG Advanced","Celia Rouche",99
+"7FLPKZN7","Kami Bicknell","GTXPro","Kan-code","Engaging","2017-09-23",NULL,NULL,"GTX Pro","Summer Sewald",99
+"K2NPVZL8","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-09-23",NULL,NULL,"GTX Basic","Summer Sewald",99
+"EJVD09HQ","James Ascencio","MG Special","Betasoloin","Engaging","2017-09-25",NULL,NULL,"MG Special","Summer Sewald",97
+"P8QXRXMR","Rosalina Dieter","GTXPro",NULL,"Engaging","2017-09-25",NULL,NULL,"GTX Pro","Celia Rouche",97
+"G7QIQDSA","Corliss Cosme","GTXPro",NULL,"Engaging","2017-09-26",NULL,NULL,"GTX Pro","Cara Losch",96
+"JXUSPNPV","Markita Hansen","GTX Plus Basic",NULL,"Engaging","2017-09-26",NULL,NULL,"GTX Plus Basic","Celia Rouche",96
+"1LY8CAXD","Rosalina Dieter","GTK 500","Betasoloin","Engaging","2017-09-27",NULL,NULL,"GTK 500","Celia Rouche",95
+"FSYTM6YE","James Ascencio","GTXPro",NULL,"Engaging","2017-09-27",NULL,NULL,"GTX Pro","Summer Sewald",95
+"9JTFD4FZ","Wilburn Farren","GTX Plus Pro",NULL,"Engaging","2017-09-28",NULL,NULL,"GTX Plus Pro","Cara Losch",94
+"SMP2K39G","Markita Hansen","GTXPro",NULL,"Engaging","2017-09-28",NULL,NULL,"GTX Pro","Celia Rouche",94
+"C51GWGUE","Daniell Hammack","GTX Plus Basic",NULL,"Engaging","2017-09-29",NULL,NULL,"GTX Plus Basic","Rocco Neubert",93
+"LZ3B174J","Vicki Laflamme","MG Special",NULL,"Engaging","2017-09-29",NULL,NULL,"MG Special","Celia Rouche",93
+"NS6JLCZ2","Rosie Papadopoulos","GTXPro",NULL,"Engaging","2017-09-29",NULL,NULL,"GTX Pro","Cara Losch",93
+"4SOUOUKH","Vicki Laflamme","GTX Plus Pro","Treequote","Engaging","2017-09-30",NULL,NULL,"GTX Plus Pro","Celia Rouche",92
+"NMLTE4CS","Maureen Marcano","GTX Plus Pro",NULL,"Engaging","2017-09-30",NULL,NULL,"GTX Plus Pro","Summer Sewald",92
+"NX28C8EI","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-09-30",NULL,NULL,"GTX Plus Pro","Summer Sewald",92
+"WV2YBM8V","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-09-30",NULL,NULL,"GTX Basic","Summer Sewald",92
+"EM1BA4EK","Cassey Cress","GTX Basic","Scotfind","Engaging","2017-10-01",NULL,NULL,"GTX Basic","Rocco Neubert",91
+"GWOOPZE8","Cassey Cress","GTX Plus Basic","Cheers","Engaging","2017-10-01",NULL,NULL,"GTX Plus Basic","Rocco Neubert",91
+"GXIVJQPG","Daniell Hammack","GTX Plus Basic","Xx-zobam","Engaging","2017-10-01",NULL,NULL,"GTX Plus Basic","Rocco Neubert",91
+"MG1YUTUE","Markita Hansen","MG Special","Acme Corporation","Engaging","2017-10-01",NULL,NULL,"MG Special","Celia Rouche",91
+"QNB3SCN9","Wilburn Farren","GTX Plus Pro",NULL,"Engaging","2017-10-01",NULL,NULL,"GTX Plus Pro","Cara Losch",91
+"E2CJIO85","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-10-03",NULL,NULL,"GTX Plus Pro","Celia Rouche",89
+"MYD4PBM9","Kary Hendrixson","GTX Basic",NULL,"Engaging","2017-10-03",NULL,NULL,"GTX Basic","Summer Sewald",89
+"1L68AC0E","Wilburn Farren","GTXPro","Gogozoom","Engaging","2017-10-04",NULL,NULL,"GTX Pro","Cara Losch",88
+"5WAKI1NB","Corliss Cosme","GTX Basic",NULL,"Engaging","2017-10-04",NULL,NULL,"GTX Basic","Cara Losch",88
+"EP5QRHID","Boris Faz","MG Advanced",NULL,"Engaging","2017-10-04",NULL,NULL,"MG Advanced","Rocco Neubert",88
+"LDJ6VTNW","Daniell Hammack","GTX Plus Basic",NULL,"Engaging","2017-10-04",NULL,NULL,"GTX Plus Basic","Rocco Neubert",88
+"06C1N1F7","Elease Gluck","MG Special",NULL,"Engaging","2017-10-05",NULL,NULL,"MG Special","Celia Rouche",87
+"VVE9HGLD","Kary Hendrixson","GTXPro",NULL,"Engaging","2017-10-05",NULL,NULL,"GTX Pro","Summer Sewald",87
+"JIEO87ZV","Daniell Hammack","MG Advanced",NULL,"Engaging","2017-10-06",NULL,NULL,"MG Advanced","Rocco Neubert",86
+"MIA65OVY","Elease Gluck","MG Special",NULL,"Engaging","2017-10-06",NULL,NULL,"MG Special","Celia Rouche",86
+"L9EVLHSJ","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2017-10-08",NULL,NULL,"GTX Plus Basic","Summer Sewald",84
+"O691ZXXH","Markita Hansen","MG Special",NULL,"Engaging","2017-10-08",NULL,NULL,"MG Special","Celia Rouche",84
+"QDBJOE9M","Zane Levy","MG Special",NULL,"Engaging","2017-10-08",NULL,NULL,"MG Special","Summer Sewald",84
+"0HUWQWOJ","Markita Hansen","MG Special",NULL,"Engaging","2017-10-09",NULL,NULL,"MG Special","Celia Rouche",83
+"ZEYGDEBG","Daniell Hammack","GTXPro",NULL,"Engaging","2017-10-09",NULL,NULL,"GTX Pro","Rocco Neubert",83
+"8SLDCS0F","Markita Hansen","MG Special",NULL,"Engaging","2017-10-11",NULL,NULL,"MG Special","Celia Rouche",81
+"F761DF0M","Zane Levy","GTX Basic","Silis","Engaging","2017-10-11",NULL,NULL,"GTX Basic","Summer Sewald",81
+"OHOWVHYX","Rosalina Dieter","MG Advanced","Zoomit","Engaging","2017-10-11",NULL,NULL,"MG Advanced","Celia Rouche",81
+"4O3EPWFR","Corliss Cosme","GTX Plus Basic",NULL,"Engaging","2017-10-12",NULL,NULL,"GTX Plus Basic","Cara Losch",80
+"NGG8O0JX","Markita Hansen","GTX Basic",NULL,"Engaging","2017-10-13",NULL,NULL,"GTX Basic","Celia Rouche",79
+"ORYORRQV","Kary Hendrixson","GTX Basic","Hottechi","Engaging","2017-10-13",NULL,NULL,"GTX Basic","Summer Sewald",79
+"QCBO7C6E","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2017-10-13",NULL,NULL,"GTX Plus Basic","Summer Sewald",79
+"DYYJW46L","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-10-14",NULL,NULL,"GTX Plus Pro","Celia Rouche",78
+"XSTGL252","Cassey Cress","GTXPro","Toughzap","Engaging","2017-10-15",NULL,NULL,"GTX Pro","Rocco Neubert",77
+"4ZKFSG5F","Violet Mclelland","GTX Basic",NULL,"Engaging","2017-10-16",NULL,NULL,"GTX Basic","Cara Losch",76
+"5TCGN3GX","Violet Mclelland","GTX Plus Basic",NULL,"Engaging","2017-10-16",NULL,NULL,"GTX Plus Basic","Cara Losch",76
+"OFC7ZTU8","Kami Bicknell","GTXPro",NULL,"Engaging","2017-10-17",NULL,NULL,"GTX Pro","Summer Sewald",75
+"Y6NI5EBV","Kami Bicknell","GTX Plus Basic",NULL,"Engaging","2017-10-17",NULL,NULL,"GTX Plus Basic","Summer Sewald",75
+"RVUJPYY8","Rosalina Dieter","MG Special",NULL,"Engaging","2017-10-18",NULL,NULL,"MG Special","Celia Rouche",74
+"4S17VJ7O","Kary Hendrixson","MG Advanced",NULL,"Engaging","2017-10-19",NULL,NULL,"MG Advanced","Summer Sewald",73
+"B2FSFXKA","Markita Hansen","MG Special",NULL,"Engaging","2017-10-19",NULL,NULL,"MG Special","Celia Rouche",73
+"BZGJ44FH","Kami Bicknell","GTXPro",NULL,"Engaging","2017-10-19",NULL,NULL,"GTX Pro","Summer Sewald",73
+"SLILSQJV","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-10-19",NULL,NULL,"GTX Plus Basic","Summer Sewald",73
+"W72TPY7P","Markita Hansen","MG Special",NULL,"Engaging","2017-10-19",NULL,NULL,"MG Special","Celia Rouche",73
+"YQJGEI71","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-10-19",NULL,NULL,"GTX Plus Pro","Summer Sewald",73
+"2DY9U1V7","Rosie Papadopoulos","GTXPro","Konex","Engaging","2017-10-20",NULL,NULL,"GTX Pro","Cara Losch",72
+"RYWETTBK","Kami Bicknell","GTX Basic","Fasehatice","Engaging","2017-10-20",NULL,NULL,"GTX Basic","Summer Sewald",72
+"GL2FM1RM","Rosalina Dieter","GTX Basic",NULL,"Engaging","2017-10-22",NULL,NULL,"GTX Basic","Celia Rouche",70
+"JJGRAQ2K","Kary Hendrixson","GTX Plus Pro","Rangreen","Engaging","2017-10-23",NULL,NULL,"GTX Plus Pro","Summer Sewald",69
+"X7MN9ROG","Vicki Laflamme","GTX Plus Pro",NULL,"Engaging","2017-10-23",NULL,NULL,"GTX Plus Pro","Celia Rouche",69
+"HWOBBZWQ","Wilburn Farren","GTX Basic",NULL,"Engaging","2017-10-24",NULL,NULL,"GTX Basic","Cara Losch",68
+"S7UVZXM3","Corliss Cosme","MG Special",NULL,"Engaging","2017-10-24",NULL,NULL,"MG Special","Cara Losch",68
+"HXGDBNAV","Maureen Marcano","MG Advanced",NULL,"Engaging","2017-10-25",NULL,NULL,"MG Advanced","Summer Sewald",67
+"OYH46MQB","Corliss Cosme","GTX Basic",NULL,"Engaging","2017-10-25",NULL,NULL,"GTX Basic","Cara Losch",67
+"31IV2B9O","Vicki Laflamme","GTX Basic",NULL,"Engaging","2017-10-26",NULL,NULL,"GTX Basic","Celia Rouche",66
+"4D0K5T7T","Zane Levy","GTXPro","Gogozoom","Engaging","2017-10-26",NULL,NULL,"GTX Pro","Summer Sewald",66
+"7EHJYKWE","Kary Hendrixson","GTX Basic","Xx-holding","Engaging","2017-10-28",NULL,NULL,"GTX Basic","Summer Sewald",64
+"P5C842B5","Kami Bicknell","GTX Plus Pro",NULL,"Engaging","2017-10-28",NULL,NULL,"GTX Plus Pro","Summer Sewald",64
+"0N11U6L3","Daniell Hammack","GTX Plus Basic","Acme Corporation","Engaging","2017-10-30",NULL,NULL,"GTX Plus Basic","Rocco Neubert",62
+"W5FH95XO","Hayden Neloms","MG Special",NULL,"Engaging","2017-10-30",NULL,NULL,"MG Special","Celia Rouche",62
+"HN6TZPAF","Wilburn Farren","GTX Plus Pro",NULL,"Engaging","2017-10-31",NULL,NULL,"GTX Plus Pro","Cara Losch",61
+"O1SCOU11","Elease Gluck","MG Special",NULL,"Engaging","2017-10-31",NULL,NULL,"MG Special","Celia Rouche",61
+"OMCFUDOU","James Ascencio","GTXPro",NULL,"Engaging","2017-10-31",NULL,NULL,"GTX Pro","Summer Sewald",61
+"854QZNWK","Violet Mclelland","MG Special",NULL,"Engaging","2017-11-01",NULL,NULL,"MG Special","Cara Losch",60
+"46UHJGY0","Corliss Cosme","MG Special",NULL,"Engaging","2017-11-02",NULL,NULL,"MG Special","Cara Losch",59
+"N2249A7T","Markita Hansen","GTXPro",NULL,"Engaging","2017-11-02",NULL,NULL,"GTX Pro","Celia Rouche",59
+"E1LFK6E3","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-11-03",NULL,NULL,"GTX Basic","Summer Sewald",58
+"XSEG5T4H","Markita Hansen","GTX Plus Basic","Zoomit","Engaging","2017-11-03",NULL,NULL,"GTX Plus Basic","Celia Rouche",58
+"ON821ADT","Markita Hansen","GTXPro",NULL,"Engaging","2017-11-04",NULL,NULL,"GTX Pro","Celia Rouche",57
+"RN67OVFW","Zane Levy","GTX Basic",NULL,"Engaging","2017-11-04",NULL,NULL,"GTX Basic","Summer Sewald",57
+"SQ71BWHG","Kary Hendrixson","GTXPro","Zencorporation","Engaging","2017-11-04",NULL,NULL,"GTX Pro","Summer Sewald",57
+"T7N0RX05","Maureen Marcano","GTX Plus Pro",NULL,"Engaging","2017-11-04",NULL,NULL,"GTX Plus Pro","Summer Sewald",57
+"WJO52I18","Cassey Cress","GTXPro","Inity","Engaging","2017-11-04",NULL,NULL,"GTX Pro","Rocco Neubert",57
+"0CR37ETK","Corliss Cosme","MG Advanced",NULL,"Engaging","2017-11-05",NULL,NULL,"MG Advanced","Cara Losch",56
+"IBB0VGUN","Cassey Cress","MG Special",NULL,"Engaging","2017-11-05",NULL,NULL,"MG Special","Rocco Neubert",56
+"MA56XGWR","Daniell Hammack","GTX Basic","Iselectrics","Engaging","2017-11-05",NULL,NULL,"GTX Basic","Rocco Neubert",56
+"NNNEMOZ5","James Ascencio","GTX Plus Pro",NULL,"Engaging","2017-11-05",NULL,NULL,"GTX Plus Pro","Summer Sewald",56
+"QD7MU7DD","Rosie Papadopoulos","GTXPro",NULL,"Engaging","2017-11-05",NULL,NULL,"GTX Pro","Cara Losch",56
+"1BW8S7JD","Violet Mclelland","MG Special",NULL,"Engaging","2017-11-06",NULL,NULL,"MG Special","Cara Losch",55
+"I5VHXAWW","Boris Faz","GTX Plus Pro","Bluth Company","Engaging","2017-11-06",NULL,NULL,"GTX Plus Pro","Rocco Neubert",55
+"J9PCNCUP","Kary Hendrixson","GTX Basic","Golddex","Engaging","2017-11-06",NULL,NULL,"GTX Basic","Summer Sewald",55
+"C2FSIMZP","Corliss Cosme","GTXPro",NULL,"Engaging","2017-11-07",NULL,NULL,"GTX Pro","Cara Losch",54
+"PMK11X5L","Wilburn Farren","GTX Plus Basic",NULL,"Engaging","2017-11-08",NULL,NULL,"GTX Plus Basic","Cara Losch",53
+"6JBM1ZKO","Vicki Laflamme","GTXPro",NULL,"Engaging","2017-11-09",NULL,NULL,"GTX Pro","Celia Rouche",52
+"W4XB23IP","Boris Faz","GTX Basic",NULL,"Engaging","2017-11-09",NULL,NULL,"GTX Basic","Rocco Neubert",52
+"0KWYQTQQ","Rosalina Dieter","MG Special",NULL,"Engaging","2017-11-10",NULL,NULL,"MG Special","Celia Rouche",51
+"G1W97XZA","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-11-13",NULL,NULL,"GTX Plus Basic","Summer Sewald",48
+"NXXKM7C7","Daniell Hammack","GTX Plus Basic","Cancity","Engaging","2017-11-14",NULL,NULL,"GTX Plus Basic","Rocco Neubert",47
+"7XRWWM0X","Kami Bicknell","MG Special","Scotfind","Engaging","2017-11-15",NULL,NULL,"MG Special","Summer Sewald",46
+"62PCN0KS","Maureen Marcano","GTX Plus Basic",NULL,"Engaging","2017-11-16",NULL,NULL,"GTX Plus Basic","Summer Sewald",45
+"BREOLQD9","Boris Faz","MG Advanced",NULL,"Engaging","2017-11-16",NULL,NULL,"MG Advanced","Rocco Neubert",45
+"J962I0KG","Cassey Cress","GTX Plus Basic",NULL,"Engaging","2017-11-20",NULL,NULL,"GTX Plus Basic","Rocco Neubert",41
+"PQ84ANKD","Violet Mclelland","MG Special",NULL,"Engaging","2017-11-20",NULL,NULL,"MG Special","Cara Losch",41
+"J1G2SZKD","Zane Levy","GTX Basic","Goodsilron","Engaging","2017-11-22",NULL,NULL,"GTX Basic","Summer Sewald",39
+"4ZQTMS3Z","Violet Mclelland","MG Special","Kan-code","Engaging","2017-11-23",NULL,NULL,"MG Special","Cara Losch",38
+"PV3TH2FF","Vicki Laflamme","MG Special",NULL,"Engaging","2017-11-23",NULL,NULL,"MG Special","Celia Rouche",38
+"YMWG4Z3S","Kary Hendrixson","GTX Plus Basic","Warephase","Engaging","2017-11-23",NULL,NULL,"GTX Plus Basic","Summer Sewald",38
+"D55HTKRU","Kary Hendrixson","GTXPro","Newex","Engaging","2017-11-24",NULL,NULL,"GTX Pro","Summer Sewald",37
+"7S8SLZDY","Rosalina Dieter","MG Special",NULL,"Engaging","2017-11-27",NULL,NULL,"MG Special","Celia Rouche",34
+"L8XNQONA","Zane Levy","GTX Basic","Inity","Engaging","2017-11-27",NULL,NULL,"GTX Basic","Summer Sewald",34
+"JVF7HZMV","Zane Levy","GTX Plus Basic",NULL,"Engaging","2017-11-28",NULL,NULL,"GTX Plus Basic","Summer Sewald",33
+"GQDS81G1","Corliss Cosme","GTX Plus Pro",NULL,"Engaging","2017-11-30",NULL,NULL,"GTX Plus Pro","Cara Losch",31
+"LC93MVYP","Kami Bicknell","GTX Basic",NULL,"Engaging","2017-12-01",NULL,NULL,"GTX Basic","Summer Sewald",30
+"07GUKIG3","Violet Mclelland","MG Special",NULL,"Engaging","2017-12-05",NULL,NULL,"MG Special","Cara Losch",26
+"RS31U03Y","Zane Levy","GTX Plus Basic",NULL,"Engaging","2017-12-07",NULL,NULL,"GTX Plus Basic","Summer Sewald",24
+"VL8YNHD7","Kary Hendrixson","GTX Plus Basic",NULL,"Engaging","2017-12-08",NULL,NULL,"GTX Plus Basic","Summer Sewald",23
+"GMY4U7RD","Maureen Marcano","GTX Basic",NULL,"Engaging","2017-12-09",NULL,NULL,"GTX Basic","Summer Sewald",22
+"FZWU2I30","Zane Levy","GTX Plus Pro","The New York Inquirer","Engaging","2017-12-10",NULL,NULL,"GTX Plus Pro","Summer Sewald",21
+"IQR162ZT","Elease Gluck","GTX Plus Basic",NULL,"Engaging","2017-12-13",NULL,NULL,"GTX Plus Basic","Celia Rouche",18
+"K9KGXL2E","Markita Hansen","MG Advanced","Lexiqvolax","Engaging","2017-12-13",NULL,NULL,"MG Advanced","Celia Rouche",18
+"PM2BF2KB","Cassey Cress","GTX Plus Basic","Xx-holding","Engaging","2017-12-13",NULL,NULL,"GTX Plus Basic","Rocco Neubert",18
+"J5BCAQ1Z","Zane Levy","GTX Basic","Bioplex","Engaging","2017-12-15",NULL,NULL,"GTX Basic","Summer Sewald",16
+"TOJ902PF","Daniell Hammack","GTX Plus Basic","Bioholding","Engaging","2017-12-15",NULL,NULL,"GTX Plus Basic","Rocco Neubert",16
+"RTWE19SU","Kary Hendrixson","GTXPro","Conecom","Engaging","2017-12-17",NULL,NULL,"GTX Pro","Summer Sewald",14
+"T6MPH7JC","Violet Mclelland","MG Special",NULL,"Engaging","2017-12-17",NULL,NULL,"MG Special","Cara Losch",14
+"NGTVHTFH","Boris Faz","GTXPro",NULL,"Engaging","2017-12-19",NULL,NULL,"GTX Pro","Rocco Neubert",12
+"HB740BLB","Hayden Neloms","MG Special","Silis","Engaging","2017-12-20",NULL,NULL,"MG Special","Celia Rouche",11
+"HCQK8NQ8","Wilburn Farren","GTX Plus Basic",NULL,"Engaging","2017-12-20",NULL,NULL,"GTX Plus Basic","Cara Losch",11
+"RDHTQLNI","Cassey Cress","GTX Plus Pro",NULL,"Engaging","2017-12-21",NULL,NULL,"GTX Plus Pro","Rocco Neubert",10
+"DB801ISB","Elease Gluck","MG Special",NULL,"Engaging","2017-12-22",NULL,NULL,"MG Special","Celia Rouche",9

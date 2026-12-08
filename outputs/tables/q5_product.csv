@@ -1,0 +1,8 @@
+cleaned_product,closed_deals,avg_days_to_close,won_deals,avg_days_to_win,lost_deals,avg_days_to_loss,pct_discrepancy
+GTK 500,25,53.72,15,64.07,10,38.2,67.71
+GTX Basic,1436,49.91,915,54.77,521,41.37,32.37
+GTX Plus Basic,1051,49.41,653,51.76,398,45.56,13.6
+MG Special,1223,48.43,793,51.34,430,43.05,19.25
+MG Advanced,1084,47.12,654,51.78,430,40.04,29.32
+GTX Plus Pro,745,46.08,479,51.73,266,35.9,44.08
+GTX Pro,1147,45.73,729,48.33,418,41.22,17.25
