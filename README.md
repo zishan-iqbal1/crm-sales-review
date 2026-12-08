@@ -12,8 +12,7 @@ Key findings and recommendations are presented below, followed by a more detaile
 
 
 
-**Data source**: CRM Sales Opportunities — originally published by \[Maven Analytics](https://mavenanalytics.io/data-playground/crm-sales-opportunities) and obtained via \[Kaggle](https://www.kaggle.com/datasets/innocentmfa/crm-sales-opportunities/data). Source CSVs are included in `data/`.
-
+**Data source:** CRM Sales Opportunities — originally published by [Maven Analytics](https://mavenanalytics.io/data-playground/crm-sales-opportunities) and obtained via [Kaggle](https://www.kaggle.com/datasets/innocentmfa/crm-sales-opportunities/data). Source CSVs are included in `data/`.
 
 
 #### Key Findings
