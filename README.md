@@ -2,7 +2,7 @@
 
 
 
-#### Overview
+## Overview
 
 This self-directed portfolio project analyses a fictional B2B computer hardware company's CRM sales pipeline, containing 8,800 opportunities, including 6,711 deals closed between March and December 2017. It examines sales trends, conversion rates, team and product performance, customer concentration, sales cycles and the open pipeline. PostgreSQL was used for data validation, cleaning and analysis, with Excel for visualisation.
 
@@ -15,9 +15,9 @@ Key findings and recommendations are presented below, followed by a more detaile
 **Data source:** CRM Sales Opportunities — originally published by [Maven Analytics](https://mavenanalytics.io/data-playground/crm-sales-opportunities) and obtained via [Kaggle](https://www.kaggle.com/datasets/innocentmfa/crm-sales-opportunities/data). Source CSVs are included in `data/`.
 
 
-#### Key Findings
+## Key Findings
 
-* **Team Performance**: Opportunity volume and deal size were key contributors to differences in sales value won, with conversion at 62-65% across all teams. Losch (low volume) and Brinkmann (low average) each delivered roughly half the won value of the highest-value team (Marxen).
+* **Team Performance**: Opportunity volume and deal size were key factors in differences in sales value won, with conversion at 62-65% across all teams. Losch (low volume) and Brinkmann (low average) each delivered roughly half the won value of the highest-value team (Marxen).
 * **Product Performance**: The GTX Pro, GTX Plus Pro, and MG Advanced contribute 84% of won value from 44% of won deals, with a conversion rate in the 60-65% range across products. The top three performers on sales value stand out on deal size, more than volume.
 * **Group Concentration**: The top 5 corporate groups contribute 20% of sales value from 7% of all groups, with the top 10 at 33% for 14% of groups. The top two groups alone make up 10% of sales value. However, no single group contributes more than 5.20% of total value.
 * **Time-to-Close**: Across all products, won deals took longer on average to close than lost deals. The biggest discrepancies were the GTK 500 (small sample size) at 68% longer (64 vs 38 days) and the GTX Plus Pro at 44% longer. There was similar average close time across teams.
@@ -25,7 +25,7 @@ Key findings and recommendations are presented below, followed by a more detaile
 
 
 
-#### Recommendations
+## Recommendations
 
 * Brinkmann and Marxen both manage teams in the Central office. It is important to understand whether Brinkmann's lower average deal size is a deliberate strategic decision or simply the result of product mix.
 * With just three products contributing 84% of sales value, assess the profitability and role of the products contributing less value before making strategy alterations.
@@ -33,9 +33,9 @@ Key findings and recommendations are presented below, followed by a more detaile
 
 
 
-#### Analysis
+## Analysis
 
-###### 1\. Monthly and Quarterly Sales Trends
+### 1. Monthly and Quarterly Sales Trends
 
 *What was the trend of monthly and quarterly won sales value, deal count and average won deal value over the year?*
 
@@ -45,7 +45,7 @@ Despite sales value peaking in Q2 and subsequently declining slightly over Q3 an
 
 
 
-**Quarterly Sales Performance Table**
+**Quarterly Sales Performance**
 
 |**Quarter**|**Won Deals**|**Won Value ($)**|**Avg. Deal ($)**|
 |-|-|-|-|
@@ -54,7 +54,7 @@ Despite sales value peaking in Q2 and subsequently declining slightly over Q3 an
 |Q3, 2017|1,257|2,982,255|2,372.52|
 |Q4, 2017|1,196|2,802,496|2,343.22|
 
-\*Q1, 2017 reflects deals for March only.
+*\*Q1, 2017 reflects deals for March only.*
 
 
 
@@ -63,13 +63,13 @@ Monthly data shows that performance peaks in the final month of each quarter, de
 
 
 ![Monthly Sales Trend](outputs/charts/q1_monthly.png)
-**Monthly Sales Performance Chart**
+**Figure 1 - Monthly Sales Performance**
 
 
 
 
 
-###### 2\. Regional and Team Performance
+### 2. Regional and Team Performance
 
 *Which regional offices and teams contributed most with respect to opportunity volume, win rate and deal size?*
 
@@ -79,7 +79,7 @@ Regional data shows a broadly balanced distribution of won value, with a gap of 
 
 
 
-**Performance by Regional Office Table**
+**Performance by Regional Office**
 
 |**Office**|**Won Deals**|**Won Value ($)**|**Avg. Deal ($)**|**% of Won Value**|
 |-|-|-|-|-|
@@ -96,11 +96,11 @@ The teams of Marxen, Sewald, and Neubert are the best-performing by total sales 
 
 
 ![Performance by Team](outputs/charts/q2_teams.png)
-**Performance by Team Chart**
+**Figure 2 - Performance by Team**
 
 
 
-###### 3\. Product Performance
+### 3. Product Performance
 
 *How did products and product series compare on won sales value, conversion and average deal size?*
 
@@ -111,7 +111,7 @@ Product data shows that three products dominate sales value: GTX Pro, GTX Plus P
 
 
 ![Performance by Product](outputs/charts/q3_product.png)
-**Performance by Product Chart**
+**Figure 3 - Performance by Product**
 
 
 
@@ -119,7 +119,7 @@ Notably, conversion rate remains relatively consistent across all products, desp
 
 
 
-**Product Metrics Table**
+**Product Metrics**
 
 |**Product**|**Won Deals**|**Avg. Deal ($)**|**Conversion Rate (%)**|**% of Won Value**|
 |-|-|-|-|-|
@@ -135,7 +135,7 @@ Notably, conversion rate remains relatively consistent across all products, desp
 
 
 
-###### 4\. Customer Performance and Concentration
+### 4. Customer Performance and Concentration
 
 *Which sectors and customers contributed most, and how concentrated was won sales value across corporate groups?*
 
@@ -146,7 +146,7 @@ Retail, Technology, and Medical are the strongest-performing sectors by total sa
 
 
 ![Performance by Market Sector](outputs/charts/q4_sector.png)
-**Performance by Market Sector Chart**
+**Figure 4 - Performance by Market Sector**
 
 
 
@@ -155,13 +155,13 @@ Of the 70 corporate groups, the top 5 account for 20% of total won value and the
 
 
 ![Corporate Group Concentration](outputs/charts/q4_concentration.png)
-**Corporate Group Concentration Chart**
+**Figure 5 - Corporate Group Concentration**
 
 
 
 
 
-###### 5\. Time to Close
+### 5. Time to Close
 
 *Where did deals take the longest to close, comparing products and teams separately for wins and losses?*
 
@@ -171,7 +171,7 @@ Won deals took longer on average than lost deals for every product. Time to clos
 
 
 
-**Time-to-Close by Product Table**
+**Time-to-Close by Product**
 
 |**Product**|**Deals Closed**|**Avg. Days to Win**|**Avg. Days to Loss**|**Win/Loss Time (%)**|
 |-|-|-|-|-|
@@ -189,7 +189,7 @@ Team data shows a similar pattern to products: won deals took longer on average 
 
 
 
-**Time-to-Close by Team Table**
+**Time-to-Close by Team**
 
 |**Team**|**Deals Closed**|**Avg. Days to Win**|**Avg. Days to Loss**|**Win/Loss Time (%)**|
 |-|-|-|-|-|
@@ -204,7 +204,7 @@ Team data shows a similar pattern to products: won deals took longer on average 
 
 
 
-###### 6\. Open Pipeline
+### 6. Open Pipeline
 
 *How was the open pipeline distributed across stages, teams and products, and how old were the opportunities at year-end?*
 
@@ -215,7 +215,7 @@ There were 2089 open opportunities at the December 31st 2017 cut-off; 1589 were 
 
 
 ![Engaging Opportunities Distribution](outputs/charts/q6_distribution.png)
-**Engaging Opportunities Distribution Chart**
+**Figure 6 - Engaging Opportunities Distribution**
 
 
 
@@ -223,7 +223,7 @@ The teams of Sewald and Rouche held the greatest share of engaging opportunities
 
 
 
-**Open Pipeline by Teams Table**
+**Open Pipeline by Teams**
 
 |**Team**|**Total Open**|**Engaging**|**Prospecting**|**Share of Engaging (%)**|
 |-|-|-|-|-|
@@ -236,10 +236,10 @@ The teams of Sewald and Rouche held the greatest share of engaging opportunities
 
 
 
-#### Assumptions and Limitations
+## Assumptions and Limitations
 
 * **Reporting cutoff**: The reporting window was 1st January 2017 to 31st December 2017. Open opportunity age is measured from the engagement date to this cut-off point.
-* **Corporate groups**: Subsidiaries were grouped with their recorded parent company when assessing customer concentration.
+* **Corporate groups**: Subsidiaries were grouped with their parent company when assessing customer concentration.
 * **Missing engagement dates**: Prospecting opportunities had no engagement date and were therefore excluded from deal age calculations.
 * **Time coverage**: Closed sales cover March–December 2017, making Q1 incomplete. A single year is insufficient to establish seasonal patterns or trends.
 * **Small samples**: GTK 500 had only 25 closed deals, including 15 wins, so its averages should be interpreted cautiously.
@@ -247,7 +247,7 @@ The teams of Sewald and Rouche held the greatest share of engaging opportunities
 
 
 
-#### Project Structure
+## Project Structure
 
 * `sql/` — Table creation, data checks, cleaning and analysis queries.
 * `data/` — Original data CSV files for import.
@@ -259,7 +259,7 @@ The teams of Sewald and Rouche held the greatest share of engaging opportunities
 
 
 
-#### How to Run
+## How to Run
 
 1. Create a PostgreSQL database.
 2. Run [00_create_tables.sql](sql/00_create_tables.sql) to create the four tables.
