@@ -233,10 +233,10 @@ The teams of Sewald and Rouche held the greatest share of engaging opportunities
 ## Methodology and Data Notes
 
 #### Data Preparation
-* Four tables were created in PostgreSQL, with data then imported from the Kaggle CSV files.
-* Raw counts were verified against the source data, and initial queries were used to check data quality.
-* The main issue found was a product name mismatch, with "GTX Pro" in the product table and "GTXPro" in the sales_pipeline table.
-* A cleaned view (cleaned_sales_pipeline) was created with the corrected "GTX Pro" name to prevent inconsistencies when joining the two tables. 
+- Source CSVs were imported into four PostgreSQL tables, and row counts matched the files (85 accounts, 7 products, 8,800 opportunities, 35 sales agents).
+- [Data checks](sql/01_data_checks.sql) found no duplicate keys, no close dates before engagement dates or after the cutoff, and no missing or zero `close_value` on won deals.
+- The main issue was a product name mismatch: `GTXPro` in `sales_pipeline` against `GTX Pro` in `products`. Left as is, those deals would have failed to match in product joins.
+- The [cleaned view](sql/02_data_cleaning.sql), `cleaned_sales_pipeline`, relabels `GTXPro` as `GTX Pro` in a `cleaned_product` column. Source tables were unchanged, and no records were removed.
 
 #### Assumptions and Limitations 
 * **Reporting cutoff**: The reporting window was 1st January 2017 to 31st December 2017. Open opportunity age is measured from the engagement date to this cut-off point.
