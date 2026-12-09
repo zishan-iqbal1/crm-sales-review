@@ -8,7 +8,7 @@ This self-directed portfolio project explores the CRM sales pipeline of a fictio
 
 
 
-Key findings and recommendations are presented below, followed by a more detailed analysis, assumptions and limitations, and project structure.
+Key findings and recommendations are presented below, followed by a more detailed analysis, methodology and data notes, project structure, and how to run.
 
 
 
@@ -205,7 +205,7 @@ Team data shows a similar pattern to products: won deals took longer on average 
 
 
 
-There were 2089 open opportunities at the December 31st 2017 cut-off; 1589 were engaging (76%), and the remainder were prospecting. The distribution of open opportunities shows that roughly 96% of engaging opportunities had been open for more than 60 days, exceeding the average time to close deals for most products. This would warrant investigation into whether these opportunities were still actively being pursued, and if so, whether there were barriers to closing deals.
+There were 2,089 open opportunities at the December 31st 2017 cut-off; 1,589 were engaging (76%), and the remainder were prospecting. The distribution of open opportunities shows that roughly 96% of engaging opportunities had been open for more than 60 days, exceeding the average time to close deals for most products. This would warrant investigation into whether these opportunities were still actively being pursued, and if so, whether there were barriers to closing deals.
 
 
 
