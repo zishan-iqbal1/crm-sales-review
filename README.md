@@ -242,7 +242,7 @@ The teams of Sewald and Rouche held the greatest share of engaging opportunities
 * **Reporting cutoff**: The reporting window was 1st January 2017 to 31st December 2017. Open opportunity age is measured from the engagement date to this cut-off point.
 * **Corporate groups**: Subsidiaries were grouped with their parent company when assessing customer concentration.
 * **Missing engagement dates**: Prospecting opportunities had no engagement date and were therefore excluded from deal age calculations.
-* **Conversion Rate**: Defined as won ÷ (won + lost), with completed deals dated by close date and won value taken from close_value on won deals only.
+* **Conversion Rate**: Defined as won ÷ (won + lost), with completed deals dated by close date and won value taken from `close_value` on won deals only.
 * **Time coverage**: Closed sales cover March–December 2017, making Q1 incomplete. A single year is insufficient to establish seasonal patterns or trends.
 * **Small samples**: GTK 500 had only 25 closed deals, including 15 wins, so its averages should be interpreted cautiously.
 * **Business context**: The dataset does not account for costs, strategy, commissions, etc. The lack of historical data also makes interpretation more difficult.
