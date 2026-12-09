@@ -170,13 +170,13 @@ Won deals took longer on average than lost deals for every product. Time to clos
 
 |**Product**|**Deals Closed**|**Avg. Days to Win**|**Avg. Days to Loss**|**Win/Loss Time (%)**|
 |-|-|-|-|-|
-|GTK 500|25|64.07|38.2|67.71|
-|GTX Basic|1436|54.77|41.37|32.37|
-|GTX Plus Basic|1051|51.76|45.56|13.60|
-|MG Special|1223|51.34|43.05|19.25|
-|MG Advanced|1084|51.78|40.04|29.32|
-|GTX Plus Pro|745|51.73|35.9|44.08|
-|GTX Pro|1147|48.33|41.22|17.25|
+|GTK 500|25|64.07|38.20|67.71|
+|GTX Basic|1,436|54.77|41.37|32.37|
+|GTX Plus Basic|1,051|51.76|45.56|13.60|
+|MG Special|1,223|51.34|43.05|19.25|
+|MG Advanced|1,084|51.78|40.04|29.32|
+|GTX Plus Pro|745|51.73|35.90|44.08|
+|GTX Pro|1,147|48.33|41.22|17.25|
 
 
 
@@ -188,12 +188,12 @@ Team data shows a similar pattern to products: won deals took longer on average 
 
 |**Team**|**Deals Closed**|**Avg. Days to Win**|**Avg. Days to Loss**|**Win/Loss Time (%)**|
 |-|-|-|-|-|
-|Dustin Brinkmann|1186|54.60|40.64|34.35|
+|Dustin Brinkmann|1,186|54.60|40.64|34.35|
 |Cara Losch|745|52.41|42.93|22.10|
-|Summer Sewald|1287|51.45|43.09|19.38|
-|Melvin Marxen|1418|50.83|42.88|18.55|
+|Summer Sewald|1,287|51.45|43.09|19.38|
+|Melvin Marxen|1,418|50.83|42.88|18.55|
 |Celia Rouche|962|52.36|38.95|34.43|
-|Rocco Neubert|1113|49.40|40.02|23.44|
+|Rocco Neubert|1,113|49.40|40.02|23.44|
 
 
 
@@ -230,16 +230,21 @@ The teams of Sewald and Rouche held the greatest share of engaging opportunities
 
 
 
-## Assumptions and Limitations
+## Methodology and Data Notes
 
+#### Data Preparation
+* ...
+* ...
+* ...
+
+#### Assumptions and Limitations 
 * **Reporting cutoff**: The reporting window was 1st January 2017 to 31st December 2017. Open opportunity age is measured from the engagement date to this cut-off point.
 * **Corporate groups**: Subsidiaries were grouped with their parent company when assessing customer concentration.
 * **Missing engagement dates**: Prospecting opportunities had no engagement date and were therefore excluded from deal age calculations.
+* **Conversion Rate**: Defined as won ÷ (won + lost), with completed deals dated by close date and won value taken from close_value on won deals only.
 * **Time coverage**: Closed sales cover March–December 2017, making Q1 incomplete. A single year is insufficient to establish seasonal patterns or trends.
 * **Small samples**: GTK 500 had only 25 closed deals, including 15 wins, so its averages should be interpreted cautiously.
 * **Business context**: The dataset does not account for costs, strategy, commissions, etc. The lack of historical data also makes interpretation more difficult.
-
-
 
 ## Project Structure
 
