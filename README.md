@@ -4,7 +4,7 @@
 
 ## Overview
 
-This self-directed portfolio project analyses a fictional B2B computer hardware company's CRM sales pipeline, containing 8,800 opportunities, including 6,711 deals closed between March and December 2017. It examines sales trends, conversion rates, team and product performance, customer concentration, sales cycles and the open pipeline. PostgreSQL was used for data validation, cleaning and analysis, with Excel for visualisation.
+This self-directed portfolio project explores the CRM sales pipeline of a fictional B2B computer hardware company. The dataset features 8,800 sales opportunities, including 6,711 deals closed between March and December 2017. The analysis covers sales trends, conversion rates, team and product performance, customer concentration, sales cycles and the open pipeline. PostgreSQL was used for data validation, cleaning and analysis, with Excel for visualisation.
 
 
 
