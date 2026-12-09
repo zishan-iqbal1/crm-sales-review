@@ -41,7 +41,7 @@ Key findings and recommendations are presented below, followed by a more detaile
 
 
 
-Despite sales value peaking in Q2 and subsequently declining slightly over Q3 and Q4, sales performance was relatively consistent over the three full quarters. From the available data, there's no clear indication that factors such as seasonality impacted results. However, multiple years of data would be required for confirmation.
+Despite sales value peaking in Q2 and subsequently declining slightly over Q3 and Q4, sales performance was relatively consistent over the three full quarters. From the available data, it would be difficult to establish the impact of annual seasonality on results. This would require multiple years of data. 
 
 
 
@@ -233,9 +233,10 @@ The teams of Sewald and Rouche held the greatest share of engaging opportunities
 ## Methodology and Data Notes
 
 #### Data Preparation
-* ...
-* ...
-* ...
+* Four tables were created in PostgreSQL, with data then imported from the Kaggle CSV files.
+* Raw counts were verified against the source data, and initial queries were used to check data quality.
+* The main issue found was a product name mismatch, with "GTX Pro" in the product table and "GTXPro" in the sales_pipeline table.
+* A cleaned view (cleaned_sales_pipeline) was created with the corrected "GTX Pro" name to prevent inconsistencies when joining the two tables. 
 
 #### Assumptions and Limitations 
 * **Reporting cutoff**: The reporting window was 1st January 2017 to 31st December 2017. Open opportunity age is measured from the engagement date to this cut-off point.
